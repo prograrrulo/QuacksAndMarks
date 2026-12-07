@@ -1,7 +1,12 @@
 """Genera data/palabras.js a partir del diccionario Hunspell es_ES (proyecto RLA-ES / LibreOffice).
 
 Uso:
-    python tools/generar_diccionario.py es_ES.aff es_ES.dic data/palabras.js
+    python tools/generar_diccionario.py es_ES.aff es_ES.dic data/palabras.js [es_50k.txt data/comunes.js]
+
+Opcionalmente, con una lista de frecuencias (FrequencyWords, CC-BY-SA 4.0:
+https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt)
+genera también data/comunes.js: las palabras más usadas que están en el diccionario,
+ordenadas de más a menos frecuente. Se usan para los duelos y, más adelante, para los rivales.
 
 Descarga de los ficheros fuente:
     https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.aff
@@ -14,7 +19,7 @@ Qué formas se generan (para parecerse a las reglas de la prueba de letras de RT
     (-ísimo, -mente, -ción, -azo, diminutivos...) ni pronombres de objeto (cantarlo, dámelo).
   * NO se aplican prefijos (anti-, re-, ...).
   * Se descartan nombres propios y siglas (entradas que empiezan por mayúscula).
-  * Solo palabras de 5 a 10 letras (sin contar tildes), alfabeto a-z + ñ.
+  * Solo palabras de 4 a 10 letras (sin contar tildes), alfabeto a-z + ñ.
 
 Formato de salida: una línea por palabra, "normalizada" (sin tildes ni diéresis)
 y, si la forma escrita es distinta, "normalizada|escrita".
@@ -62,7 +67,34 @@ def normalizar(w):
     return w.replace("\0", "ñ")
 
 
-def main(ruta_aff, ruta_dic, salida):
+MAX_COMUNES = 20000
+
+
+def generar_comunes(formas, ruta_frec, salida):
+    escritas = set(formas)
+    vistas, comunes = set(), []
+    for linea in open(ruta_frec, encoding="utf-8"):
+        partes = linea.split()
+        if not partes:
+            continue
+        w = partes[0]
+        if w in escritas:
+            n = normalizar(w)
+            if n not in vistas:
+                vistas.add(n)
+                comunes.append(n)
+        if len(comunes) >= MAX_COMUNES:
+            break
+    with open(salida, "w", encoding="utf-8", newline="\n") as f:
+        f.write("// Generado por tools/generar_diccionario.py. Palabras del diccionario ordenadas por frecuencia de uso\n")
+        f.write("// según FrequencyWords (https://github.com/hermitdave/FrequencyWords), CC-BY-SA 4.0.\n")
+        f.write("window.COMUNES_RAW = `")
+        f.write("\n".join(comunes))
+        f.write("`;\n")
+    print(len(comunes), "palabras comunes")
+
+
+def main(ruta_aff, ruta_dic, salida, ruta_frec=None, salida_comunes=None):
     sfx = cargar_sufijos(ruta_aff)
     formas = set()
     lineas = open(ruta_dic, encoding="utf-8").read().split("\n")[1:]
@@ -75,7 +107,7 @@ def main(ruta_aff, ruta_dic, salida):
         if not w or not w[0].islower():
             continue
         for x in expandir(sfx, w, list(fl)):
-            if re.fullmatch("[a-zñ]{5,10}", normalizar(x)):
+            if re.fullmatch("[a-zñ]{4,10}", normalizar(x)):
                 formas.add(x)
 
     entradas = sorted(formas, key=lambda x: (normalizar(x), x))
@@ -91,7 +123,9 @@ def main(ruta_aff, ruta_dic, salida):
         f.write("\n".join(out))
         f.write("`;\n")
     print(len(out), "palabras")
+    if ruta_frec and salida_comunes:
+        generar_comunes(formas, ruta_frec, salida_comunes)
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:6])

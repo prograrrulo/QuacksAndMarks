@@ -16,6 +16,7 @@ abacial
 abaciales
 abaco|ábaco
 abacos|ábacos
+abad
 abada
 abadas
 abadejo
@@ -1424,6 +1425,7 @@ abetunados
 abetunas
 abeñula|abéñula
 abeñulas|abéñulas
+abia
 abiar
 abiares
 abias
@@ -3152,6 +3154,7 @@ abozalen
 abozales
 abozalo
 abozalo|abozaló
+abra
 abrace
 abrace|abracé
 abraceis|abracéis
@@ -3307,6 +3310,7 @@ abrazases
 abrazaste
 abrazo
 abrazo|abrazó
+abre
 abrecartas
 abrece
 abrece|abrecé
@@ -3482,6 +3486,7 @@ abrezases
 abrezaste
 abrezo
 abrezo|abrezó
+abri|abrí
 abria|abría
 abriais|abríais
 abriamos|abríamos
@@ -3658,6 +3663,7 @@ abrirte
 abris|abrís
 abriste
 abristeis
+abro
 abrocha
 abrochaba
 abrochaban
@@ -4439,6 +4445,7 @@ abundosa
 abundosas
 abundoso
 abundosos
+abur
 abura
 aburaba
 aburabais
@@ -8405,6 +8412,7 @@ aclarezcas
 aclarezco
 aclaro
 aclaro|aclaró
+acle
 acles
 aclimata
 aclimataba
@@ -8474,6 +8482,7 @@ aclueco
 aclueque
 acluequen
 aclueques
+acne|acné
 acnes|acnés
 acobarda
 acobardaba
@@ -10695,6 +10704,7 @@ acoyunto
 acoyunto|acoyuntó
 acracia
 acracias
+acre
 acrece
 acreced
 acreceis|acrecéis
@@ -10944,6 +10954,7 @@ acrostica|acróstica
 acrosticas|acrósticas
 acrostico|acróstico
 acrosticos|acrósticos
+acta
 actancial
 actas
 actea
@@ -11013,6 +11024,7 @@ activistas
 activo
 activo|activó
 activos
+acto
 actor
 actoral
 actorales
@@ -12001,6 +12013,7 @@ adamita
 adamitas
 adamo
 adamo|adamó
+adan|adán
 adanes
 adanismo
 adanismos
@@ -12728,6 +12741,7 @@ adhiriesen
 adhirieses
 adhirio|adhirió
 adhortar
+adia|adía
 adiaba
 adiabais
 adiabamos|adiábamos
@@ -12808,6 +12822,8 @@ adictivo
 adictivos
 adicto
 adictos
+adie|adié
+adie|adíe
 adieis|adiéis
 adiemos
 adien|adíen
@@ -12921,6 +12937,8 @@ adineres
 adinero
 adinero|adineró
 adintelado
+adio|adió
+adio|adío
 adios|adiós
 adioses
 adipocira
@@ -12932,6 +12950,7 @@ adiposo
 adiposos
 adipsia
 adipsias
+adir
 aditamento
 aditiva
 aditivas
@@ -13824,6 +13843,7 @@ adquirirse
 adquiris|adquirís
 adquiriste
 adquisidor
+adra
 adraba
 adrabais
 adrabamos|adrábamos
@@ -13875,6 +13895,8 @@ adrasen
 adrases
 adraste
 adrasteis
+adre
+adre|adré
 adrece
 adrece|adrecé
 adreceis|adrecéis
@@ -13981,6 +14003,8 @@ adrizases
 adrizaste
 adrizo
 adrizo|adrizó
+adro
+adro|adró
 adscriba
 adscribais|adscribáis
 adscriban
@@ -14715,6 +14739,7 @@ adyacente
 adyacentes
 adyuvante
 adyuvantes
+aedo
 aedos
 aerea|aérea
 aereas|aéreas
@@ -14759,6 +14784,7 @@ aerostatos
 aerostero
 aerosteros
 aerotecnia
+aeta
 aetas
 afabilidad
 afable
@@ -14820,6 +14846,7 @@ afamen
 afames
 afamo
 afamo|afamó
+afan|afán
 afana
 afanaba
 afanabais
@@ -14969,6 +14996,7 @@ afaten
 afates
 afato
 afato|afató
+afea
 afeaba
 afeabais
 afeabamos|afeábamos
@@ -15121,6 +15149,8 @@ afectuosa
 afectuosas
 afectuoso
 afectuosos
+afee
+afee|afeé
 afeeis|afeéis
 afeemos
 afeen
@@ -15271,6 +15301,8 @@ afeminen
 afemines
 afemino
 afemino|afeminó
+afeo
+afeo|afeó
 aferente
 aferentes
 aferesis|aféresis
@@ -15631,6 +15663,7 @@ afilo|afiló
 afilo|áfilo
 afilos
 afilos|áfilos
+afin|afín
 afina
 afinaba
 afinabais
@@ -16076,7 +16109,9 @@ afluyesen
 afluyeses
 afluyo
 afluyo|afluyó
+afma
 afmas
+afmo
 afofa
 afofaba
 afofabais
@@ -16782,6 +16817,7 @@ afronten
 afrontes
 afronto
 afronto|afrontó
+afta
 aftas
 aftosa
 aftosas
@@ -17686,6 +17722,7 @@ agigantes
 agiganto
 agiganto|agigantó
 agigotar
+agil|ágil
 agiles|ágiles
 agilice
 agilice|agilicé
@@ -19166,6 +19203,7 @@ agrupo
 agrupo|agrupó
 agrura
 agruras
+agua
 aguaba
 aguabais
 aguabamos|aguábamos
@@ -19560,6 +19598,8 @@ agudizo
 agudizo|agudizó
 agudo
 agudos
+ague|agüe
+ague|agüé
 aguedita
 agueditas
 agueis|agüéis
@@ -19780,11 +19820,14 @@ agujetero
 agujeteros
 agujuela
 agujuelas
+aguo
+aguo|aguó
 aguosa
 aguosas
 aguosidad
 aguoso
 aguosos
+agur
 agusana
 agusanaba
 agusanaban
@@ -21198,6 +21241,7 @@ aindien
 aindies
 aindio
 aindio|aindió
+aira|aíra
 airaba
 airabais
 airabamos|airábamos
@@ -21245,6 +21289,9 @@ airasen
 airases
 airaste
 airasteis
+aire
+aire|airé
+aire|aíre
 airea
 aireaba
 aireabais
@@ -21309,6 +21356,8 @@ aireo
 aireo|aireó
 aires
 aires|aíres
+airo|airó
+airo|aíro
 airon|airón
 airones
 airosa
@@ -21391,6 +21440,7 @@ ajabais
 ajabamos|ajábamos
 ajaban
 ajabas
+ajad
 ajada
 ajadas
 ajado
@@ -21439,8 +21489,10 @@ ajamones
 ajamono
 ajamono|ajamonó
 ajamos
+ajan
 ajando
 ajandose|ajándose
+ajar
 ajara
 ajara|ajará
 ajaraca
@@ -21491,6 +21543,7 @@ ajarian|ajarían
 ajarias|ajarías
 ajaron
 ajarse
+ajas
 ajase
 ajaseis
 ajasemos|ajásemos
@@ -21498,6 +21551,7 @@ ajasen
 ajases
 ajaste
 ajasteis
+ajea
 ajeaba
 ajeabais
 ajeabamos|ajeábamos
@@ -21549,12 +21603,15 @@ ajedreces
 ajedrez
 ajedrezada
 ajedrezado
+ajee
+ajee|ajeé
 ajeeis|ajeéis
 ajeemos
 ajeen
 ajees
 ajeis|ajéis
 ajemos
+ajen
 ajena
 ajenar
 ajenas
@@ -21562,11 +21619,14 @@ ajenjo
 ajenjos
 ajeno
 ajenos
+ajeo
+ajeo|ajeó
 ajeos
 ajera
 ajeras
 ajero
 ajeros
+ajes
 ajete
 ajetes
 ajetrea
@@ -21665,6 +21725,7 @@ ajironen
 ajirones
 ajirono
 ajirono|ajironó
+ajis|ajís
 ajoarriero
 ajobera
 ajoberas
@@ -21818,6 +21879,7 @@ ajorren
 ajorres
 ajorro
 ajorro|ajorró
+ajos
 ajota
 ajotaba
 ajotabais
@@ -22885,6 +22947,7 @@ alarmista
 alarmistas
 alarmo
 alarmo|alarmó
+alas
 alastra
 alastraba
 alastraban
@@ -22942,6 +23005,7 @@ alazanas
 alazanes
 alazor
 alazores
+alba
 albacara
 albacaras
 albacea
@@ -23240,6 +23304,7 @@ albita
 albitana
 albitanas
 albitas
+albo
 alboaire
 alboaires
 albondiga|albóndiga
@@ -23403,6 +23468,7 @@ alburas
 alburente
 alburentes
 albures
+alca
 alcabala
 alcabalas
 alcabalero
@@ -23592,6 +23658,8 @@ alcazaba
 alcazabas
 alcazar|alcázar
 alcazares|alcázares
+alce
+alce|alcé
 alcea
 alceas
 alcedo
@@ -23782,6 +23850,7 @@ aldizas
 aldohexosa
 aldorta
 aldortas
+alea
 aleaba
 aleabais
 aleabamos|aleábamos
@@ -23949,6 +24018,8 @@ aledaña
 aledañas
 aledaño
 aledaños
+alee
+alee|aleé
 aleeis|aleéis
 aleemos
 aleen
@@ -24400,6 +24471,8 @@ alentosa
 alentosas
 alentoso
 alentosos
+aleo
+aleo|aleó
 alepin|alepín
 alepines
 alerce
@@ -24652,6 +24725,7 @@ alezno
 alezno|aleznó
 alezo
 alezos
+alfa
 alfaba
 alfabais
 alfabamos|alfábamos
@@ -24763,6 +24837,8 @@ alfasen
 alfases
 alfaste
 alfasteis
+alfe
+alfe|alfé
 alfeice
 alfeice|alfeicé
 alfeiceis|alfeicéis
@@ -24850,6 +24926,8 @@ alfiletero
 alfitete
 alfitetes
 alfiz
+alfo
+alfo|alfó
 alfoces
 alfoli|alfolí
 alfoliero
@@ -24943,6 +25021,7 @@ alforzaste
 alforzo
 alforzo|alforzó
 alfoz
+alga
 algadara
 algadaras
 algaida
@@ -25004,6 +25083,7 @@ algideces
 algidez
 algido|álgido
 algidos|álgidos
+algo
 algodon|algodón
 algodona
 algodonaba
@@ -25179,6 +25259,7 @@ alhucema
 alhucemas
 alhumajo
 alhumajos
+alia|alía
 aliaba
 aliabais
 aliabamos|aliábamos
@@ -25327,6 +25408,8 @@ alidada
 alidadas
 alidona
 alidonas
+alie|alié
+alie|alíe
 aliebra
 aliebran
 aliebras
@@ -25720,6 +25803,8 @@ alineen
 alinees
 alineo
 alineo|alineó
+alio|alió
+alio|alío
 alioli
 aliolis
 aliquebrad
@@ -25733,6 +25818,7 @@ alirroja
 alirrojas
 alirrojo
 alirrojos
+alis
 alisa
 alisaba
 alisabais
@@ -26044,6 +26130,7 @@ aljuba
 aljubas
 aljuma
 aljumas
+alla|allá
 allana
 allanaba
 allanabais
@@ -26154,6 +26241,8 @@ alleguemos
 alleguen
 allegues
 allende
+alli|allí
+alma
 almacen|almacén
 almacena
 almacenaba
@@ -26540,6 +26629,7 @@ almizcleña
 almizcleño
 almizclo
 almizclo|almizcló
+almo
 almocafre
 almocafres
 almocarabe|almocárabe
@@ -26781,6 +26871,7 @@ aloco|alocó
 alocucion|alocución
 alodio
 alodios
+aloe|áloe
 aloes|áloes
 alofona|alófona
 alofonas|alófonas
@@ -26954,6 +27045,7 @@ alomo
 alomo|alomó
 alomorfo
 alomorfos
+alon|alón
 alondra
 alondras
 alones
@@ -27178,6 +27270,7 @@ alsaciano
 alsacianos
 alsine|álsine
 alsines|álsines
+alta
 altabaca
 altabacas
 altaica
@@ -27431,6 +27524,7 @@ altiveces
 altivez
 altivo
 altivos
+alto
 altos
 altozano
 altozanos
@@ -27536,6 +27630,7 @@ alucinen
 alucines
 alucino
 alucino|alucinó
+alud
 aluda
 aludais|aludáis
 aludamos
@@ -27865,6 +27960,7 @@ alvina
 alvinas
 alvino
 alvinos
+alza
 alzaba
 alzabais
 alzabamos|alzábamos
@@ -27942,6 +28038,8 @@ alzaste
 alzasteis
 alzate|álzate
 alzheimer
+alzo
+alzo|alzó
 amaba
 amabais
 amabamos|amábamos
@@ -28011,6 +28109,7 @@ amacollen
 amacolles
 amacollo
 amacollo|amacolló
+amad
 amada
 amadas
 amadla
@@ -28366,6 +28465,7 @@ amamanto
 amamanto|amamantó
 amame|ámame
 amamos
+aman
 amancais|amancáis
 amancay
 amanceba
@@ -28715,6 +28815,7 @@ amapolen
 amapoles
 amapolo
 amapolo|amapoló
+amar
 amara
 amara|amará
 amaraba
@@ -29124,6 +29225,7 @@ amartillen
 amartilles
 amartillo
 amartillo|amartilló
+amas
 amasa
 amasaba
 amasabais
@@ -29404,6 +29506,7 @@ ambliopia|ambliopía
 ambliopias|ambliopías
 amblo
 amblo|ambló
+ambo
 ambos
 ambrollar
 ambrosia|ambrosía
@@ -29599,6 +29702,8 @@ amelos
 amelos|ámelos
 ameme|ámeme
 amemos
+amen
+amen|amén
 amena
 amenace
 amenace|amenacé
@@ -29888,6 +29993,7 @@ amerizo
 amerizo|amerizó
 amero
 amero|ameró
+ames
 amesnar
 amestizada
 amestizado
@@ -29909,6 +30015,7 @@ ametrallen
 ametralles
 ametrallo
 ametrallo|ametralló
+amia
 amianto
 amiantos
 amias
@@ -30966,6 +31073,7 @@ amontonen
 amontones
 amontono
 amontono|amontonó
+amor
 amoralismo
 amorata
 amorataba
@@ -31321,6 +31429,7 @@ amortizas
 amortizase
 amortizo
 amortizo|amortizó
+amos
 amosca
 amoscaba
 amoscabais
@@ -32312,6 +32421,7 @@ anaglifo
 anaglifos
 anagrama
 anagramas
+anal
 analectas
 anales
 analfabeta
@@ -32456,6 +32566,7 @@ anatomizar
 anatomizas
 anatomizo
 anatomizo|anatomizó
+anca
 ancada
 ancadas
 ancado
@@ -32720,6 +32831,7 @@ ancudo
 ancudos
 ancusa
 ancusas
+anda
 andaba
 andabais
 andabamos|andábamos
@@ -32824,6 +32936,7 @@ andaseis
 andasemos|andásemos
 andasen
 andases
+ande
 andeis|andéis
 andele|ándele
 andeles|ándeles
@@ -32846,6 +32959,7 @@ andinista
 andinistas
 andino
 andinos
+ando
 andola
 andolas
 andolina
@@ -32924,6 +33038,7 @@ anduvieses
 anduvimos
 anduviste
 anduvo
+anea
 aneaba
 aneabais
 aneabamos|aneábamos
@@ -32976,6 +33091,8 @@ anecdotas|anécdotas
 anecdotica|anecdótica
 anecdotico|anecdótico
 aneciarse
+anee
+anee|aneé
 aneeis|aneéis
 aneemos
 aneen
@@ -33114,6 +33231,8 @@ anemicos|anémicos
 anemometro|anemómetro
 anemona|anémona
 anemonas|anémonas
+aneo
+aneo|aneó
 aneota
 aneotas
 aneroide
@@ -33882,6 +34001,7 @@ aniquilen
 aniquiles
 aniquilo
 aniquilo|aniquiló
+anis|anís
 anisa
 anisaba
 anisabais
@@ -34045,6 +34165,7 @@ anomico|anómico
 anomicos|anómicos
 anomuro
 anomuros
+anon|anón
 anonada
 anonadaba
 anonadaban
@@ -34102,6 +34223,7 @@ anormal
 anormales
 anorza
 anorzas
+anos
 anota
 anotaba
 anotabais
@@ -34179,6 +34301,7 @@ anquiseca
 anquisecas
 anquiseco
 anquisecos
+ansa
 ansar|ánsar
 ansarera
 ansareras
@@ -34260,6 +34383,7 @@ ansotana
 ansotanas
 ansotano
 ansotanos
+anta
 antagalla
 antagallad
 antagallan
@@ -34281,6 +34405,7 @@ antartico|antártico
 antarticos|antárticos
 antas
 antaño
+ante
 anteada
 anteadas
 anteado
@@ -34437,6 +34562,7 @@ antevieses
 antevimos
 antevio|antevió
 anteviste
+anti
 antia
 antias
 antibalas
@@ -34725,6 +34851,7 @@ antuvio
 antuvio|antuvió
 antuzano
 antuzanos
+anua
 anual
 anuales
 anualidad
@@ -34964,6 +35091,7 @@ anuncien
 anuncies
 anuncio
 anuncio|anunció
+anuo
 anuos
 anura
 anuras
@@ -35024,6 +35152,7 @@ anzolo
 anzolo|anzoló
 anzuelo
 anzuelos
+aoja
 aojaba
 aojabais
 aojabamos|aojábamos
@@ -35071,10 +35200,14 @@ aojasen
 aojases
 aojaste
 aojasteis
+aoje
+aoje|aojé
 aojeis|aojéis
 aojemos
 aojen
 aojes
+aojo
+aojo|aojó
 aojos
 aoristo
 aoristos
@@ -35084,6 +35217,7 @@ aortica|aórtica
 aorticas|aórticas
 aortico|aórtico
 aorticos|aórticos
+aova
 aovaba
 aovabais
 aovabamos|aovábamos
@@ -35131,6 +35265,8 @@ aovasen
 aovases
 aovaste
 aovasteis
+aove
+aove|aové
 aoveis|aovéis
 aovemos
 aoven
@@ -35175,6 +35311,8 @@ aovillen
 aovilles
 aovillo
 aovillo|aovilló
+aovo
+aovo|aovó
 apabila
 apabilaba
 apabilaban
@@ -36349,6 +36487,8 @@ apañusque
 apañusque|apañusqué
 apañusquen
 apañusques
+apdo
+apea
 apeaba
 apeabais
 apeabamos|apeábamos
@@ -36565,6 +36705,8 @@ apedreen
 apedrees
 apedreo
 apedreo|apedreó
+apee
+apee|apeé
 apeeis|apeéis
 apeemos
 apeen
@@ -36935,6 +37077,8 @@ apenqueis|apenquéis
 apenquemos
 apenquen
 apenques
+apeo
+apeo|apeó
 apeona
 apeonaba
 apeonabais
@@ -37662,6 +37806,7 @@ apimpollen
 apimpolles
 apimpollo
 apimpollo|apimpolló
+apio
 apioja
 apiojaba
 apiojabais
@@ -38839,6 +38984,7 @@ apomazases
 apomazaste
 apomazo
 apomazo|apomazó
+apon|apón
 apondra|apondrá
 apondran|apondrán
 apondras|apondrás
@@ -40074,6 +40220,7 @@ apruebes
 apruebo
 apside|ápside
 apsides|ápsides
+apta
 aptar
 aptas
 aptera|áptera
@@ -40082,6 +40229,7 @@ aptero|áptero
 apteros|ápteros
 aptitud
 aptitudes
+apto
 aptos
 apuesta
 apuestan
@@ -40630,6 +40778,7 @@ aqueste
 aquestes
 aquesto
 aquestos
+aqui|aquí
 aquieta
 aquietaba
 aquietaban
@@ -40770,6 +40919,7 @@ aracnidas|arácnidas
 aracnido|arácnido
 aracnidos|arácnidos
 aracnoides
+arad
 arada
 aradas
 arado
@@ -40800,6 +40950,7 @@ arameas
 arameo
 arameos
 aramos
+aran
 arana
 aranas
 arancel
@@ -40815,6 +40966,7 @@ arando
 arandose|arándose
 araniego
 araniegos
+arar
 arara
 arara|arará
 ararais
@@ -40838,6 +40990,7 @@ ararian|ararían
 ararias|ararías
 araron
 ararse
+aras
 arase
 araseis
 arasemos|arásemos
@@ -41115,6 +41268,7 @@ arbustivo
 arbustivos
 arbusto
 arbustos
+arca
 arcaba
 arcabais
 arcabamos|arcábamos
@@ -41238,6 +41392,7 @@ arcaste
 arcasteis
 arcatura
 arcaturas
+arce
 arcea
 arceas
 arcediano
@@ -41348,6 +41503,8 @@ arcillosas
 arcilloso
 arcillosos
 arcipreste
+arco
+arco|arcó
 arcoiris|arcoíris
 arcon|arcón
 arcones
@@ -41356,6 +41513,7 @@ arcontados
 arconte
 arcontes
 arcos
+arda
 ardais|ardáis
 ardalea
 ardaleaba
@@ -41400,6 +41558,7 @@ ardaleo|ardaleó
 ardamos
 ardan
 ardas
+arde
 arded
 ardeis|ardéis
 ardemos
@@ -41421,6 +41580,7 @@ arderos
 arderse
 ardes
 ardeviejas
+ardi|ardí
 ardia|ardía
 ardiais|ardíais
 ardiamos|ardíamos
@@ -41461,6 +41621,7 @@ ardiste
 ardisteis
 ardite
 ardites
+ardo
 ardor
 ardores
 ardorosa
@@ -41472,6 +41633,7 @@ arduamente
 arduas
 arduo
 arduos
+area|área
 areas|áreas
 areca
 arecas
@@ -41533,6 +41695,7 @@ areles
 arelo
 arelo|areló
 aremos
+aren
 arena
 arenaba
 arenabais
@@ -41706,6 +41869,7 @@ areolas
 areopagita
 areopago|areópago
 areopagos|areópagos
+ares
 arestin|arestín
 arestines
 arete
@@ -41714,6 +41878,7 @@ aretina
 aretinas
 aretino
 aretinos
+arfa
 arfaba
 arfabais
 arfabamos|arfábamos
@@ -41761,10 +41926,14 @@ arfasen
 arfases
 arfaste
 arfasteis
+arfe
+arfe|arfé
 arfeis|arféis
 arfemos
 arfen
 arfes
+arfo
+arfo|arfó
 argamasa
 argamasaba
 argamasad
@@ -42001,6 +42170,7 @@ arguyesen
 arguyeses
 arguyo
 arguyo|arguyó
+aria
 arias
 arica
 aricaba
@@ -42106,6 +42276,7 @@ arije
 arijes
 arilo
 arilos
+ario
 arios
 arique
 arique|ariqué
@@ -42183,6 +42354,8 @@ aristoso
 aristosos
 aritmetica|aritmética
 aritmetico|aritmético
+arje|arjé
+arla
 arlaba
 arlabais
 arlabamos|arlábamos
@@ -42230,12 +42403,17 @@ arlasen
 arlases
 arlaste
 arlasteis
+arle
+arle|arlé
 arleis|arléis
 arlemos
 arlen
 arlequin|arlequín
 arlequines
 arles
+arlo
+arlo|arló
+arma
 armaba
 armabais
 armabamos|armábamos
@@ -42315,6 +42493,8 @@ armatoste
 armatostes
 armazon|armazón
 armazones
+arme
+arme|armé
 armeis|arméis
 armella
 armellas
@@ -42387,6 +42567,8 @@ armiñes
 armiño
 armiño|armiñó
 armiños
+armo
+armo|armó
 armonia|armonía
 armonias|armonías
 armonica|armónica
@@ -42424,6 +42606,7 @@ armoricana
 armoricano
 armuelle
 armuelles
+arna
 arnas
 arnes|arnés
 arneses
@@ -42500,7 +42683,9 @@ aromes
 aromo
 aromo|aromó
 aromos
+aron
 arones|árones
+arpa
 arpaba
 arpabais
 arpabamos|arpábamos
@@ -42548,6 +42733,8 @@ arpasen
 arpases
 arpaste
 arpasteis
+arpe
+arpe|arpé
 arpegia
 arpegiaba
 arpegiaban
@@ -42604,6 +42791,8 @@ arpillera
 arpilleras
 arpista
 arpistas
+arpo
+arpo|arpó
 arpon|arpón
 arpona
 arponaba
@@ -43201,6 +43390,7 @@ arrayan|arrayán
 arrayanal
 arrayanes
 arrayaz
+arre
 arrea
 arreaba
 arreabais
@@ -45403,6 +45593,7 @@ arsenito
 arsenitos
 arseniuro
 arseniuros
+arte
 artefacto
 artefactos
 artejo
@@ -45686,6 +45877,7 @@ asaban
 asabas
 asaborir
 asaces
+asad
 asada
 asadas
 asadera
@@ -45894,10 +46086,12 @@ asalto|asaltó
 asamblea
 asambleas
 asamos
+asan
 asana
 asanas
 asando
 asandose|asándose
+asar
 asara
 asara|asará
 asarais
@@ -45933,6 +46127,7 @@ asaros
 asaros|ásaros
 asarse
 asarte
+asas
 asase
 asaseis
 asasemos|asásemos
@@ -45945,12 +46140,14 @@ asativas
 asativo
 asativos
 asayar
+asaz
 asbestina
 asbestinas
 asbestino
 asbestinos
 asbesto
 asbestos
+asca
 ascalonia
 ascalonias
 ascalonita
@@ -46006,6 +46203,7 @@ ascienden
 asciendes
 asciendo
 ascitis
+asco
 asconder
 ascos
 ascosa
@@ -46015,6 +46213,7 @@ ascoso
 ascosos
 ascua
 ascuas
+asea
 aseaba
 aseabais
 aseabamos|aseábamos
@@ -46220,6 +46419,8 @@ asedio|asedió
 asedios
 asedo
 asedo|asedó
+asee
+asee|aseé
 aseeis|aseéis
 aseemos
 aseen
@@ -46393,6 +46594,7 @@ asemejes
 asemejo
 asemejo|asemejó
 asemos
+asen
 asenderea
 asenderead
 asenderean
@@ -46478,6 +46680,8 @@ asentista
 asentistas
 asentiste
 asento|asentó
+aseo
+aseo|aseó
 aseos
 asepsia
 asepsias
@@ -46626,6 +46830,7 @@ asertores
 asertorio
 asertorios
 asertos
+ases
 asesa
 asesaba
 asesabais
@@ -46952,10 +47157,13 @@ asfixien
 asfixies
 asfixio
 asfixio|asfixió
+asga
 asgais|asgáis
 asgamos
 asgan
 asgas
+asgo
+asia|asía
 asiais|asíais
 asiamos|asíamos
 asian|asían
@@ -47004,6 +47212,7 @@ asibilen
 asibiles
 asibilo
 asibilo|asibiló
+asid
 asida
 asidas
 asidero
@@ -47206,6 +47415,7 @@ asimilo
 asimilo|asimiló
 asimismo
 asimos
+asin|asín
 asina
 asincrona|asíncrona
 asincronas|asíncronas
@@ -47231,6 +47441,8 @@ asintota|asíntota
 asintotas|asíntotas
 asintotica|asintótica
 asintotico|asintótico
+asio|asió
+asir
 asira|asirá
 asiran|asirán
 asiras|asirás
@@ -47249,6 +47461,7 @@ asirnos
 asiros
 asirse
 asirte
+asis|asís
 asista
 asistais|asistáis
 asistamos
@@ -47302,12 +47515,14 @@ asististe
 asisto
 asistolia
 asistolias
+asma
 asmar
 asmas
 asmatica|asmática
 asmaticas|asmáticas
 asmatico|asmático
 asmaticos|asmáticos
+asna
 asnacho
 asnachos
 asnado
@@ -47317,6 +47532,7 @@ asnales
 asnas
 asnico
 asnicos
+asno
 asnos
 asobarca
 asobarcaba
@@ -48029,6 +48245,7 @@ asotanes
 asotano
 asotano|asotanó
 asotilar
+aspa
 aspaba
 aspabais
 aspabamos|aspábamos
@@ -48087,6 +48304,8 @@ aspavento|aspaventó
 aspavienta
 aspaviente
 aspaviento
+aspe
+aspe|aspé
 aspea
 aspeaba
 aspeabais
@@ -48401,6 +48620,8 @@ aspirina
 aspirinas
 aspiro
 aspiro|aspiró
+aspo
+aspo|aspó
 aspro
 aspros
 asquea
@@ -48454,6 +48675,7 @@ asquerosa
 asquerosas
 asqueroso
 asquerosos
+asta
 astada
 astadas
 astado
@@ -49153,6 +49375,7 @@ atacir
 atacires
 ataco
 ataco|atacó
+atad
 atada
 atadas
 atadla
@@ -49535,6 +49758,7 @@ atame|átame
 atamiento
 atamientos
 atamos
+atan
 atanasia
 atanasias
 atancar
@@ -49576,6 +49800,7 @@ ataquizas
 ataquizase
 ataquizo
 ataquizo|ataquizó
+atar
 atara
 atara|atará
 atarace
@@ -49805,6 +50030,7 @@ atarugue|atarugué
 atarugueis|ataruguéis
 ataruguen
 atarugues
+atas
 atasca
 atascaba
 atascabais
@@ -49939,6 +50165,7 @@ atañesen
 atañia|atañía
 atañian|atañían
 ataño|atañó
+atea
 atear
 ateas
 atece
@@ -50040,6 +50267,7 @@ atemperes
 atempero
 atempero|atemperó
 atemporal
+aten
 atenace
 atenace|atenacé
 atenacea
@@ -50322,6 +50550,7 @@ atenuen|atenúen
 atenues|atenúes
 atenuo|atenuó
 atenuo|atenúo
+ateo
 ateos
 aterece
 atereced
@@ -50541,6 +50770,7 @@ aterrorice|aterroricé
 aterroriza
 aterrorizo
 aterrorizo|aterrorizó
+ates
 atesa
 atesaba
 atesabais
@@ -51406,6 +51636,7 @@ atletismo
 atletismos
 atmosfera|atmósfera
 atmosferas|atmósferas
+atoa
 atoaba
 atoabais
 atoabamos|atoábamos
@@ -51546,10 +51777,13 @@ atocinen
 atocines
 atocino
 atocino|atocinó
+atoe
+atoe|atoé
 atoeis|atoéis
 atoemos
 atoen
 atoes
+atol
 atoles
 atolla
 atollaba
@@ -51779,6 +52013,8 @@ atontoline
 atontoline|atontoliné
 atontolino
 atontolino|atontolinó
+atoo
+atoo|atoó
 atopica|atópica
 atopicas|atópicas
 atopico|atópico
@@ -52773,7 +53009,10 @@ atruenes
 atrueno
 atruhanada
 atruhanado
+atta
 attas
+atte
+atto
 atuendo
 atuendos
 atuera
@@ -52838,6 +53077,7 @@ atufen
 atufes
 atufo
 atufo|atufó
+atun|atún
 atunera
 atuneras
 atunero
@@ -53061,6 +53301,7 @@ atuvimos
 atuviste
 atuvisteis
 atuvo
+auca
 aucas
 auctorizar
 audaces
@@ -53152,6 +53393,7 @@ auditorias
 auditorias|auditorías
 auditorio
 auditorios
+auge
 auges
 augita
 augitas
@@ -53214,6 +53456,7 @@ augustales
 augustas
 augusto
 augustos
+aula
 aulaga
 aulagar
 aulagares
@@ -53337,6 +53580,7 @@ aumentese|auméntese
 aumento
 aumento|aumentó
 aumentos
+auna|aúna
 aunaba
 aunabais
 aunabamos|aunábamos
@@ -53388,11 +53632,16 @@ aunasen
 aunases
 aunaste
 aunasteis
+aune|auné
+aune|aúne
 auneis|aunéis
 aunemos
 aunen|aúnen
 aunes|aúnes
+auno|aunó
+auno|aúno
 aunque
+aupa|aúpa
 aupaba
 aupabais
 aupabamos|aupábamos
@@ -53444,10 +53693,15 @@ aupasen
 aupases
 aupaste
 aupasteis
+aupe|aupé
+aupe|aúpe
 aupeis|aupéis
 aupemos
 aupen|aúpen
 aupes|aúpes
+aupo|aupó
+aupo|aúpo
+aura
 auras
 aurea|áurea
 aureas|áureas
@@ -53647,6 +53901,7 @@ autismo
 autismos
 autista
 autistas
+auto
 autoajusta
 autoajuste
 autoajuste|autoajusté
@@ -54173,6 +54428,7 @@ avasallo
 avasallo|avasalló
 avatar
 avatares
+avda
 avece
 avece|avecé
 aveceis|avecéis
@@ -54335,6 +54591,7 @@ avellano|avellanó
 avellanos
 avemaria|avemaría
 avemarias|avemarías
+aven|avén
 avena
 avenaba
 avenabais
@@ -54664,6 +54921,7 @@ averroismo|averroísmo
 averrugada
 averrugado
 aversar
+aves
 avestica|avéstica
 avesticas|avésticas
 avestico|avéstico
@@ -54727,6 +54985,7 @@ avezaste
 avezasteis
 avezo
 avezo|avezó
+avia|avía
 aviaba
 aviabais
 aviabamos|aviábamos
@@ -54846,6 +55105,8 @@ avideces
 avidez
 avido|ávido
 avidos|ávidos
+avie|avié
+avie|avíe
 avieis|aviéis
 avieja
 aviejaba
@@ -55047,6 +55308,8 @@ avinimos
 aviniste
 avinisteis
 avino
+avio|avió
+avio|avío
 avion|avión
 aviones
 avioneta
@@ -55394,6 +55657,7 @@ avuguero
 avugueros
 avutarda
 avutardas
+axes
 axial
 axiales
 axialmente
@@ -55414,11 +55678,15 @@ axiomatico|axiomático
 axiomatiza
 axiomatizo
 axiomatizo|axiomatizó
+axis
+axon|axón
 axones
+ayas
 ayatola
 ayatola|ayatolá
 ayatolas
 ayatolas|ayatolás
+ayer
 ayeres
 ayerma
 ayermaba
@@ -55467,6 +55735,9 @@ ayermen
 ayermes
 ayermo
 ayermo|ayermó
+ayes
+ayos
+ayto
 ayuda
 ayudaba
 ayudabais
@@ -55889,6 +56160,7 @@ aznacho
 aznachos
 aznallo
 aznallos
+azoa
 azoaba
 azoabais
 azoabamos|azoábamos
@@ -55987,6 +56259,9 @@ azocaste
 azocasteis
 azoco
 azoco|azocó
+azoe
+azoe|azoé
+azoe|ázoe
 azoeis|azoéis
 azoemia
 azoemias
@@ -56161,12 +56436,15 @@ azolves
 azolvo
 azolvo|azolvó
 azomar
+azoo
+azoo|azoó
 azoque
 azoque|azoqué
 azoqueis|azoquéis
 azoquemos
 azoquen
 azoques
+azor
 azora
 azoraba
 azorabais
@@ -56271,6 +56549,7 @@ azorren
 azorres
 azorro
 azorro|azorró
+azos
 azota
 azotaba
 azotabais
@@ -56402,6 +56681,7 @@ azucenas
 azuces
 azuche
 azuches
+azud
 azudes
 azuela
 azuelan
@@ -56469,6 +56749,7 @@ azufrosa
 azufrosas
 azufroso
 azufrosos
+azul
 azula
 azulaba
 azulabais
@@ -56630,6 +56911,7 @@ azulonas
 azulones
 azumbre
 azumbres
+azur
 azures
 azurita
 azuritas
@@ -56827,6 +57109,7 @@ añejo|añejó
 añejos
 añicos
 añidir
+añil
 añila
 añilaba
 añilabais
@@ -56939,6 +57222,7 @@ añoren
 añores
 añoro
 añoro|añoró
+años
 añublar
 añuda
 añudaba
@@ -57042,6 +57326,7 @@ añusgueis|añusguéis
 añusguemos
 añusguen
 añusgues
+baba
 babas
 babaza
 babazas
@@ -57106,6 +57391,7 @@ babera
 baberas
 babero
 baberos
+babi
 babiana
 babianas
 babiano
@@ -57183,6 +57469,7 @@ babuchera
 babucheras
 babuchero
 babucheros
+baca
 bacalada
 bacaladas
 bacaladera
@@ -57415,6 +57702,7 @@ baezana
 baezanas
 baezano
 baezanos
+baga
 bagaba
 bagabais
 bagabamos|bagábamos
@@ -57472,6 +57760,8 @@ bagatela
 bagatelas
 bagazo
 bagazos
+bago
+bago|bagó
 bagre
 bagres
 bague
@@ -57593,6 +57883,8 @@ bailoteo
 bailoteo|bailoteó
 baipas|baipás
 baipases
+baja
+baja|bajá
 bajaba
 bajabais
 bajabamos|bajábamos
@@ -57659,6 +57951,8 @@ bajases
 bajaste
 bajasteis
 bajate|bájate
+baje
+baje|bajé
 bajeis|bajéis
 bajel
 bajelero
@@ -57688,6 +57982,8 @@ bajita
 bajitas
 bajito
 bajitos
+bajo
+bajo|bajó
 bajoca
 bajocas
 bajon|bajón
@@ -57702,6 +57998,7 @@ bajuno
 bajunos
 bajura
 bajuras
+bala
 balaba
 balabais
 balabamos|balábamos
@@ -58199,6 +58496,8 @@ baldoso|baldosó
 baldragas
 balduque
 balduques
+bale
+bale|balé
 balea
 baleaba
 baleabais
@@ -58449,6 +58748,8 @@ balnearia
 balnearias
 balneario
 balnearios
+balo
+balo|baló
 balompie|balompié
 balompies|balompiés
 balon|balón
@@ -58878,6 +59179,7 @@ banzo
 banzos
 baobab
 baobabs
+baos
 baptismo
 baptismos
 baptista
@@ -59623,6 +59925,7 @@ barnizases
 barnizaste
 barnizo
 barnizo|barnizó
+baro
 barometro|barómetro
 barometros|barómetros
 baron|barón
@@ -60101,6 +60404,7 @@ barzonees
 barzoneo
 barzoneo|barzoneó
 barzones
+basa
 basaba
 basabais
 basabamos|basábamos
@@ -60220,6 +60524,8 @@ basculen
 bascules
 basculo
 basculo|basculó
+base
+base|basé
 baseis|baséis
 basemos
 basen
@@ -60241,6 +60547,8 @@ basilio
 basilios
 basilisco
 basiliscos
+baso
+baso|basó
 basquea
 basqueaba
 basqueaban
@@ -60519,6 +60827,7 @@ basurera
 basureras
 basurero
 basureros
+bata
 batacazo
 batacazos
 batahola
@@ -60675,6 +60984,7 @@ batato
 batatos
 batayola
 batayolas
+bate
 batea
 bateaba
 bateabais
@@ -60746,6 +61056,7 @@ baterias|baterías
 baterista
 bateristas
 bates
+bati|batí
 batia|batía
 batiais|batíais
 batiamos|batíamos
@@ -60836,6 +61147,7 @@ batista
 batistas
 batiste
 batisteis
+bato
 batoja
 batojaba
 batojabais
@@ -60969,6 +61281,7 @@ batuta
 batutas
 baudio
 baudios
+baul|baúl
 baulero
 bauleros
 baules|baúles
@@ -61032,6 +61345,7 @@ bavara|bávara
 bavaras|bávaras
 bavaro|bávaro
 bavaros|bávaros
+baya
 bayal
 bayales
 bayas
@@ -61039,6 +61353,7 @@ bayeta
 bayetas
 bayeton|bayetón
 bayetones
+bayo
 bayoco
 bayocos
 bayoneta
@@ -61051,9 +61366,11 @@ bayosa
 bayosas
 bayuca
 bayucas
+baza
 bazar
 bazares
 bazas
+bazo
 bazofia
 bazofias
 bazos
@@ -61104,6 +61421,7 @@ bazuqueis|bazuquéis
 bazuquemos
 bazuquen
 bazuques
+baña
 bañaba
 bañabais
 bañabamos|bañábamos
@@ -61167,6 +61485,8 @@ bañases
 bañaste
 bañasteis
 bañate|báñate
+bañe
+bañe|bañé
 bañeis|bañéis
 bañemonos|bañémonos
 bañemos
@@ -61180,6 +61500,8 @@ bañes
 bañese|báñese
 bañista
 bañistas
+baño
+baño|bañó
 baños
 beaciense
 beacienses
@@ -61208,10 +61530,13 @@ beatitud
 beatitudes
 beato
 beatos
+beba
 bebais|bebáis
 bebamos
 beban
 bebas
+bebe
+bebe|bebé
 bebed
 bebedera
 bebederas
@@ -61246,6 +61571,7 @@ beberse
 bebes
 bebes|bebés
 bebestible
+bebi|bebí
 bebia|bebía
 bebiais|bebíais
 bebiamos|bebíamos
@@ -61278,11 +61604,13 @@ bebio|bebió
 bebiste
 bebisteis
 bebistrajo
+bebo
 beborrotea
 beborrotee
 beborrotee|beborroteé
 beborroteo
 beborroteo|beborroteó
+beca
 becaba
 becabais
 becabamos|becábamos
@@ -61346,6 +61674,8 @@ becerril
 becerriles
 becerro
 becerros
+beco
+beco|becó
 becoquino
 becoquinos
 becquerel
@@ -61368,6 +61698,7 @@ beduino
 beduinos
 beduro
 beduros
+befa
 befaba
 befabais
 befabamos|befábamos
@@ -61415,12 +61746,16 @@ befasen
 befases
 befaste
 befasteis
+befe
+befe|befé
 befedad
 befedades
 befeis|beféis
 befemos
 befen
 befes
+befo
+befo|befó
 befos
 begarda
 begardas
@@ -61431,6 +61766,7 @@ begonias
 behetria|behetría
 behetrias|behetrías
 beige
+beis
 beisbol|béisbol
 beisboles|béisboles
 bejarana
@@ -61978,6 +62314,7 @@ berzal
 berzales
 berzas
 berzotas
+besa
 besaba
 besabais
 besabamos|besábamos
@@ -62043,12 +62380,16 @@ besases
 besaste
 besasteis
 besate|bésate
+bese
+bese|besé
 beseis|beséis
 besemos
 besen
 beses
 besico
 besicos
+beso
+beso|besó
 besos
 bestezuela
 bestia
@@ -62138,6 +62479,7 @@ besuquen
 besuqueo
 besuqueo|besuqueó
 besuques
+beta
 betas
 betel
 beteles
@@ -62169,6 +62511,7 @@ biberon|biberón
 biberones
 bibijagua
 bibijaguas
+bibl
 biblia
 biblias
 biblica|bíblica
@@ -62183,6 +62526,7 @@ bichero
 bicheros
 bicho
 bichos
+bici
 bicicleta
 bicicletas
 bicis
@@ -62195,6 +62539,7 @@ bicoquetes
 bicorne
 bicornes
 bicultural
+bide|bidé
 bidente
 bidentes
 bides|bidés
@@ -62255,6 +62600,7 @@ bielgo
 bielgos
 bielorrusa
 bielorruso
+bien
 bienal
 bienales
 bienes
@@ -62304,6 +62650,7 @@ bienvivis|bienvivís
 bienvivo
 bierzo
 bierzos
+bies
 bieses
 bifida|bífida
 bifidas|bífidas
@@ -62354,6 +62701,7 @@ bifurque|bifurqué
 bifurqueis|bifurquéis
 bifurquen
 bifurques
+biga
 bigama|bígama
 bigamas|bígamas
 bigamia
@@ -62546,6 +62894,7 @@ bimembres
 bimestral
 bimestre
 bimestres
+bina
 binaba
 binabais
 binabamos|binábamos
@@ -62599,12 +62948,16 @@ binasen
 binases
 binaste
 binasteis
+bine
+bine|biné
 bineis|binéis
 binemos
 binen
 bines
 bingo
 bingos
+bino
+bino|binó
 binocular
 binomio
 binomios
@@ -62765,6 +63118,7 @@ birretina
 birretinas
 birria
 birrias
+bisa
 bisaba
 bisabais
 bisabamos|bisábamos
@@ -62887,6 +63241,8 @@ bisbiseo|bisbiseó
 bisbises
 bisbiso
 bisbiso|bisbisó
+bise
+bise|bisé
 biseca
 bisecaba
 bisecabais
@@ -63005,6 +63361,8 @@ bisnieta
 bisnietas
 bisnieto
 bisnietos
+biso
+biso|bisó
 bisoja
 bisojas
 bisojo
@@ -63024,6 +63382,7 @@ bisurco
 bisurcos
 bisuteria|bisutería
 bisuterias|bisuterías
+bita
 bitaba
 bitabais
 bitabamos|bitábamos
@@ -63077,6 +63436,8 @@ bitaste
 bitasteis
 bitcoin|bitcóin
 bitcoines|bitcóines
+bite
+bite|bité
 biteis|bitéis
 bitemos
 biten
@@ -63085,8 +63446,11 @@ bitinia
 bitinias
 bitinio
 bitinios
+bito
+bito|bitó
 bitongo
 bitongos
+bits
 bituminosa
 bituminoso
 biunivoca|biunívoca
@@ -63559,6 +63923,7 @@ blenda
 blendas
 blenorrea
 blenorreas
+bles
 blinca
 blincaba
 blincabais
@@ -63657,10 +64022,12 @@ blinquen
 blinques
 blister|blíster
 blisteres|blísteres
+bloc
 bloca
 blocao
 blocaos
 blocas
+blog
 blogs
 bloguera
 blogueras
@@ -63726,8 +64093,10 @@ boalar
 boalares
 boardilla
 boardillas
+boas
 boato
 boatos
+boba
 bobada
 bobadas
 bobalicon|bobalicón
@@ -63841,7 +64210,9 @@ bobinen
 bobines
 bobino
 bobino|bobinó
+bobo
 bobos
+boca
 bocabajo
 bocabarra
 bocabarras
@@ -64200,7 +64571,9 @@ bocuda
 bocudas
 bocudo
 bocudos
+boda
 bodas
+bode
 bodega
 bodegas
 bodegon|bodegón
@@ -64228,6 +64601,7 @@ bodrio
 bodrios
 boezuelo
 boezuelos
+bofa
 bofaba
 bofabais
 bofabamos|bofábamos
@@ -64275,6 +64649,8 @@ bofasen
 bofases
 bofaste
 bofasteis
+bofe
+bofe|bofé
 bofeis|boféis
 bofemos
 bofen
@@ -64287,7 +64663,10 @@ bofeton|bofetón
 bofetones
 bofia
 bofias
+bofo
+bofo|bofó
 bofos
+boga
 bogaba
 bogabais
 bogabamos|bogábamos
@@ -64337,6 +64716,8 @@ bogaste
 bogasteis
 bogavante
 bogavantes
+bogo
+bogo|bogó
 bogotana
 bogotanas
 bogotano
@@ -64379,11 +64760,13 @@ boicoteo
 boicoteo|boicoteó
 boicoteos
 boicots
+boil|boíl
 boiles|boíles
 boina
 boinas
 boira
 boiras
+boja
 bojaba
 bojabais
 bojabamos|bojábamos
@@ -64431,6 +64814,8 @@ bojasen
 bojases
 bojaste
 bojasteis
+boje
+boje|bojé
 bojea
 bojeaba
 bojeabais
@@ -64495,6 +64880,9 @@ bojeos
 bojes
 bojiganga
 bojigangas
+bojo
+bojo|bojó
+bola
 bolaga
 bolagar
 bolagares
@@ -64776,6 +65164,7 @@ bollo|bolló
 bollon|bollón
 bollones
 bollos
+bolo
 bolonio
 bolonios
 bolos
@@ -64952,6 +65341,7 @@ bonito
 bonitos
 bonizo
 bonizos
+bono
 bononiense
 bonos
 bonote
@@ -64963,6 +65353,7 @@ booleana
 booleanas
 booleano
 booleanos
+boom
 boquea
 boqueaba
 boqueabais
@@ -65335,6 +65726,7 @@ bornes
 borni|borní
 bornies|borníes
 bornis|bornís
+boro
 borona
 boronas
 boros
@@ -65595,6 +65987,7 @@ bostezo|bostezó
 bostezos
 bostoniana
 bostoniano
+bota
 botaba
 botabais
 botabamos|botábamos
@@ -65675,6 +66068,8 @@ botavante
 botavantes
 botavara
 botavaras
+bote
+bote|boté
 boteis|botéis
 botella
 botellas
@@ -65721,6 +66116,8 @@ botineros
 botines
 botiquin|botiquín
 botiquines
+boto
+boto|botó
 boton|botón
 botonadura
 botonaza
@@ -65815,6 +66212,7 @@ boxeo|boxeó
 boxeos
 boxer|bóxer
 boxeres|bóxeres
+boya
 boyaba
 boyabais
 boyabamos|boyábamos
@@ -65872,6 +66270,8 @@ boyasen
 boyases
 boyaste
 boyasteis
+boye
+boye|boyé
 boyeis|boyéis
 boyemos
 boyen
@@ -65880,15 +66280,19 @@ boyeras
 boyero
 boyeros
 boyes
+boyo
+boyo|boyó
 boyuna
 boyunas
 boyuno
 boyunos
+boza
 bozal
 bozalejo
 bozalejos
 bozales
 bozas
+bozo
 bozos
 boñiga
 boñigar
@@ -66282,6 +66686,7 @@ brazo
 brazos
 brazuelo
 brazuelos
+brea
 breaba
 breabais
 breabamos|breábamos
@@ -66343,6 +66748,8 @@ brecha
 brechas
 brechero
 brecheros
+bree
+bree|breé
 breeis|breéis
 breemos
 breen
@@ -66402,7 +66809,10 @@ bregueis|breguéis
 breguemos
 breguen
 bregues
+bren
 brenes
+breo
+breo|breó
 breque
 breques
 bresca
@@ -66587,6 +66997,7 @@ brigaderos
 brigadier
 brigantina
 brigantino
+brik
 brilla
 brillaba
 brillabais
@@ -66748,6 +67159,7 @@ brinquiño
 brinquiños
 brinza
 brinzas
+brio|brío
 briol
 brioles
 briologa|brióloga
@@ -67601,6 +68013,7 @@ bruño
 bruño|bruñó
 buaro
 buaros
+buba
 bubalo|búbalo
 bubalos|búbalos
 bubas
@@ -67619,6 +68032,8 @@ bucardo
 bucardos
 bucare
 bucares
+buce
+buce|bucé
 bucea
 buceaba
 buceabais
@@ -67691,6 +68106,7 @@ buche
 buches
 bucle
 bucles
+buco
 bucolica|bucólica
 bucolicas|bucólicas
 bucolico|bucólico
@@ -67698,6 +68114,7 @@ bucolicos|bucólicos
 bucolismo
 bucolismos
 bucos
+buda
 budas
 budin|budín
 budines
@@ -67707,6 +68124,7 @@ budismo
 budismos
 budista
 budistas
+buen
 buena
 buenamente
 buenas
@@ -67719,7 +68137,9 @@ buenisimo|buenísimo
 buenisimos|buenísimos
 bueno
 buenos
+buey
 bueyes
+bufa
 bufaba
 bufabais
 bufabamos|bufábamos
@@ -67777,6 +68197,8 @@ bufasen
 bufases
 bufaste
 bufasteis
+bufe
+bufe|bufé
 bufeis|buféis
 bufemos
 bufen
@@ -67787,6 +68209,8 @@ bufete
 bufetes
 bufido
 bufidos
+bufo
+bufo|bufó
 bufon|bufón
 bufona
 bufonada
@@ -67868,6 +68292,7 @@ buharda
 buhardas
 buharro
 buharros
+buho|búho
 buhonera
 buhoneras
 buhoneria|buhonería
@@ -67883,6 +68308,7 @@ buitreros
 buitres
 buitron|buitrón
 buitrones
+buje
 bujeda
 bujedas
 bujedo
@@ -67896,6 +68322,7 @@ bujier
 bujieres
 bujieria|bujiería
 bujierias|bujierías
+bula
 bular
 bulario
 bularios
@@ -67993,6 +68420,7 @@ bulliste
 bullisteis
 bullo
 bullo|bulló
+bulo
 bulos
 bulto
 bultos
@@ -68059,6 +68487,7 @@ burgundia
 burgundias
 burgundio
 burgundios
+buri|burí
 buriel
 burieles
 buries|buríes
@@ -68344,7 +68773,9 @@ butifarra
 butifarras
 butrino
 butrinos
+buyo
 buyos
+buza
 buzaba
 buzabais
 buzabamos|buzábamos
@@ -68395,6 +68826,8 @@ buzasen
 buzases
 buzaste
 buzasteis
+buzo
+buzo|buzó
 buzon|buzón
 buzonea
 buzoneaba
@@ -68445,6 +68878,7 @@ buñueliana
 buñueliano
 buñuelo
 buñuelos
+byte
 bytes
 cabal
 cabala|cábala
@@ -68558,6 +68992,7 @@ cabañas
 cabañil
 cabañiles
 cabañuelas
+cabe
 cabear
 cabecea
 cabeceaba
@@ -68787,6 +69222,7 @@ cablegrama
 cableo
 cableo|cableó
 cables
+cabo
 cabos
 cabotaje
 cabotajes
@@ -68986,6 +69422,7 @@ cabruño
 cabruño|cabruñó
 cabuya
 cabuyas
+caca
 cacahuete
 cacahuetes
 cacao
@@ -69034,6 +69471,8 @@ cacareo|cacareó
 cacas
 cacatua|cacatúa
 cacatuas|cacatúas
+cace
+cace|cacé
 cacea
 caceaba
 caceabais
@@ -69363,6 +69802,7 @@ caciques
 caciquil
 caciquiles
 caciquismo
+caco
 cacodilato
 cacodilico|cacodílico
 cacodilo
@@ -69384,6 +69824,7 @@ cactus
 cacumen
 cacumenes|cacúmenes
 cacuminal
+cada
 cadahalso
 cadahalsos
 cadalso
@@ -69412,6 +69853,7 @@ caderas
 caderillas
 cadete
 cadetes
+cadi|cadí
 cadiazgo
 cadiazgos
 cadies|cadíes
@@ -69476,6 +69918,7 @@ caduqueis|caduquéis
 caduquemos
 caduquen
 caduques
+caed
 caediza
 caedizas
 caedizo
@@ -69484,7 +69927,9 @@ caedura
 caeduras
 caeis|caéis
 caemos
+caen
 caeos
+caer
 caera|caerá
 caeran|caerán
 caeras|caerás
@@ -69501,7 +69946,9 @@ caernos
 caeros
 caerse
 caerte
+caes
 caete|cáete
+cafe|café
 cafeina|cafeína
 cafeinas|cafeínas
 cafes|cafés
@@ -69566,6 +70013,7 @@ cafre
 cafres
 caftan|caftán
 caftanes
+caga
 cagaaceite
 cagaba
 cagabais
@@ -69646,6 +70094,8 @@ cagatinta
 cagatintas
 cagatorio
 cagatorios
+cago
+cago|cagó
 cague
 cague|cagué
 cagueis|caguéis
@@ -69654,6 +70104,7 @@ caguen
 cagues
 cahita|cahíta
 cahitas|cahítas
+caia|caía
 caiais|caíais
 caiamos|caíamos
 caian|caían
@@ -69721,6 +70172,8 @@ cairelo
 cairelo|caireló
 caiste|caíste
 caisteis|caísteis
+caja
+caja|cajá
 cajas
 cajas|cajás
 cajel
@@ -69747,6 +70200,7 @@ cajonerias|cajonerías
 cajonero
 cajoneros
 cajones
+cala
 calaba
 calabacea
 calabacead
@@ -70295,6 +70749,8 @@ caldoso
 caldosos
 calducho
 calduchos
+cale
+cale|calé
 caledonia
 caledonias
 caledonio
@@ -70761,6 +71217,8 @@ calmuda
 calmudas
 calmudo
 calmudos
+calo
+calo|caló
 calofila
 calofilas
 calofilo
@@ -70984,6 +71442,7 @@ calzon|calzón
 calzonazos
 calzones
 calzorras
+cama
 camada
 camadas
 camafeo
@@ -71649,6 +72108,7 @@ camuflo
 camuflo|camufló
 camuza
 camuzas
+cana
 canadiense
 canal
 canalada
@@ -72267,6 +72727,7 @@ canjeo
 canjeo|canjeó
 canjes
 canmiar
+cano
 canoa
 canoas
 canoera
@@ -72761,10 +73222,12 @@ caobilla
 caobillas
 caolin|caolín
 caolines
+caos
 caotica|caótica
 caoticas|caóticas
 caotico|caótico
 caoticos|caóticos
+capa
 capaba
 capabais
 capabamos|capábamos
@@ -72911,6 +73374,8 @@ capciosa
 capciosas
 capcioso
 capciosos
+cape
+cape|capé
 capea
 capeaba
 capeabais
@@ -73092,6 +73557,8 @@ capitulo
 capitulo|capituló
 capitulo|capítulo
 capitulos|capítulos
+capo
+capo|capó
 capola
 capolaba
 capolabais
@@ -73516,6 +73983,7 @@ caquexia
 caquexias
 caqui
 caquis
+cara
 caraba
 carabao
 carabaos
@@ -74700,6 +75168,7 @@ carnudo
 carnudos
 carnuza
 carnuzas
+caro
 carocha
 carochaba
 carochaban
@@ -75259,6 +75728,7 @@ carvallar
 carvalledo
 carvallo
 carvallos
+casa
 casaba
 casabais
 casabamos|casábamos
@@ -75443,6 +75913,8 @@ casco|cascó
 cascos
 cascote
 cascotes
+case
+case|casé
 caseacion|caseación
 caseifica
 caseificad
@@ -75480,6 +75952,7 @@ caseto
 caseton|casetón
 casetones
 casetos
+casi
 casia
 casias
 casiller
@@ -75497,6 +75970,8 @@ casinos
 casita
 casitas
 casiterita
+caso
+caso|casó
 casona
 casonas
 casorio
@@ -75704,6 +76179,7 @@ casulla
 casullas
 casullero
 casulleros
+cata
 cataba
 catabais
 catabamos|catábamos
@@ -75874,6 +76350,8 @@ catatonico|catatónico
 cataviento
 catavino
 catavinos
+cate
+cate|caté
 catea
 cateaba
 cateabais
@@ -75987,6 +76465,8 @@ cationes
 catite
 catites
 cativar
+cato
+cato|cató
 catodica|catódica
 catodicas|catódicas
 catodico|catódico
@@ -76333,6 +76813,7 @@ cautivo|cautivó
 cautivos
 cauto
 cautos
+cava
 cavaba
 cavabais
 cavabamos|cavábamos
@@ -76388,6 +76869,8 @@ cavasen
 cavases
 cavaste
 cavasteis
+cave
+cave|cavé
 caveis|cavéis
 cavemos
 caven
@@ -76456,6 +76939,8 @@ cavilosa
 cavilosas
 caviloso
 cavilosos
+cavo
+cavo|cavó
 cavos
 cayada
 cayadas
@@ -76485,9 +76970,12 @@ cayeseis
 cayesemos|cayésemos
 cayesen
 cayeses
+cayo
+cayo|cayó
 cayos
 cayote
 cayotes
+caza
 cazaba
 cazabais
 cazabamos|cazábamos
@@ -76574,6 +77062,8 @@ cazcaleo
 cazcaleo|cazcaleó
 cazcarria
 cazcarrias
+cazo
+cazo|cazó
 cazolada
 cazoladas
 cazoleja
@@ -76654,6 +77144,7 @@ cazurreo|cazurreó
 cazurro
 cazurros
 cazuz
+caña
 cañacoro
 cañacoros
 cañada
@@ -76750,6 +77241,7 @@ cañiza
 cañizas
 cañizo
 cañizos
+caño
 cañocazo
 cañocazos
 cañon|cañón
@@ -76801,6 +77293,8 @@ cañones
 caños
 cañuto
 cañutos
+ceas
+ceba
 cebaba
 cebabais
 cebabamos|cebábamos
@@ -76911,6 +77405,8 @@ cebasen
 cebases
 cebaste
 cebasteis
+cebe
+cebe|cebé
 cebeis|cebéis
 cebellina
 cebellinas
@@ -76919,6 +77415,8 @@ ceben
 cebero
 ceberos
 cebes
+cebo
+cebo|cebó
 cebolla
 cebollada
 cebolladas
@@ -76952,6 +77450,7 @@ cebuano
 cebuanos
 ceburro
 ceburros
+ceca
 cecal
 cecales
 cecas
@@ -77063,6 +77562,7 @@ cecinen
 cecines
 cecino
 cecino|cecinó
+ceda
 cedacea
 cedaceaba
 cedaceaban
@@ -77111,6 +77611,7 @@ cedan
 cedas
 cedazo
 cedazos
+cede
 ceded
 cedeis|cedéis
 cedemos
@@ -77131,6 +77632,7 @@ cederian|cederían
 cederias|cederías
 cederse
 cedes
+cedi|cedí
 cedia|cedía
 cediais|cedíais
 cediamos|cedíamos
@@ -77166,6 +77668,7 @@ cediza
 cedizas
 cedizo
 cedizos
+cedo
 cedride|cédride
 cedrides|cédrides
 cedrito
@@ -77244,6 +77747,7 @@ cefeo
 cefeo|cefeó
 cefiro|céfiro
 cefiros|céfiros
+cefo
 cefos
 cegaba
 cegabais
@@ -77303,6 +77807,7 @@ cegata
 cegatas
 cegato
 cegatos
+cego|cegó
 cegue|cegué
 ceguedad
 ceguedades
@@ -77318,6 +77823,7 @@ ceilanes|ceilanés
 ceilanesa
 ceilanesas
 ceilaneses
+ceja
 cejaba
 cejabais
 cejabamos|cejábamos
@@ -77369,6 +77875,8 @@ cejasen
 cejases
 cejaste
 cejasteis
+ceje
+ceje|cejé
 cejeis|cejéis
 cejemos
 cejen
@@ -77379,12 +77887,15 @@ cejijunto
 cejijuntos
 cejilla
 cejillas
+cejo
+cejo|cejó
 cejuda
 cejudas
 cejudo
 cejudos
 cejuela
 cejuelas
+cela
 celaba
 celabais
 celabamos|celábamos
@@ -77440,6 +77951,8 @@ celastro
 celastros
 celda
 celdas
+cele
+cele|celé
 celebra
 celebraba
 celebraban
@@ -77551,6 +78064,8 @@ cellisquee
 cellisquee|cellisqueé
 cellisqueo
 cellisqueo|cellisqueó
+celo
+celo|celó
 celofan|celofán
 celofanes
 celos
@@ -77644,6 +78159,7 @@ cementosa
 cementosas
 cementoso
 cementosos
+cena
 cenaba
 cenabais
 cenabamos|cenábamos
@@ -77777,6 +78293,8 @@ cendren
 cendres
 cendro
 cendro|cendró
+cene
+cene|cené
 cenefa
 cenefas
 cenega
@@ -77854,6 +78372,8 @@ cenizosa
 cenizosas
 cenizoso
 cenizosos
+ceno
+ceno|cenó
 cenobial
 cenobiales
 cenobio
@@ -77983,6 +78503,8 @@ censures
 censurista
 censuro
 censuro|censuró
+cent
+cent|cént
 centaura
 centauras
 centaurea
@@ -78200,6 +78722,7 @@ centurias
 centurion|centurión
 cenzontle
 cenzontles
+cepa
 cepas
 cepeda
 cepedas
@@ -78252,6 +78775,7 @@ cepillo
 cepillo|cepilló
 cepita
 cepitas
+cepo
 ceporro
 ceporros
 cepos
@@ -78262,6 +78786,7 @@ cequiajes
 cequias
 cequies|cequíes
 cequis|cequís
+cera
 ceramica|cerámica
 ceramicas|cerámicas
 ceramico|cerámico
@@ -78779,6 +79304,7 @@ cerniste
 cernisteis
 cerno
 cernos
+cero
 ceroma
 ceromancia
 ceromas
@@ -79053,6 +79579,7 @@ cervuna
 cervunas
 cervuno
 cervunos
+cesa
 cesaba
 cesabais
 cesabamos|cesábamos
@@ -79122,6 +79649,8 @@ cesasen
 cesases
 cesaste
 cesasteis
+cese
+cese|cesé
 ceseis|ceséis
 cesemos
 cesen
@@ -79132,6 +79661,8 @@ cesionaria
 cesionario
 cesiones
 cesios
+ceso
+ceso|cesó
 cesped|césped
 cespede|céspede
 cespedes|céspedes
@@ -79179,6 +79710,7 @@ cetros
 ceuti|ceutí
 ceuties|ceutíes
 ceutis|ceutís
+ceña
 ceñaba
 ceñabais
 ceñabamos|ceñábamos
@@ -79226,10 +79758,13 @@ ceñasen
 ceñases
 ceñaste
 ceñasteis
+ceñe
+ceñe|ceñé
 ceñeis|ceñéis
 ceñemos
 ceñen
 ceñes
+ceñi|ceñí
 ceñia|ceñía
 ceñiais|ceñíais
 ceñiamos|ceñíamos
@@ -79263,6 +79798,8 @@ ceñirte
 ceñis|ceñís
 ceñiste
 ceñisteis
+ceño
+ceño|ceñó
 ceños
 ceñuda
 ceñudas
@@ -79471,6 +80008,7 @@ chafo
 chafo|chafó
 chaira
 chairas
+chal
 chala
 chalaba
 chalabais
@@ -80679,6 +81217,7 @@ charrua|charrúa
 charruas|charrúas
 charter|chárter
 chartreuse
+chas
 chasca
 chascaba
 chascabais
@@ -80840,6 +81379,7 @@ chasqueo|chasqueó
 chasques
 chasquido
 chasquidos
+chat
 chata
 chatarra
 chatarras
@@ -80978,6 +81518,7 @@ checheno
 chechenos
 checo
 checos
+chef
 chefs
 chelin|chelín
 chelines
@@ -81071,10 +81612,12 @@ cherches
 chercho
 chercho|cherchó
 cherriar
+ches
 cheviot
 cheviots
 chibcha
 chibchas
+chic
 chica
 chicana
 chicanas
@@ -81258,6 +81801,7 @@ chigre
 chigres
 chihuahua
 chihuahuas
+chii|chií
 chiies|chiíes
 chiis|chiís
 chiismo
@@ -81542,6 +82086,7 @@ chingues
 chino
 chino|chinó
 chinos
+chip
 chipriota
 chipriotas
 chips
@@ -81798,6 +82343,7 @@ chirumbas
 chirumbela
 chirumen
 chirumenes|chirúmenes
+chis
 chisca
 chiscaba
 chiscabais
@@ -83183,6 +83729,7 @@ churrusque
 churrusque|churrusqué
 churumbel
 churumbela
+chus
 chusca
 chuscada
 chuscadas
@@ -83193,6 +83740,7 @@ chusma
 chusmas
 chusquero
 chusqueros
+chut
 chuta
 chutaba
 chutabais
@@ -83299,12 +83847,14 @@ ciabogue|ciabogué
 ciabogueis|ciaboguéis
 ciaboguen
 ciabogues
+ciad
 ciada
 ciadas
 ciado
 ciados
 ciais|ciáis
 ciamos
+cian|cían
 cianato
 cianatos
 ciando
@@ -83323,6 +83873,7 @@ cianitas
 cianosis
 cianuro
 cianuros
+ciar
 ciara
 ciara|ciará
 ciarais
@@ -83346,6 +83897,7 @@ ciarian|ciarían
 ciarias|ciarías
 ciaron
 ciarse
+cias|cías
 ciase
 ciaseis
 ciasemos|ciásemos
@@ -83543,6 +84095,8 @@ cielo
 cielos
 ciemos
 ciempies|ciempiés
+cien
+cien|cíen
 cienaga|ciénaga
 cienagas|ciénagas
 ciencia
@@ -83588,6 +84142,7 @@ ciervos
 cierzas
 cierzo
 cierzos
+cies|cíes
 cifosis
 cifra
 cifraba
@@ -83754,6 +84309,7 @@ cillerero
 cillereros
 cillero
 cilleros
+cima
 cimacio
 cimacios
 cimar
@@ -83982,6 +84538,7 @@ cinamico|cinámico
 cinamicos|cinámicos
 cinamomo
 cinamomos
+cinc
 cinca
 cincada
 cincadas
@@ -84088,6 +84645,7 @@ cincos
 cincuenta
 cincuentas
 cincuenton|cincuentón
+cine
 cineasta
 cineastas
 cinema
@@ -84318,6 +84876,7 @@ ciperacea|ciperácea
 ciperaceas|ciperáceas
 ciperaceo|ciperáceo
 ciperaceos|ciperáceos
+cipo
 cipos
 cipota
 cipotas
@@ -84654,6 +85213,7 @@ cistineos|cistíneos
 cistitis
 cisura
 cisuras
+cita
 citaba
 citabais
 citabamos|citábamos
@@ -84726,6 +85286,8 @@ citasen
 citases
 citaste
 citasteis
+cite
+cite|cité
 citeis|citéis
 citemos
 citen
@@ -84736,6 +85298,8 @@ citereos
 citerior
 citeriores
 cites
+cito
+cito|citó
 citocromo
 citocromos
 citola|cítola
@@ -84927,6 +85491,7 @@ cizañeros
 cizañes
 cizaño
 cizaño|cizañó
+ciña
 ciñais|ciñáis
 ciñamonos|ciñámonos
 ciñamos
@@ -84934,6 +85499,7 @@ ciñan
 ciñanse|cíñanse
 ciñas
 ciñase|cíñase
+ciñe
 ciñen
 ciñendo
 ciñendome|ciñéndome
@@ -84957,6 +85523,9 @@ ciñeseis
 ciñesemos|ciñésemos
 ciñesen
 ciñeses
+ciño
+ciño|ciñó
+clac
 clacs
 clama
 clamaba
@@ -85042,6 +85611,7 @@ clamorosa
 clamorosas
 clamoroso
 clamorosos
+clan
 clanes
 claque
 claque|claqué
@@ -85399,6 +85969,7 @@ clerigos|clérigos
 clero
 clerofobia
 cleros
+clic
 cliche|cliché
 cliches|clichés
 clics
@@ -85432,6 +86003,7 @@ clinicas|clínicas
 clinico|clínico
 clinicos|clínicos
 clinopodio
+clip
 clipeo|clípeo
 clipeos|clípeos
 cliper|clíper
@@ -85505,6 +86077,7 @@ clitoriano
 clitoris|clítoris
 cloaca
 cloacas
+cloc
 clocaba
 clocabais
 clocabamos|clocábamos
@@ -85550,6 +86123,7 @@ clocases
 clocaste
 clocasteis
 cloco|clocó
+clon
 clona
 clonaba
 clonabais
@@ -85765,6 +86339,7 @@ clorures
 cloruro
 cloruro|cloruró
 cloruros
+club
 clubes
 clubs
 clueca
@@ -86013,11 +86588,13 @@ coarten
 coartes
 coarto
 coarto|coartó
+coas
 coati|coatí
 coaties|coatíes
 coatis|coatís
 coautoria|coautoría
 coautorias|coautorías
+coba
 cobaltina
 cobaltinas
 cobalto
@@ -86247,6 +86824,7 @@ cobrizos
 cobro
 cobro|cobró
 cobros
+coca
 cocaba
 cocabais
 cocabamos|cocábamos
@@ -86468,6 +87046,7 @@ cocho
 cochos
 cochura
 cochuras
+coci|cocí
 cocia|cocía
 cociais|cocíais
 cociamos|cocíamos
@@ -86561,6 +87140,8 @@ coclear
 cocleares
 coclearia
 coclearias
+coco
+coco|cocó
 cocodrilo
 cocodrilos
 cocos
@@ -86578,6 +87159,7 @@ cocteleras
 cocteles|cócteles
 cocuyo
 cocuyos
+coda
 codadura
 codaduras
 codal
@@ -86747,6 +87329,7 @@ codirijais|codirijáis
 codirijan
 codirijas
 codirijo
+codo
 codornices
 codorniz
 codorno
@@ -86839,6 +87422,7 @@ coextendio|coextendió
 coextienda
 coextiende
 coextiendo
+cofa
 cofas
 cofia
 cofiador
@@ -86901,6 +87485,7 @@ cofunden
 cofundes
 cofundo
 cofundo|cofundó
+coge
 cogecha
 cogechaba
 cogechaban
@@ -86975,6 +87560,7 @@ cogerse
 cogerte
 coges
 cogete|cógete
+cogi|cogí
 cogia|cogía
 cogiais|cogíais
 cogiamos|cogíamos
@@ -87290,6 +87876,7 @@ coincidire|coincidiré
 coincidis|coincidís
 coincido
 coinquinar
+cois
 coita
 coitaba
 coitabais
@@ -87346,6 +87933,7 @@ coites
 coito
 coito|coitó
 coitos
+coja
 cojais|cojáis
 cojamonos|cojámonos
 cojamos
@@ -87416,6 +88004,7 @@ cojinete
 cojinetes
 cojitranca
 cojitranco
+cojo
 cojonuda
 cojonudas
 cojonudo
@@ -87423,6 +88012,7 @@ cojonudos
 cojos
 cojuelo
 cojuelos
+cola
 colaba
 colabais
 colabamos|colábamos
@@ -87639,6 +88229,8 @@ colchonera
 colchonero
 colchones
 colchoneta
+cole
+cole|colé
 colea
 coleaba
 coleabais
@@ -88297,6 +88889,8 @@ colmilludo
 colmo
 colmo|colmó
 colmos
+colo
+colo|coló
 coloca
 colocaba
 colocabais
@@ -88664,6 +89258,7 @@ coluro
 coluros
 colza
 colzas
+coma
 comadrazgo
 comadre
 comadrea
@@ -88961,6 +89556,7 @@ combustas
 combustion|combustión
 combusto
 combustos
+come
 comed
 comedera
 comederas
@@ -89176,6 +89772,7 @@ cometiste
 cometo
 comezon|comezón
 comezones
+comi|comí
 comia|comía
 comiais|comíais
 comiamos|comíamos
@@ -89424,6 +90021,8 @@ comitre|cómitre
 comitres|cómitres
 comiza
 comizas
+como
+como|cómo
 comoda|cómoda
 comodante
 comodantes
@@ -92294,6 +92893,7 @@ connotes
 connoto
 connoto|connotó
 connumerar
+cono
 conoce
 conoced
 conocedor
@@ -94090,6 +94690,7 @@ coordinen
 coordines
 coordino
 coordino|coordinó
+copa
 copaba
 copabais
 copabamos|copábamos
@@ -94141,6 +94742,8 @@ copaste
 copasteis
 copayero
 copayeros
+cope
+cope|copé
 copea
 copeaba
 copeabais
@@ -94428,6 +95031,8 @@ coplista
 coplistas
 coplona
 coplonas
+copo
+copo|copó
 copon|copón
 copones
 copos
@@ -95216,6 +95821,7 @@ cornudo
 cornudos
 cornuto
 cornutos
+coro
 coroides
 corojo
 corojos
@@ -96035,6 +96641,7 @@ corzo
 corzos
 corzuelo
 corzuelos
+cosa
 cosaca
 cosacas
 cosaco
@@ -96103,6 +96710,7 @@ coscojar
 coscojares
 coscojas
 coscorron|coscorrón
+cose
 cosecante
 cosecantes
 cosecha
@@ -96185,6 +96793,7 @@ cosetanas
 cosetano
 cosetanos
 cosetear
+cosi|cosí
 cosia|cosía
 cosiais|cosíais
 cosiamos|cosíamos
@@ -96255,6 +96864,7 @@ cosmonauta
 cosmorama
 cosmoramas
 cosmos
+coso
 cosos
 cospel
 cospeles
@@ -96430,6 +97040,7 @@ costurera
 costureras
 costurero
 costureros
+cota
 cotana
 cotanas
 cotangente
@@ -96572,6 +97183,7 @@ cotizases
 cotizaste
 cotizo
 cotizo|cotizó
+coto
 cotorra
 cotorras
 cotorrea
@@ -96605,6 +97217,7 @@ covacha
 covachas
 covalente
 covalentes
+coxa
 coxal
 coxales
 coxas
@@ -96679,7 +97292,9 @@ coñeen
 coñees
 coñeo
 coñeo|coñeó
+coño
 coños
+crac
 crack
 cracoviana
 cracoviano
@@ -96774,6 +97389,7 @@ cratera|crátera
 crateras
 crateras|cráteras
 crateres|cráteres
+crea
 creaba
 creabais
 creabamos|creábamos
@@ -96907,6 +97523,8 @@ credulas|crédulas
 credulidad
 credulo|crédulo
 credulos|crédulos
+cree
+cree|creé
 creed
 creeis|creéis
 creemos
@@ -96933,6 +97551,7 @@ creerte
 crees
 crehuela
 crehuelas
+crei|creí
 creia|creía
 creiais|creíais
 creiamos|creíamos
@@ -96997,6 +97616,8 @@ crenchen
 crenches
 crencho
 crencho|crenchó
+creo
+creo|creó
 creosota
 creosotaba
 creosotad
@@ -97130,6 +97751,7 @@ crezcamos
 crezcan
 crezcas
 crezco
+cria|cría
 criaba
 criabais
 criabamos|criábamos
@@ -97259,10 +97881,14 @@ cribosa
 cribosas
 criboso
 cribosos
+cric
 cricket
 cricoides
 crics
 cridar
+crie
+crie|crié
+crie|críe
 crieis
 crieis|criéis
 criemos
@@ -97316,6 +97942,7 @@ criminosa
 criminosas
 criminoso
 criminosos
+crin
 crina
 crinaba
 crinabais
@@ -97371,6 +97998,9 @@ crinen
 crines
 crino
 crino|crinó
+crio
+crio|crió
+crio|crío
 criolita
 criolitas
 criolla
@@ -97621,6 +98251,7 @@ critiquice|critiquicé
 critiquiza
 critiquizo
 critiquizo|critiquizó
+croa
 croaba
 croabais
 croabamos|croábamos
@@ -97714,10 +98345,13 @@ crocito
 crocito|crocitó
 crocodilo
 crocodilos
+croe
+croe|croé
 croeis|croéis
 croemos
 croen
 croes
+crol
 croles
 croma
 cromaba
@@ -97796,6 +98430,7 @@ cromosfera
 cromosoma
 cromosomas
 cromotipia
+cron
 crones
 cronica|crónica
 cronicas|crónicas
@@ -97819,6 +98454,8 @@ cronometro
 cronometro|cronometró
 cronometro|cronómetro
 cronos
+croo
+croo|croó
 croqueta
 croquetas
 croquis
@@ -97998,6 +98635,7 @@ crujis|crujís
 crujiste
 crujisteis
 crujo
+crup
 crupier
 crupieres
 crups
@@ -98005,6 +98643,7 @@ crustacea|crustácea
 crustaceas|crustáceas
 crustaceo|crustáceo
 crustaceos|crustáceos
+cruz
 cruza
 cruzaba
 cruzabais
@@ -98061,6 +98700,7 @@ cruzaste
 cruzasteis
 cruzo
 cruzo|cruzó
+ctvo
 cuaderna
 cuadernal
 cuadernas
@@ -98214,6 +98854,8 @@ cuajes
 cuajo
 cuajo|cuajó
 cuajos
+cual
+cual|cuál
 cuales
 cuales|cuáles
 cualidad
@@ -98229,6 +98871,8 @@ cualifique
 cualifique|cualifiqué
 cualquier
 cualquiera
+cuan
+cuan|cuán
 cuando
 cuando|cuándo
 cuanta
@@ -98496,6 +99140,7 @@ cuatro
 cuatropea
 cuatropeas
 cuatros
+cuba
 cubalibre
 cubalibres
 cubana
@@ -98692,6 +99337,7 @@ cubitera
 cubiteras
 cubito
 cubitos
+cubo
 cuboides
 cubos
 cubra
@@ -98755,6 +99401,7 @@ cubris|cubrís
 cubriste
 cubristeis
 cubro
+cuca
 cucaba
 cucabais
 cucabamos|cucábamos
@@ -98950,6 +99597,8 @@ cuchufleta
 cuclillas
 cuclillo
 cuclillos
+cuco
+cuco|cucó
 cucos
 cuculla
 cucullas
@@ -99021,6 +99670,7 @@ cuervera
 cuerveras
 cuervo
 cuervos
+cues|cúes
 cuesco
 cuescos
 cuesta
@@ -99130,6 +99780,7 @@ cuides
 cuidese|cuídese
 cuido
 cuido|cuidó
+cuis
 cuises
 cuita
 cuitada
@@ -99137,6 +99788,7 @@ cuitadas
 cuitado
 cuitados
 cuitas
+cuja
 cujas
 culada
 culadas
@@ -99230,6 +99882,7 @@ culminen
 culmines
 culmino
 culmino|culminó
+culo
 culombio
 culombios
 culon|culón
@@ -99503,6 +100156,7 @@ cumpliste
 cumplo
 cumulo|cúmulo
 cumulos|cúmulos
+cuna
 cunaba
 cunabais
 cunabamos|cunábamos
@@ -99602,6 +100256,8 @@ cundis|cundís
 cundiste
 cundisteis
 cundo
+cune
+cune|cuné
 cunea
 cuneaba
 cuneabais
@@ -99671,8 +100327,12 @@ cunetas
 cunicultor
 cunita
 cunitas
+cuno
+cuno|cunó
 cuota
 cuotas
+cupe
+cupe|cupé
 cupes|cupés
 cupido
 cupidos
@@ -99695,6 +100355,7 @@ cupieses
 cupimos
 cupiste
 cupisteis
+cupo
 cupon|cupón
 cupones
 cupos
@@ -99728,6 +100389,7 @@ cuqueras
 cuquero
 cuqueros
 cuques
+cura
 curaba
 curabais
 curabamos|curábamos
@@ -99820,6 +100482,8 @@ curda
 curdas
 curdo
 curdos
+cure
+cure|curé
 cureis|curéis
 curemonos|curémonos
 curemos
@@ -99868,6 +100532,8 @@ curioseo|curioseó
 curiosidad
 curioso
 curiosos
+curo
+curo|curó
 curra
 curraba
 currabais
@@ -100120,6 +100786,7 @@ curvilineo|curvilíneo
 curvo
 curvo|curvó
 curvos
+cusa
 cusais|cusáis
 cusamos
 cusan
@@ -100128,8 +100795,10 @@ cuscurro
 cuscurros
 cuscuta
 cuscutas
+cuse
 cusen
 cuses
+cusi|cusí
 cusia|cusía
 cusiais|cusíais
 cusiamos|cusíamos
@@ -100176,6 +100845,7 @@ cusirse
 cusis|cusís
 cusiste
 cusisteis
+cuso
 cuspide|cúspide
 cuspides|cúspides
 custodia
@@ -100262,11 +100932,14 @@ cutre
 cutreces
 cutres
 cutrez
+cuya
 cuyaes
 cuyas
+cuyo
 cuyos
 cuzco
 cuzcos
+cuña
 cuñaba
 cuñabais
 cuñabamos|cuñábamos
@@ -100314,23 +100987,30 @@ cuñasen
 cuñases
 cuñaste
 cuñasteis
+cuñe
+cuñe|cuñé
 cuñeis|cuñéis
 cuñemos
 cuñen
 cuñes
+cuño
+cuño|cuñó
 cuños
+daba
 dabais
 dabamos|dábamos
 daban
 dabas
 dable
 dables
+daca
 dacia
 dacias
 dacio
 dacios
 dactilar
 dactilares
+dada
 dadas
 dadiva|dádiva
 dadivar
@@ -100342,13 +101022,18 @@ dadivosos
 dadle
 dadles
 dadme
+dado
 dador
 dadora
 dadoras
 dadores
 dados
+daga
 dagas
+dais
+dala
 dalas
+dale
 dales
 dalia
 dalias
@@ -100411,6 +101096,7 @@ dallen
 dalles
 dallo
 dallo|dalló
+dalo
 dalos
 daltoniana
 daltoniano
@@ -100419,6 +101105,7 @@ daltonicas|daltónicas
 daltonico|daltónico
 daltonicos|daltónicos
 daltonismo
+dama
 damacena
 damacenas
 damaceno
@@ -100439,6 +101126,7 @@ damasquine
 damasquine|damasquiné
 damasquino
 damasquino|damasquinó
+dame
 damela|dámela
 damelas|dámelas
 damelo|dámelo
@@ -100576,6 +101264,8 @@ danzaste
 danzasteis
 danzo
 danzo|danzó
+daos
+dara|dará
 daran|darán
 daras|darás
 dardana|dárdana
@@ -100588,6 +101278,7 @@ dardano|dárdano
 dardanos|dárdanos
 dardo
 dardos
+dare|daré
 dareis|daréis
 daremos
 dares
@@ -100637,6 +101328,7 @@ daselas|dáselas
 daselo|dáselo
 daselos|dáselos
 dasocracia
+data
 databa
 databais
 databamos|datábamos
@@ -100690,6 +101382,8 @@ datasen
 datases
 dataste
 datasteis
+date
+date|daté
 dateis|datéis
 datemos
 daten
@@ -100702,6 +101396,8 @@ dativa
 dativas
 dativo
 dativos
+dato
+dato|dató
 datos
 davala
 davalaba
@@ -100750,6 +101446,7 @@ davalen
 davales
 davalo
 davalo|davaló
+daña
 dañaba
 dañabais
 dañabamos|dañábamos
@@ -100805,6 +101502,8 @@ dañasen
 dañases
 dañaste
 dañasteis
+dañe
+dañe|dañé
 dañeis|dañéis
 dañemos
 dañen
@@ -100813,12 +101512,16 @@ dañina
 dañinas
 dañino
 dañinos
+daño
+daño|dañó
 daños
 dañosa
 dañosas
 dañoso
 dañosos
+dcha
 dchas
+dcho
 deambula
 deambulaba
 deambulad
@@ -100840,9 +101543,11 @@ deambulen
 deambules
 deambulo
 deambulo|deambuló
+dean|deán
 deanato
 deanatos
 deanes
+deba
 debacle
 debacles
 debais|debáis
@@ -100896,6 +101601,7 @@ debatirse
 debatis|debatís
 debatiste
 debato
+debe
 debed
 debeis|debéis
 debela
@@ -100966,6 +101672,7 @@ deberos
 deberse
 deberte
 debes
+debi|debí
 debia|debía
 debiais|debíais
 debiamos|debíamos
@@ -101026,6 +101733,7 @@ debito|débito
 debitos|débitos
 debla
 deblas
+debo
 debroca
 debrocaba
 debrocaban
@@ -102700,11 +103408,13 @@ deifiquen
 deifiques
 deiforme
 deiformes
+deis
 deitana
 deitanas
 deitano
 deitanos
 deixis
+deja
 dejaba
 dejabais
 dejabamos|dejábamos
@@ -102766,6 +103476,8 @@ dejases
 dejaste
 dejasteis
 dejate|déjate
+deje
+deje|dejé
 dejeis|dejéis
 dejemonos|dejémonos
 dejemos
@@ -102774,8 +103486,11 @@ dejen
 dejense|déjense
 dejes
 dejese|déjese
+dejo
+dejo|dejó
 dejos
 dejugar
+dela
 delacion|delación
 delaciones
 delantal
@@ -102844,6 +103559,7 @@ delatora
 delatoras
 delatores
 delaxar
+dele
 deleble
 delebles
 delega
@@ -103170,6 +103886,7 @@ deliro|deliró
 delito
 delitos
 deliñar
+delo
 delongar
 delos
 delta
@@ -103395,6 +104112,7 @@ demasiada
 demasiadas
 demasiado
 demasiados
+deme
 demela|démela
 demelas|démelas
 demelo|démelo
@@ -103448,6 +104166,7 @@ demento|dementó
 demigar
 demiurgo
 demiurgos
+demo
 democracia
 democrata|demócrata
 democratas|demócratas
@@ -110266,6 +110985,7 @@ desdoro
 desdoro|desdoró
 desdoros
 desdoy
+dese
 desea
 deseaba
 deseabais
@@ -120479,6 +121199,7 @@ diafragmen
 diafragmes
 diafragmo
 diafragmo|diafragmó
+diag
 diagnosis
 diagonal
 diagonales
@@ -120505,6 +121226,7 @@ diagramo
 diagramo|diagramó
 diaguita
 diaguitas
+dial
 dialectal
 dialectica|dialéctica
 dialectico|dialéctico
@@ -120675,6 +121397,7 @@ diarreicas
 diarreico
 diarreicos
 diartrosis
+dias|días
 diaspora|diáspora
 diasporas|diásporas
 diaspro
@@ -120799,8 +121522,10 @@ dibujo
 dibujo|dibujó
 dibujos
 dicacidad
+dicc
 diccion|dicción
 dicciones
+dice
 dicen
 dicente
 dicentes
@@ -121048,6 +121773,7 @@ dietetico|dietético
 dieteticos|dietéticos
 dieto
 dieto|dietó
+diez
 diezma
 diezmaba
 diezmabais
@@ -121373,6 +122099,7 @@ difusora
 difusoras
 difusores
 difusos
+diga
 digais|digáis
 digamma
 digammas
@@ -121530,9 +122257,11 @@ dignifique|dignifiqué
 digno
 digno|dignó
 dignos
+digo
 digrafo|dígrafo
 digrafos|dígrafos
 digresion|digresión
+dije
 dijera
 dijerais
 dijeramos|dijéramos
@@ -121553,6 +122282,8 @@ dijeses
 dijimos
 dijiste
 dijisteis
+dijo
+dila
 dilacera
 dilaceraba
 dilacerad
@@ -121658,6 +122389,7 @@ dilatoria
 dilatorias
 dilatorio
 dilatorios
+dile
 dileccion|dilección
 dilecta
 dilectas
@@ -121673,6 +122405,7 @@ diligencio
 diligencio|diligenció
 diligente
 diligentes
+dilo
 dilos
 dilucida
 dilucidaba
@@ -121807,6 +122540,7 @@ diluyesen
 diluyeses
 diluyo
 diluyo|diluyó
+dima
 dimais|dimáis
 dimamos
 diman
@@ -121858,6 +122592,7 @@ dimanes
 dimano
 dimano|dimanó
 dimas
+dime
 dimela|dímela
 dimelas|dímelas
 dimelo|dímelo
@@ -121870,6 +122605,7 @@ dimensione|dimensioné
 dimensiono
 dimensiono|dimensionó
 dimes
+dimi|dimí
 dimia|dimía
 dimiais|dimíais
 dimiamos|dimíamos
@@ -122018,12 +122754,14 @@ dimitirse
 dimitis|dimitís
 dimitiste
 dimito
+dimo
 dimorfa
 dimorfas
 dimorfismo
 dimorfo
 dimorfos
 dimos
+dina
 dinamia
 dinamias
 dinamica|dinámica
@@ -122112,6 +122850,7 @@ dinerosa
 dinerosas
 dineroso
 dinerosos
+dino
 dinornis
 dinos
 dinosaurio
@@ -122188,6 +122927,7 @@ diorama
 dioramas
 diorita
 dioritas
+dios
 diosa
 diosas
 dioses
@@ -122371,12 +123111,14 @@ diqueles
 diquelo
 diquelo|diqueló
 diques
+dira|dirá
 diran|dirán
 diras|dirás
 dircea
 dirceas
 dirceo
 dirceos
+dire|diré
 direccion|dirección
 directa
 directas
@@ -124011,6 +124753,7 @@ disyuntivo
 disyunto
 disyuntor
 disyuntos
+dita
 ditas
 ditera
 diteras
@@ -124031,6 +124774,7 @@ diurna
 diurnas
 diurno
 diurnos
+diva
 divaga
 divagaba
 divagabais
@@ -124356,6 +125100,7 @@ divisoria
 divisorias
 divisorio
 divisorios
+divo
 divorcia
 divorciaba
 divorciad
@@ -124424,6 +125169,7 @@ diyambo
 diyambos
 dizque
 dizques
+diña
 diñaba
 diñabais
 diñabamos|diñábamos
@@ -124471,10 +125217,14 @@ diñasen
 diñases
 diñaste
 diñasteis
+diñe
+diñe|diñé
 diñeis|diñéis
 diñemos
 diñen
 diñes
+diño
+diño|diñó
 dobla
 doblaba
 doblabais
@@ -124601,7 +125351,9 @@ doblon|doblón
 doblonada
 doblonadas
 doblones
+doca
 docas
+doce
 doceava
 doceavas
 doceavo
@@ -124748,6 +125500,7 @@ documentos
 dodecaedro
 dodrante
 dodrantes
+doga
 dogal
 dogales
 dogaresa
@@ -124772,6 +125525,7 @@ dogmatizar
 dogmatizas
 dogmatizo
 dogmatizo|dogmatizó
+dogo
 dogos
 dogre
 dogres
@@ -124811,6 +125565,7 @@ dolernos
 doleros
 dolerse
 dolerte
+doli|dolí
 dolia|dolía
 doliais|dolíais
 doliamos|dolíamos
@@ -124851,6 +125606,7 @@ dolman|dolmán
 dolmanes
 dolmen
 dolmenes|dólmenes
+dolo
 dolobre
 dolobres
 dolomia|dolomía
@@ -124882,6 +125638,7 @@ dolosa
 dolosas
 doloso
 dolosos
+doma
 domaba
 domabais
 domabamos|domábamos
@@ -124939,6 +125696,8 @@ domaste
 domasteis
 dombo
 dombos
+dome
+dome|domé
 domeis|doméis
 domemos
 domen
@@ -125097,9 +125856,12 @@ dominiques|dominiqués
 domino
 domino|dominó
 dominos|dominós
+domo
+domo|domó
 domos
 dompedro
 dompedros
+dona
 donaba
 donabais
 donabamos|donábamos
@@ -125174,6 +125936,8 @@ donde
 donde|dónde
 dondiego
 dondiegos
+done
+done|doné
 donear
 doneis|donéis
 donemos
@@ -125196,6 +125960,8 @@ donjuanees
 donjuaneo
 donjuaneo|donjuaneó
 donjuanes
+dono
+dono|donó
 donosa
 donosas
 donosidad
@@ -125205,6 +125971,7 @@ donoso
 donosos
 donosura
 donosuras
+dopa
 dopaba
 dopabais
 dopabamos|dopábamos
@@ -125256,12 +126023,17 @@ dopasen
 dopases
 dopaste
 dopasteis
+dope
+dope|dopé
 dopeis|dopéis
 dopemos
 dopen
 dopes
+dopo
+dopo|dopó
 doquier
 doquiera
+dora
 doraba
 dorabais
 dorabamos|dorábamos
@@ -125319,6 +126091,8 @@ dorasen
 dorases
 doraste
 dorasteis
+dore
+dore|doré
 doreis|doréis
 doremos
 doren
@@ -125437,6 +126211,8 @@ dornas
 dornillero
 dornillo
 dornillos
+doro
+doro|doró
 dorsal
 dorsales
 dorso
@@ -125477,6 +126253,7 @@ dosifiques
 dosis
 dossier
 dossieres
+dota
 dotaba
 dotabais
 dotabamos|dotábamos
@@ -125531,10 +126308,14 @@ dotasen
 dotases
 dotaste
 dotasteis
+dote
+dote|doté
 doteis|dotéis
 dotemos
 doten
 dotes
+doto
+doto|dotó
 dotrinar
 dovela
 dovelaba
@@ -125587,6 +126368,7 @@ dovelo
 dovelo|doveló
 doxologia|doxología
 doxologias|doxologías
+doña
 doñas
 doñea
 doñeaba
@@ -125647,6 +126429,7 @@ doñeo
 doñeo|doñeó
 doñigal
 doñigales
+dpto
 draba
 drabas
 dracma
@@ -125908,6 +126691,7 @@ driblen
 dribles
 driblo
 driblo|dribló
+dril
 driles
 drino
 drinos
@@ -125989,6 +126773,7 @@ droguista
 droguistas
 dromedario
 dromomania|dromomanía
+dron
 drones
 dropacismo
 drope
@@ -126009,6 +126794,7 @@ drusa
 drusas
 druso
 drusos
+dual
 duales
 dualidad
 dualidades
@@ -126016,6 +126802,7 @@ dualismo
 dualismos
 dualista
 dualistas
+duba
 dubas
 dubio
 dubios
@@ -126106,6 +126893,7 @@ ductor
 ductores
 ductrices
 ductriz
+duda
 dudaba
 dudabais
 dudabamos|dudábamos
@@ -126155,10 +126943,14 @@ dudasen
 dudases
 dudaste
 dudasteis
+dude
+dude|dudé
 dudeis|dudéis
 dudemos
 duden
 dudes
+dudo
+dudo|dudó
 dudosa
 dudosas
 dudoso
@@ -126202,7 +126994,9 @@ dueña
 dueñas
 dueño
 dueños
+dujo
 dujos
+dula
 dular
 dulares
 dulas
@@ -126292,9 +127086,11 @@ dulzoro|dulzoró
 dulzura
 dulzurar
 dulzuras
+duma
 dumas
 dumidor
 dumidores
+duna
 dunas
 duodecima|duodécima
 duodecimal
@@ -126314,6 +127110,7 @@ duomesina
 duomesinas
 duomesino
 duomesinos
+duos|dúos
 dupdo
 dupla
 duplada
@@ -126371,6 +127168,7 @@ duque
 duques
 duquesa
 duquesas
+dura
 duraba
 durabais
 durabamos|durábamos
@@ -126440,6 +127238,8 @@ durazneros
 duraznilla
 durazno
 duraznos
+dure
+dure|duré
 dureis|duréis
 duremos
 duren
@@ -126473,6 +127273,8 @@ durmieseis
 durmiesen
 durmieses
 durmio|durmió
+duro
+duro|duró
 duros
 duunvir
 duunviral
@@ -126517,6 +127319,7 @@ ecdoticas|ecdóticas
 ecdotico|ecdótico
 ecdoticos|ecdóticos
 eceptuar
+echa
 echaba
 echabais
 echabamos|echábamos
@@ -126607,6 +127410,8 @@ echasteis
 echate|échate
 echazon|echazón
 echazones
+eche
+eche|eché
 echeis|echéis
 echele|échele
 echeles|écheles
@@ -126618,6 +127423,8 @@ echenles|échenles
 echense|échense
 eches
 echese|échese
+echo
+echo|echó
 echos
 ecijana
 ecijanas
@@ -126730,6 +127537,7 @@ economos|ecónomos
 ecoparque
 ecoparques
 ecorregion|ecorregión
+ecos
 ecosistema
 ecosonda
 ecosondas
@@ -126746,6 +127554,7 @@ ectodermo
 ectodermos
 ectopia
 ectopias
+ecua
 ecuable
 ecuables
 ecuacion|ecuación
@@ -126785,7 +127594,9 @@ ecumenica|ecuménica
 ecumenicas|ecuménicas
 ecumenico|ecuménico
 ecumenicos|ecuménicos
+ecuo
 ecuos
+edad
 edades
 edecan|edecán
 edecanes
@@ -126795,6 +127606,7 @@ edematosa
 edematosas
 edematoso
 edematosos
+eden|edén
 edenes
 edetana
 edetanas
@@ -126846,6 +127658,7 @@ edifique|edifiqué
 edifiqueis|edifiquéis
 edifiquen
 edifiques
+edil
 edila
 edilas
 ediles
@@ -126855,6 +127668,7 @@ edilicio
 edilicios
 edilidad
 edilidades
+edit
 edita
 editaba
 editabais
@@ -126917,6 +127731,7 @@ editora
 editoras
 editores
 editorial
+edra
 edraba
 edrabais
 edrabamos|edrábamos
@@ -126964,12 +127779,16 @@ edrasen
 edrases
 edraste
 edrasteis
+edre
+edre|edré
 edredon|edredón
 edredones
 edreis|edréis
 edremos
 edren
 edres
+edro
+edro|edró
 educa
 educaba
 educabais
@@ -127174,6 +127993,7 @@ efemerides|efemérides
 efeminar
 eferente
 eferentes
+efes
 efesia
 efesias
 efesina
@@ -127314,6 +128134,7 @@ efluyesen
 efluyeses
 efluyo
 efluyo|efluyó
+efod
 efodes
 efraimita
 efraimitas
@@ -127410,6 +128231,7 @@ egolatria|egolatría
 egolatrias|egolatrías
 egolatrica|egolátrica
 egolatrico|egolátrico
+egos
 egotismo
 egotismos
 egregia
@@ -127570,6 +128392,7 @@ ejecutorie
 ejecutorie|ejecutorié
 ejecutorio
 ejecutorio|ejecutorió
+ejem
 ejempla
 ejemplaba
 ejemplaban
@@ -127684,6 +128507,7 @@ ejerzamos
 ejerzan
 ejerzas
 ejerzo
+ejes
 ejido
 ejidos
 elabora
@@ -127842,6 +128666,7 @@ elemento
 elementos
 elenco
 elencos
+eles
 eleusina
 eleusinas
 eleusino
@@ -127917,6 +128742,7 @@ eleves
 elevese|elévese
 elevo
 elevo|elevó
+elfo
 elfos
 elida
 elidais|elidáis
@@ -128123,8 +128949,11 @@ elitro|élitro
 elitros|élitros
 elixir
 elixires
+ella
 ellas
+elle
 elles
+ello
 ellos
 elocucion|elocución
 elocuencia
@@ -131329,6 +132158,7 @@ emerjamos
 emerjan
 emerjas
 emerjo
+emes
 emetica|emética
 emeticas|eméticas
 emetico|emético
@@ -131388,6 +132218,7 @@ eminencial
 eminencias
 eminente
 eminentes
+emir
 emirati|emiratí
 emiraties|emiratíes
 emiratis|emiratís
@@ -140304,6 +141135,7 @@ encurtirse
 encurtis|encurtís
 encurtiste
 encurto
+ende
 endeble
 endebleces
 endebles
@@ -141111,6 +141943,7 @@ endurezcas
 endurezco
 enduro
 enduro|enduró
+enea
 eneal
 eneales
 eneas
@@ -141336,6 +142169,7 @@ enerven
 enerves
 enervo
 enervo|enervó
+enes
 enescar
 enesima|enésima
 enesimas|enésimas
@@ -151460,6 +152294,7 @@ entarugue|entarugué
 entaruguen
 entarugues
 entasis|éntasis
+ente
 enteca
 entecaba
 entecabais
@@ -155371,6 +156206,7 @@ enyuguemos
 enyuguen
 enyugues
 enyuntar
+enza
 enzaina
 enzainaba
 enzainaban
@@ -155972,6 +156808,7 @@ erabais
 erabamos|erábamos
 eraban
 erabas
+erad
 erada
 eradas
 erado
@@ -155980,13 +156817,16 @@ erais
 erais|eráis
 eraje
 erajes
+eral
 erala
 eralas
 erales
 eramos
 eramos|éramos
+eran
 erando
 erandose|erándose
+erar
 erara
 erara|erará
 erarais
@@ -156014,6 +156854,7 @@ erario
 erarios
 eraron
 erarse
+eras
 erase
 erase|érase
 eraseis
@@ -156056,10 +156897,13 @@ eremitico|eremítico
 eremiticos|eremíticos
 eremitorio
 eremos
+eren
+eres
 eretismo
 eretismos
 ergio
 ergios
+ergo
 ergonomia|ergonomía
 ergonomias|ergonomías
 ergonomica|ergonómica
@@ -156123,6 +156967,7 @@ erguirte
 erguis|erguís
 erguiste
 erguisteis
+eria|ería
 erial
 eriales
 erias|erías
@@ -156195,6 +157040,7 @@ erina
 erinas
 eringe
 eringes
+erio|erío
 erios|eríos
 eriotecnia
 erisipela
@@ -156339,6 +157185,7 @@ erogueis|eroguéis
 eroguemos
 eroguen
 erogues
+eros
 erosion|erosión
 erosiona
 erosionaba
@@ -156374,6 +157221,7 @@ eroticos|eróticos
 erotismo
 erotismos
 erotizante
+erra
 erraba
 errabais
 errabamos|errábamos
@@ -156459,10 +157307,14 @@ erratica|errática
 erraticas|erráticas
 erratico|errático
 erraticos|erráticos
+erre
+erre|erré
 erreis|erréis
 erremos
 erren
 erres
+erro
+erro|erró
 erronea|errónea
 erroneas|erróneas
 erroneo|erróneo
@@ -156591,6 +157443,8 @@ ervato
 ervatos
 ervilla
 ervillas
+esas
+esas|ésas
 esbara
 esbaraba
 esbarabais
@@ -156770,6 +157624,7 @@ esbrenquen
 esbrenques
 esbronce
 esbronces
+esca
 escabecha
 escabechad
 escabechan
@@ -160148,6 +161003,8 @@ esenia
 esenias
 esenio
 esenios
+eser
+eses
 esfacela
 esfacelaba
 esfacelad
@@ -161014,6 +161871,8 @@ esnifo
 esnifo|esnifó
 esofago|esófago
 esofagos|esófagos
+esos
+esos|ésos
 esoterica|esotérica
 esotericas|esotéricas
 esoterico|esotérico
@@ -163426,6 +164285,9 @@ esquizada
 esquizadas
 esquizado
 esquizados
+esta
+esta|está
+esta|ésta
 estaba
 estabais
 estabamos|estábamos
@@ -164087,6 +164949,9 @@ estañes
 estaño
 estaño|estañó
 estaños
+este
+este|esté
+este|éste
 estearico|esteárico
 estearicos|esteáricos
 estearina
@@ -164705,6 +165570,8 @@ estivales
 estivas
 estivo
 estivos
+esto
+esto|ésto
 estocada
 estocadas
 estocar
@@ -166099,8 +166966,10 @@ etario
 etarios
 etarra
 etarras
+etas
 etcetera|etcétera
 etceteras|etcéteras
+eter|éter
 eterea|etérea
 etereas|etéreas
 etereo|etéreo
@@ -166279,6 +167148,7 @@ euribor|euríbor
 euribores|euríbores
 euritmia
 euritmias
+euro
 eurocamara|eurocámara
 europea
 europeas
@@ -168072,6 +168942,7 @@ eximis|eximís
 eximiste
 eximisteis
 eximo
+exir
 exista
 existais|existáis
 existamos
@@ -170189,6 +171060,8 @@ ezquerdeen
 ezquerdees
 ezquerdeo
 ezquerdeo|ezquerdeó
+eñes
+faba
 fabaceas|fabáceas
 fabada
 fabadas
@@ -170300,6 +171173,7 @@ fabulosa
 fabulosas
 fabuloso
 fabulosos
+faca
 facas
 faccion|facción
 faccionar
@@ -170546,6 +171420,7 @@ facundia
 facundias
 facundo
 facundos
+fado
 fados
 faena
 faenaba
@@ -170608,6 +171483,7 @@ faeno
 faeno|faenó
 faeton|faetón
 faetones
+fago
 fagocita
 fagocitaba
 fagocitad
@@ -170640,6 +171516,7 @@ faisaneras
 faisanero
 faisaneros
 faisanes
+faja
 fajaba
 fajabais
 fajabamos|fajábamos
@@ -170696,6 +171573,8 @@ fajasen
 fajases
 fajaste
 fajasteis
+faje
+faje|fajé
 fajeada
 fajeadas
 fajeado
@@ -170712,6 +171591,8 @@ fajinada
 fajinadas
 fajinas
 fajines
+fajo
+fajo|fajó
 fajon|fajón
 fajones
 falaces
@@ -170961,6 +171842,7 @@ fallidos
 fallo
 fallo|falló
 fallos
+falo
 falos
 falque
 falque|falqué
@@ -171173,6 +172055,7 @@ faluca
 falucas
 falucho
 faluchos
+fama
 famas
 famelica|famélica
 famelicas|famélicas
@@ -171252,6 +172135,7 @@ fangosa
 fangosas
 fangoso
 fangosos
+fano
 fanos
 fantasea
 fantaseaba
@@ -171288,6 +172172,7 @@ fantoche
 fantoches
 faquir
 faquires
+fara
 farabustea
 farabustee
 farabustee|farabusteé
@@ -171430,6 +172315,7 @@ farmacias
 farmaco|fármaco
 farmacopea
 farmacos|fármacos
+faro
 farol
 farola
 farolas
@@ -171552,6 +172438,7 @@ fascismo
 fascismos
 fascista
 fascistas
+fase
 fases
 fasquiar
 fasta
@@ -171586,6 +172473,7 @@ fastuosa
 fastuosas
 fastuoso
 fastuosos
+fata
 fatal
 fatales
 fatalidad
@@ -171660,6 +172548,7 @@ fatigueis|fatiguéis
 fatiguemos
 fatiguen
 fatigues
+fato
 fatos
 fatua
 fatuas
@@ -171713,6 +172602,7 @@ favorito
 favoritos
 faxes
 fazferir
+faña
 fañaba
 fañabais
 fañabamos|fañábamos
@@ -171760,13 +172650,18 @@ fañasen
 fañases
 fañaste
 fañasteis
+fañe
+fañe|fañé
 fañeis|fañéis
 fañemos
 fañen
 fañes
+faño
+faño|fañó
 fealdad
 fealdades
 feamente
+feas
 feble
 feblemente
 febles
@@ -172108,6 +173003,7 @@ felpuda
 felpudas
 felpudo
 felpudos
+fema
 femaba
 femabais
 femabamos|femábamos
@@ -172155,6 +173051,8 @@ femasen
 femases
 femaste
 femasteis
+feme
+feme|femé
 femeis|feméis
 fememos
 femen
@@ -172183,6 +173081,8 @@ feminismo
 feminismos
 feminista
 feministas
+femo
+femo|femó
 femoral
 femorales
 femur|fémur
@@ -172304,6 +173204,7 @@ fenomeno|fenómeno
 fenomenos|fenómenos
 fenotipo
 fenotipos
+feos
 feraces
 feracidad
 feraz
@@ -172725,6 +173626,7 @@ fetideces
 fetidez
 fetido|fétido
 fetidos|fétidos
+feto
 fetos
 feuda
 feudaba
@@ -172795,6 +173697,7 @@ fiabas
 fiabilidad
 fiable
 fiables
+fiad
 fiada
 fiadas
 fiado
@@ -172848,6 +173751,7 @@ fiambres
 fiambro
 fiambro|fiambró
 fiamos
+fian|fían
 fiando
 fiandome|fiándome
 fiandonos|fiándonos
@@ -172857,6 +173761,7 @@ fiandote|fiándote
 fianza
 fianzas
 fiaos
+fiar
 fiara
 fiara|fiará
 fiarais
@@ -172884,6 +173789,7 @@ fiaron
 fiaros
 fiarse
 fiarte
+fias|fías
 fiasco
 fiascos
 fiase
@@ -172949,6 +173855,8 @@ fibrosos
 ficar
 ficcion|ficción
 ficciones
+fice
+fice|ficé
 ficeis|ficéis
 ficemos
 ficen
@@ -173017,6 +173925,7 @@ ficticias
 ficticio
 ficticios
 ficus
+fida
 fidalga
 fidalgas
 fidalgo
@@ -173029,6 +173938,7 @@ fidedignos
 fidelidad
 fideo
 fideos
+fido
 fidos
 fiduciaria
 fiduciario
@@ -173036,6 +173946,7 @@ fiebre
 fiebres
 fieis
 fieis|fiéis
+fiel
 fieles
 fielmente
 fieltra
@@ -173080,6 +173991,7 @@ fieltro
 fieltro|fieltró
 fieltros
 fiemos
+fien|fíen
 fiera
 fieramente
 fieras
@@ -173095,6 +174007,7 @@ fierren
 fierres
 fierro
 fierros
+fies|fíes
 fiesta
 fiestas
 fiestera
@@ -173103,6 +174016,7 @@ fiestero
 fiesteros
 figle
 figles
+figo
 figon|figón
 figonera
 figoneras
@@ -173184,6 +174098,7 @@ figuro
 figuro|figuró
 figuron|figurón
 figurones
+fija
 fijaba
 fijabais
 fijabamos|fijábamos
@@ -173252,6 +174167,8 @@ fijasteis
 fijate|fíjate
 fijativo
 fijativos
+fije
+fije|fijé
 fijeis|fijéis
 fijemonos|fijémonos
 fijemos
@@ -173261,7 +174178,10 @@ fijes
 fijese|fíjese
 fijeza
 fijezas
+fijo
+fijo|fijó
 fijos
+fila
 filaba
 filabais
 filabamos|filábamos
@@ -173322,6 +174242,8 @@ filastica|filástica
 filasticas|filásticas
 filatelia
 filatelias
+file
+file|filé
 fileis|filéis
 fileli|filelí
 filelies|filelíes
@@ -173456,6 +174378,7 @@ filisteo
 filisteos
 filloa
 filloas
+film
 filma
 filmaba
 filmabais
@@ -173525,6 +174448,8 @@ filmo|filmó
 filmoteca
 filmotecas
 films
+filo
+filo|filó
 filogenia
 filogenias
 filologa|filóloga
@@ -173630,6 +174555,7 @@ filtros
 fimbria
 fimbrias
 fimosis
+fina
 finaba
 finabais
 finabamos|finábamos
@@ -173827,6 +174753,8 @@ fincho
 fincho|finchó
 finco
 finco|fincó
+fine
+fine|finé
 fineis|finéis
 finemos
 finen
@@ -173923,6 +174851,8 @@ finjas
 finjo
 finlandes|finlandés
 finlandesa
+fino
+fino|finó
 finolis
 finos
 finque
@@ -174264,6 +175194,7 @@ fistuloso
 fistulosos
 fisura
 fisuras
+fito
 fitofaga|fitófaga
 fitofagas|fitófagas
 fitofago|fitófago
@@ -174275,6 +175206,7 @@ fiyiano
 fiyianos
 fiyuela
 fiyuelas
+fiza
 fizaba
 fizabais
 fizabamos|fizábamos
@@ -174322,6 +175254,8 @@ fizasen
 fizases
 fizaste
 fizasteis
+fizo
+fizo|fizó
 flaca
 flacamente
 flacas
@@ -174499,6 +175433,7 @@ flamigera|flamígera
 flamigeras|flamígeras
 flamigero|flamígero
 flamigeros|flamígeros
+flan
 flanco
 flancos
 flanes
@@ -174906,6 +175841,7 @@ floqueada
 floqueadas
 floqueado
 floqueados
+flor
 flora
 floraba
 florabais
@@ -175239,6 +176175,8 @@ fluencia
 fluencias
 fluente
 fluentes
+flui
+flui|fluí
 fluia|fluía
 fluiais|fluíais
 fluiamos|fluíamos
@@ -175285,6 +176223,7 @@ fluoruro
 fluoruros
 fluvial
 fluviales
+flux
 fluxes
 fluximetro|fluxímetro
 fluxion|fluxión
@@ -175321,6 +176260,7 @@ fluyo
 fluyo|fluyó
 fobia
 fobias
+foca
 focal
 focales
 focalice
@@ -175347,8 +176287,11 @@ focalizo|focalizó
 focas
 focha
 fochas
+foco
 focos
+fofa
 fofas
+fofo
 fofos
 fogaje
 fogajes
@@ -175485,6 +176428,7 @@ foguera
 fogueras
 foguero
 fogueros
+foja
 fojas
 folclor
 folclore
@@ -176340,6 +177284,7 @@ fornisteis
 fornitura
 fornituras
 forno
+foro
 forofa
 forofas
 forofo
@@ -176529,6 +177474,7 @@ forzuda
 forzudas
 forzudo
 forzudos
+fosa
 fosaba
 fosabais
 fosabamos|fosábamos
@@ -176582,6 +177528,8 @@ fosca
 foscas
 fosco
 foscos
+fose
+fose|fosé
 foseis|foséis
 fosemos
 fosen
@@ -176643,7 +177591,10 @@ fosilizas
 fosilizase
 fosilizo
 fosilizo|fosilizó
+foso
+foso|fosó
 fosos
+foto
 fotocopia
 fotocopiad
 fotocopian
@@ -176696,6 +177647,7 @@ fototeca
 fototecas
 fovea|fóvea
 foveas|fóveas
+frac
 fracasa
 fracasaba
 fracasaban
@@ -177232,6 +178184,7 @@ fratricida
 fraudar
 fraude
 fraudes
+fray
 frazada
 frazadas
 frañer
@@ -177342,6 +178295,7 @@ fregoteo|fregoteó
 fregue|fregué
 fregueis|freguéis
 freguemos
+frei|freí
 freia|freía
 freiais|freíais
 freiamos|freíamos
@@ -177487,6 +178441,7 @@ frente
 frentero
 frenteros
 frentes
+freo
 freos
 fresa
 fresaba
@@ -177640,6 +178595,7 @@ freudiana
 freudianas
 freudiano
 freudianos
+frey
 freyes
 freza
 frezaba
@@ -177692,6 +178648,7 @@ frezaste
 frezasteis
 frezo
 frezo|frezó
+fria|fría
 friable
 friables
 friais
@@ -177768,6 +178725,7 @@ fricciono
 fricciono|friccionó
 frico
 frico|fricó
+frie|fríe
 friega
 friegan
 friegas
@@ -177813,6 +178771,9 @@ frijoles
 frijoles|fríjoles
 friki
 frikis
+frio
+frio|frió
+frio|frío
 friolenta
 friolentas
 friolento
@@ -178153,6 +179114,8 @@ frugivora|frugívora
 frugivoras|frugívoras
 frugivoro|frugívoro
 frugivoros|frugívoros
+frui
+frui|fruí
 fruia|fruía
 fruiais|fruíais
 fruiamos|fruíamos
@@ -178457,6 +179420,7 @@ fucilen
 fuciles
 fucilo
 fucilo|fuciló
+fuco
 fucos
 fucsia
 fucsias
@@ -178468,6 +179432,7 @@ fueguina
 fueguinas
 fueguino
 fueguinos
+fuel
 fuella
 fuellan
 fuellar
@@ -178482,6 +179447,7 @@ fueloleo|fuelóleo
 fueloleos|fuelóleos
 fuente
 fuentes
+fuer
 fuera
 fueraborda
 fuerais
@@ -178510,6 +179476,7 @@ fueseis
 fuesemos|fuésemos
 fuesen
 fueses
+fufa
 fufaba
 fufabais
 fufabamos|fufábamos
@@ -178557,10 +179524,15 @@ fufasen
 fufases
 fufaste
 fufasteis
+fufe
+fufe|fufé
 fufeis|fuféis
 fufemos
 fufen
 fufes
+fufo
+fufo|fufó
+fuga
 fugaba
 fugabais
 fugabamos|fugábamos
@@ -178625,6 +179597,8 @@ fugitiva
 fugitivas
 fugitivo
 fugitivos
+fugo
+fugo|fugó
 fugue
 fugue|fugué
 fugueis|fuguéis
@@ -178635,6 +179609,7 @@ fuguillas
 fuimos
 fuina
 fuinas
+fuir
 fuiste
 fuisteis
 fulana
@@ -178815,6 +179790,7 @@ fulminico|fulmínico
 fulminicos|fulmínicos
 fulmino
 fulmino|fulminó
+fuma
 fumaba
 fumabais
 fumabamos|fumábamos
@@ -178886,6 +179862,8 @@ fumases
 fumaste
 fumasteis
 fumate|fúmate
+fume
+fume|fumé
 fumeis|fuméis
 fumemos
 fumen
@@ -178941,6 +179919,8 @@ fumiguen
 fumigues
 fumista
 fumistas
+fumo
+fumo|fumó
 fumos
 fumosa
 fumosas
@@ -179170,6 +180150,7 @@ funjamos
 funjan
 funjas
 funjo
+fura
 furas
 furcia
 furcias
@@ -179189,6 +180170,7 @@ furiosa
 furiosas
 furioso
 furiosos
+furo
 furor
 furores
 furos
@@ -179203,6 +180185,7 @@ furtiva
 furtivas
 furtivo
 furtivos
+fusa
 fusada
 fusadas
 fusado
@@ -179392,6 +180375,7 @@ futurista
 futuristas
 futuro
 futuros
+fuña
 fuñaba
 fuñabais
 fuñabamos|fuñábamos
@@ -179439,6 +180423,8 @@ fuñasen
 fuñases
 fuñaste
 fuñasteis
+fuñe
+fuñe|fuñé
 fuñeis|fuñéis
 fuñemos
 fuñen
@@ -179490,6 +180476,8 @@ fuñiqueis|fuñiquéis
 fuñiquemos
 fuñiquen
 fuñiques
+fuño
+fuño|fuñó
 gabacha
 gabachada
 gabachadas
@@ -179554,6 +180542,7 @@ gaetana
 gaetanas
 gaetano
 gaetanos
+gafa
 gafaba
 gafabais
 gafabamos|gafábamos
@@ -179601,6 +180590,8 @@ gafasen
 gafases
 gafaste
 gafasteis
+gafe
+gafe|gafé
 gafedad
 gafedades
 gafeis|gaféis
@@ -179609,8 +180600,12 @@ gafen
 gafes
 gafete
 gafetes
+gafo
+gafo|gafó
 gafos
+gaga
 gagas
+gago
 gagos
 gaguea
 gagueaba
@@ -179661,18 +180656,22 @@ gagueo
 gagueo|gagueó
 gaguera
 gagueras
+gais
 gaita
 gaitas
 gaitera
 gaiteras
 gaitero
 gaiteros
+gaje
 gajes
+gajo
 gajos
 gajosa
 gajosas
 gajoso
 gajosos
+gala
 galactica|galáctica
 galacticas|galácticas
 galactico|galáctico
@@ -180141,6 +181140,7 @@ gallonados
 gallones
 gallos
 gallundera
+galo
 galocha
 galochas
 galocho
@@ -180300,6 +181300,7 @@ galvanizo
 galvanizo|galvanizó
 galvano
 galvanos
+gama
 gamada
 gamadas
 gamarra
@@ -180407,6 +181408,7 @@ gamito
 gamito|gamitó
 gamma
 gammas
+gamo
 gamonal
 gamonales
 gamopetala|gamopétala
@@ -180420,6 +181422,7 @@ gamusino
 gamusinos
 gamuza
 gamuzas
+gana
 ganaba
 ganabais
 ganabamos|ganábamos
@@ -180584,6 +181587,8 @@ gandulees
 ganduleo
 ganduleo|ganduleó
 gandules
+gane
+gane|gané
 ganeis|ganéis
 ganemonos|ganémonos
 ganemos
@@ -180666,6 +181671,8 @@ gangueen
 ganguees
 gangueo
 gangueo|gangueó
+gano
+gano|ganó
 ganosa
 ganosas
 ganoso
@@ -181516,6 +182523,7 @@ garzonear
 garzos
 garzota
 garzotas
+gasa
 gasajar
 gasajosa
 gasajosas
@@ -181701,6 +182709,7 @@ gastricas|gástricas
 gastrico|gástrico
 gastricos|gástricos
 gastritis
+gata
 gatada
 gatadas
 gatas
@@ -181768,6 +182777,7 @@ gatescas
 gatesco
 gatescos
 gatillo
+gato
 gatos
 gatuna
 gatunas
@@ -181850,6 +182860,7 @@ gaviota
 gaviotas
 gavota
 gavotas
+gaya
 gayaba
 gayabais
 gayabamos|gayábamos
@@ -181899,10 +182910,14 @@ gayaste
 gayasteis
 gayata
 gayatas
+gaye
+gaye|gayé
 gayeis|gayéis
 gayemos
 gayen
 gayes
+gayo
+gayo|gayó
 gayola
 gayolas
 gayomba
@@ -181910,6 +182925,7 @@ gayombas
 gayuba
 gayubas
 gayumbos
+gaza
 gazapa
 gazapas
 gazapaton|gazapatón
@@ -182029,12 +183045,14 @@ gazpacho
 gazpachos
 gazuza
 gazuzas
+gaña
 gañais|gañáis
 gañamos
 gañan
 gañan|gañán
 gañanes
 gañas
+gañe
 gañen
 gañendo
 gañendose|gañéndose
@@ -182055,6 +183073,7 @@ gañeseis
 gañesemos|gañésemos
 gañesen
 gañeses
+gañi|gañí
 gañia|gañía
 gañiais|gañíais
 gañiamos|gañíamos
@@ -182082,6 +183101,8 @@ gañirse
 gañis|gañís
 gañiste
 gañisteis
+gaño
+gaño|gañó
 geiser|géiser
 geiseres|géiseres
 gelatina
@@ -182093,6 +183114,7 @@ gelida|gélida
 gelidas|gélidas
 gelido|gélido
 gelidos|gélidos
+gema
 gemacion|gemación
 gemaciones
 gemas
@@ -182102,6 +183124,7 @@ gemelares
 gemelas
 gemelo
 gemelos
+gemi|gemí
 gemia|gemía
 gemiais|gemíais
 gemiamos|gemíamos
@@ -182405,6 +183428,7 @@ geologico|geológico
 geologicos|geológicos
 geologo|geólogo
 geologos|geólogos
+geom
 geometra|geómetra
 geometras|geómetras
 geometria|geometría
@@ -182670,6 +183694,7 @@ ghanes|ghanés
 ghanesa
 ghanesas
 ghaneses
+giba
 gibaba
 gibabais
 gibabamos|gibábamos
@@ -182719,6 +183744,8 @@ gibasen
 gibases
 gibaste
 gibasteis
+gibe
+gibe|gibé
 gibeis|gibéis
 gibelina
 gibelinas
@@ -182727,6 +183754,8 @@ gibelinos
 gibemos
 giben
 gibes
+gibo
+gibo|gibó
 gibosa
 gibosas
 gibosidad
@@ -182734,6 +183763,7 @@ giboso
 gibosos
 giennense
 giennenses
+giga
 giganta
 gigantas
 gigante
@@ -182755,6 +183785,7 @@ gigotes
 gilbert
 gilbertes
 giles
+gili|gilí
 gilies|gilíes
 gilipollas
 gilipollez
@@ -182763,10 +183794,12 @@ gilito
 gilitos
 gillete
 gilletes
+gima
 gimais|gimáis
 gimamos
 giman
 gimas
+gime
 gimen
 gimes
 gimiendo
@@ -182800,6 +183833,7 @@ gimnica|gímnica
 gimnicas|gímnicas
 gimnico|gímnico
 gimnicos|gímnicos
+gimo
 gimotea
 gimoteaba
 gimoteaban
@@ -182851,6 +183885,7 @@ gines
 ginesta
 ginestas
 giobertita
+gira
 giraba
 girabais
 girabamos|girábamos
@@ -182914,12 +183949,16 @@ giratoria
 giratorias
 giratorio
 giratorios
+gire
+gire|giré
 gireis|giréis
 giremos
 giren
 gires
 girino
 girinos
+giro
+giro|giró
 girocompas|girocompás
 girola
 girolas
@@ -183004,6 +184043,7 @@ glandular
 glandulas|glándulas
 glandulosa
 glanduloso
+glas
 glase|glasé
 glasea
 glaseaba
@@ -183349,6 +184389,8 @@ gobierno
 gobiernos
 gobio
 gobios
+goce
+goce|gocé
 goceis|gocéis
 gocemos
 gocen
@@ -183357,11 +184399,13 @@ gocha
 gochas
 gocho
 gochos
+goda
 godas
 godesca
 godescas
 godesco
 godescos
+godo
 godos
 gofio
 gofios
@@ -183420,6 +184464,7 @@ gofren
 gofres
 gofro
 gofro|gofró
+gola
 golas
 golazo
 golazos
@@ -183485,6 +184530,7 @@ goleo|goleó
 goles
 goleta
 goletas
+golf
 golfa
 golfas
 golfea
@@ -183750,6 +184796,7 @@ golpeteo|golpeteó
 golpetes
 golpista
 golpistas
+goma
 gomaespuma
 gomar
 gomas
@@ -183823,6 +184870,7 @@ gondola|góndola
 gondolas|góndolas
 gondolero
 gondoleros
+gong
 gongorice
 gongorice|gongoricé
 gongoricen
@@ -184179,6 +185227,7 @@ gorrones
 gorros
 gospel|góspel
 gospeles|góspeles
+gota
 gotas
 gotea
 goteaba
@@ -184252,6 +185301,7 @@ goyesca
 goyescas
 goyesco
 goyescos
+goza
 gozaba
 gozabais
 gozabamos|gozábamos
@@ -184305,6 +185355,8 @@ gozaste
 gozasteis
 gozne
 goznes
+gozo
+gozo|gozó
 gozos
 gozosa
 gozosas
@@ -184642,6 +185694,7 @@ grajero
 grajeros
 grajo
 grajos
+gral
 grama
 gramaba
 gramabais
@@ -184719,6 +185772,7 @@ gramosa
 gramosas
 gramoso
 gramosos
+gran
 grana
 granaba
 granabais
@@ -185045,6 +186099,7 @@ granzosa
 granzosas
 granzoso
 granzosos
+grao
 graos
 grapa
 grapaba
@@ -185401,6 +186456,7 @@ gravosa
 gravosas
 gravoso
 gravosos
+gray
 grazna
 graznaba
 graznabais
@@ -185551,8 +186607,10 @@ gremial
 gremiales
 gremio
 gremios
+gres
 gresca
 grescas
+grey
 greyes
 greña
 greñas
@@ -185774,6 +186832,7 @@ gripal
 gripales
 gripe
 gripes
+gris
 grisacea|grisácea
 grisaceas|grisáceas
 grisaceo|grisáceo
@@ -185901,6 +186960,7 @@ gritona
 gritonas
 gritones
 gritos
+groa
 groaba
 groabais
 groabamos|groábamos
@@ -185948,15 +187008,21 @@ groasen
 groases
 groaste
 groasteis
+groe
+groe|groé
 groeis|groéis
 groemos
 groen
 groera
 groeras
 groes
+grog
 grogs
 grogui
 groguis
+groo
+groo|groó
+gros
 grosella
 grosellas
 grosellero
@@ -185978,11 +187044,13 @@ grotesca
 grotescas
 grotesco
 grotescos
+grua|grúa
 gruas|grúas
 gruesa
 gruesas
 grueso
 gruesos
+grui|gruí
 gruia|gruía
 gruiais|gruíais
 gruiamos|gruíamos
@@ -186727,6 +187795,7 @@ guarrilla
 guarrillas
 guarro
 guarros
+guas
 guasa
 guasas
 guasea
@@ -186781,6 +187850,8 @@ guata
 guatas
 guateque
 guateques
+guau
+guay
 guaya
 guayaba
 guayabais
@@ -186929,6 +188000,7 @@ guerrilleo
 guerrilleo|guerrilleó
 gueto
 guetos
+guia|guía
 guiaba
 guiabais
 guiabamos|guiábamos
@@ -186997,6 +188069,9 @@ guida
 guidas
 guido
 guidos
+guie
+guie|guié
+guie|guíe
 guieis
 guieis|guiéis
 guiemonos|guiémonos
@@ -187174,6 +188249,9 @@ guineanos
 guineas
 guineo
 guineos
+guio
+guio|guió
+guio|guío
 guion
 guiones
 guionista
@@ -187516,6 +188594,7 @@ guiñes
 guiño
 guiño|guiñó
 guiños
+gula
 gulas
 gules
 gulosa
@@ -187543,6 +188622,7 @@ gulusmeen
 gulusmees
 gulusmeo
 gulusmeo|gulusmeó
+gura
 gurapas
 guras
 gurbia
@@ -187557,6 +188637,7 @@ gurda
 gurdas
 gurdo
 gurdos
+guro
 guros
 gurriato
 gurriatos
@@ -187606,6 +188687,7 @@ gurruñen
 gurruñes
 gurruño
 gurruño|gurruñó
+guru|gurú
 gurues|gurúes
 gurullada
 gurulladas
@@ -187757,6 +188839,7 @@ guzlas
 guzman|guzmán
 guzmanes
 guzpatarra
+haba
 habada
 habadas
 habado
@@ -188056,9 +189139,11 @@ habriais|habríais
 habriamos|habríamos
 habrian|habrían
 habrias|habrías
+haca
 hacanea
 hacaneas
 hacas
+hace
 haced
 hacedera
 hacederas
@@ -188305,6 +189390,7 @@ hacinen
 hacines
 hacino
 hacino|hacinó
+hada
 hadada
 hadadas
 hadado
@@ -188319,11 +189405,13 @@ hadarias
 hadario
 hadarios
 hadas
+hado
 hados
 hadron|hadrón
 hadrones
 hafices
 hafiz
+haga
 hagais|hagáis
 hagala|hágala
 hagalas|hágalas
@@ -188347,10 +189435,12 @@ haganos|háganos
 haganse|háganse
 hagas
 hagase|hágase
+hago
 haitiana
 haitianas
 haitiano
 haitianos
+hala
 halaba
 halabais
 halabamos|halábamos
@@ -188541,6 +189631,8 @@ halduda
 haldudas
 haldudo
 haldudos
+hale
+hale|halé
 haleche
 haleches
 haleis|haléis
@@ -188551,6 +189643,7 @@ halieto
 halietos
 halito|hálito
 halitos|hálitos
+hall
 halla
 hallaba
 hallabais
@@ -188627,6 +189720,8 @@ hallulla
 hallullas
 hallullo
 hallullos
+halo
+halo|haló
 halogena|halógena
 halogenas|halógenas
 halogeno|halógeno
@@ -188770,7 +189865,9 @@ hangar
 hangares
 hanzo
 hanzos
+haos
 haplologia|haplología
+hara|hará
 haragan|haragán
 haragana
 haraganas
@@ -188878,6 +189975,7 @@ harbullo
 harbullo|harbulló
 harca
 harcas
+hare|haré
 hareis|haréis
 harem
 haremos
@@ -189250,6 +190348,7 @@ hatijo
 hatijos
 hatillo
 hatillos
+hato
 hatos
 haute
 hautes
@@ -189257,11 +190356,13 @@ havar
 havara
 havaras
 havares
+havo
 havos
 hawaiana
 hawaianas
 hawaiano
 hawaianos
+haya
 hayais|hayáis
 hayal
 hayales
@@ -189272,6 +190373,7 @@ hayedo
 hayedos
 hayuco
 hayucos
+haza
 hazaleja
 hazalejas
 hazana
@@ -189536,6 +190638,7 @@ hederiamos|hederíamos
 hederian|hederían
 hederias|hederías
 hederse
+hedi|hedí
 hedia|hedía
 hediais|hedíais
 hediamos|hedíamos
@@ -189654,6 +190757,7 @@ helasen
 helases
 helaste
 helasteis
+hele|helé
 helea
 heleaba
 heleabais
@@ -189791,6 +190895,7 @@ heliotropo
 helipuerto
 helminto
 helmintos
+helo|heló
 helor
 helores
 helvecia
@@ -190014,6 +191119,7 @@ henifiquen
 henifiques
 henil
 heniles
+heno
 henos
 henrio
 henrios
@@ -190339,6 +191445,7 @@ hereticar
 hereticas|heréticas
 heretico|herético
 hereticos|heréticos
+heri|herí
 heria
 heria|hería
 heriais|heríais
@@ -190993,6 +192100,7 @@ hexagonal
 hexagonas|hexágonas
 hexagono|hexágono
 hexagonos|hexágonos
+heñi|heñí
 heñia|heñía
 heñiais|heñíais
 heñiamos|heñíamos
@@ -191089,6 +192197,7 @@ hibuero
 hibueros
 hicaco
 hicacos
+hice
 hiciera
 hicierais
 hicieramos|hiciéramos
@@ -191216,6 +192325,7 @@ hiedes
 hiedo
 hiedra
 hiedras
+hiel
 hiela
 hielan
 hielas
@@ -191274,7 +192384,9 @@ hierve
 hierven
 hierves
 hiervo
+hifa
 hifas
+higa
 higadilla
 higadillas
 higadillo
@@ -191302,6 +192414,7 @@ higienizar
 higienizas
 higienizo
 higienizo|higienizó
+higo
 higos
 higrometro|higrómetro
 higuana
@@ -191317,6 +192430,7 @@ higuerones
 higuerote
 higuerotes
 higueruela
+hija
 hijadalgo
 hijadalgos
 hijas
@@ -191330,6 +192444,7 @@ hijita
 hijitas
 hijito
 hijitos
+hijo
 hijodalgo
 hijodalgos
 hijos
@@ -191337,6 +192452,7 @@ hijuela
 hijuelas
 hijuelero
 hijueleros
+hila
 hilaba
 hilabais
 hilabamos|hilábamos
@@ -191418,6 +192534,8 @@ hilatura
 hilaturas
 hilaza
 hilazas
+hile
+hile|hilé
 hileis|hiléis
 hilemos
 hilen
@@ -191426,6 +192544,8 @@ hileras
 hilero
 hileros
 hiles
+hilo
+hilo|hiló
 hilos
 hilvan|hilván
 hilvana
@@ -191809,6 +192929,7 @@ hioideas
 hioideo
 hioideos
 hioides
+hipa
 hipaba
 hipabais
 hipabamos|hipábamos
@@ -191856,6 +192977,8 @@ hipasen
 hipases
 hipaste
 hipasteis
+hipe
+hipe|hipé
 hipeis|hipéis
 hipemos
 hipen
@@ -191897,6 +193020,8 @@ hipnotizar
 hipnotizas
 hipnotizo
 hipnotizo|hipnotizó
+hipo
+hipo|hipó
 hipocampo
 hipocampos
 hipocausto
@@ -192279,6 +193404,7 @@ historio
 historio|historió
 histrion|histrión
 histriones
+hita
 hitaba
 hitabais
 hitabamos|hitábamos
@@ -192326,6 +193452,8 @@ hitasen
 hitases
 hitaste
 hitasteis
+hite
+hite|hité
 hiteis|hitéis
 hitemos
 hiten
@@ -192334,12 +193462,17 @@ hitita
 hititas
 hitleriana
 hitleriano
+hito
+hito|hitó
 hitos
 hiyab
+hizo
+hiña
 hiñais|hiñáis
 hiñamos
 hiñan
 hiñas
+hiñe
 hiñen
 hiñendo
 hiñendose|hiñéndose
@@ -192360,6 +193493,7 @@ hiñeseis
 hiñesemos|hiñésemos
 hiñesen
 hiñeses
+hiñi|hiñí
 hiñia|hiñía
 hiñiais|hiñíais
 hiñiamos|hiñíamos
@@ -192387,9 +193521,16 @@ hiñirse
 hiñis|hiñís
 hiñiste
 hiñisteis
+hiño
+hiño|hiñó
+hnas
+hnos
 hobby
 hobbys
+hobo
 hobos
+hoce
+hoce|hocé
 hoceis|hocéis
 hocemos
 hocen
@@ -192484,6 +193625,7 @@ hogazas
 hogaño
 hoguera
 hogueras
+hoja
 hojalata
 hojalatas
 hojalatero
@@ -192626,6 +193768,7 @@ hojudo
 hojudos
 hojuela
 hojuelas
+hola
 holanda
 holandas
 holandes|holandés
@@ -192902,6 +194045,7 @@ hombruna
 hombrunas
 hombruno
 hombrunos
+home
 homenaje
 homenajea
 homenajead
@@ -192942,6 +194086,7 @@ hominida|homínida
 hominidas|homínidas
 hominido|homínido
 hominidos|homínidos
+homo
 homocerca
 homocercas
 homofobia
@@ -193252,6 +194397,7 @@ hontanales
 hontanar
 hontanares
 hontanas
+hopa
 hopaba
 hopabais
 hopabamos|hopábamos
@@ -193301,6 +194447,8 @@ hopasen
 hopases
 hopaste
 hopasteis
+hope
+hope|hopé
 hopea
 hopeaba
 hopeabais
@@ -193364,8 +194512,11 @@ hoplita
 hoplitas
 hoploteca
 hoplotecas
+hopo
+hopo|hopó
 hoque
 hoques
+hora
 horacar
 horaciana
 horacianas
@@ -193829,18 +194980,22 @@ hotentota
 hotentotas
 hotentote
 hotentotes
+hoto
 hotos
+hove
 hovera
 hoveras
 hovero
 hoveros
 hoves
+hoya
 hoyada
 hoyadas
 hoyanca
 hoyancas
 hoyas
 hoyitos
+hoyo
 hoyos
 hoyosa
 hoyosas
@@ -193850,6 +195005,7 @@ hoyuela
 hoyuelas
 hoyuelo
 hoyuelos
+hoza
 hozaba
 hozabais
 hozabamos|hozábamos
@@ -193905,6 +195061,8 @@ hozasen
 hozases
 hozaste
 hozasteis
+hozo
+hozo|hozó
 huacatais|huacatáis
 huacatay
 huachache
@@ -193915,6 +195073,7 @@ huango
 huangos
 huasca
 huascas
+hube
 hubiera
 hubierais
 hubieramos|hubiéramos
@@ -193934,6 +195093,7 @@ hubieses
 hubimos
 hubiste
 hubisteis
+hubo
 hucha
 huchas
 huchea
@@ -194148,10 +195308,12 @@ hugonota
 hugonotas
 hugonote
 hugonotes
+huia|huía
 huiais|huíais
 huiamos|huíamos
 huian|huían
 huias|huías
+huid
 huida
 huidas
 huidera
@@ -194170,6 +195332,7 @@ huidores
 huidos
 huifa
 huimos
+huir
 huira|huirá
 huiran|huirán
 huiras|huirás
@@ -194187,6 +195350,8 @@ huiro
 huiros
 huirse
 huirte
+huis
+huis|huís
 huiste
 huisteis
 hujier
@@ -194195,6 +195360,7 @@ hulana
 hulanas
 hulano
 hulanos
+hule
 hules
 hulla
 hullas
@@ -194202,6 +195368,7 @@ hullera
 hulleras
 hullero
 hulleros
+huma
 humaba
 humabais
 humabamos|humábamos
@@ -194335,6 +195502,8 @@ humaza
 humazas
 humazga
 humazgas
+hume
+hume|humé
 humea
 humeaba
 humeabais
@@ -194526,6 +195695,8 @@ humilles
 humillo
 humillo|humilló
 hummus
+humo
+humo|humó
 humor
 humorada
 humoradas
@@ -194549,6 +195720,7 @@ humosidad
 humoso
 humosos
 humus
+huna
 hunas
 hunda
 hundais|hundáis
@@ -194614,8 +195786,11 @@ hungarina
 hungarinas
 hungaro|húngaro
 hungaros|húngaros
+huno
 hunos
+hupe
 hupes
+hura
 huracan|huracán
 huracana
 huracanaba
@@ -194974,14 +196149,18 @@ husmes
 husmo
 husmo|husmó
 husmos
+huso
 husos
+huta
 hutas
 hutia|hutía
 hutias|hutías
+huya
 huyais|huyáis
 huyamos
 huyan
 huyas
+huye
 huyen
 huyendo
 huyendome|huyéndome
@@ -195006,8 +196185,12 @@ huyeseis
 huyesemos|huyésemos
 huyesen
 huyeses
+huyo
+huyo|huyó
 ibais
 ibamos|íbamos
+iban
+ibas
 ibera
 ibera|íbera
 iberas
@@ -195030,6 +196213,8 @@ ibicenca
 ibicencas
 ibicenco
 ibicencos
+ibid|ibíd
+ibis
 icaco
 icacos
 icaria
@@ -195040,9 +196225,13 @@ iceberg
 icebergs
 iceis|icéis
 icemos
+icen
+ices
 ichal
 ichales
+icho
 ichos
+ichu
 ichus
 iconica|icónica
 iconicas|icónicas
@@ -195052,6 +196241,7 @@ icono
 icono|ícono
 iconos
 iconos|íconos
+icor
 icores
 icorosa
 icorosas
@@ -195077,6 +196267,8 @@ idalia
 idalias
 idalio
 idalios
+idas
+idea
 ideaba
 ideabais
 ideabamos|ideábamos
@@ -195155,10 +196347,13 @@ ideasen
 ideases
 ideaste
 ideasteis
+idee
+idee|ideé
 ideeis|ideéis
 ideemos
 ideen
 idees
+idem|ídem
 identica|idéntica
 identicas|idénticas
 identico|idéntico
@@ -195167,6 +196362,8 @@ identidad
 identifica
 identifico
 identifico|identificó
+ideo
+ideo|ideó
 ideograma
 ideogramas
 ideologa|ideóloga
@@ -195250,10 +196447,12 @@ idoneas|idóneas
 idoneidad
 idoneo|idóneo
 idoneos|idóneos
+idos
 idumea
 idumeas
 idumeo
 idumeos
+idus
 ierra
 ierran
 ierras
@@ -195263,6 +196462,7 @@ ierres
 ierro
 iglesia
 iglesias
+iglu|iglú
 iglues|iglúes
 iglus|iglús
 ignaciana
@@ -195469,6 +196669,7 @@ ijadeen
 ijadees
 ijadeo
 ijadeo|ijadeó
+ijar
 ijares
 ijuju|ijujú
 ilacion|ilación
@@ -195739,6 +196940,7 @@ imagines
 imaginese|imagínese
 imagino
 imagino|imaginó
+iman|imán
 imana
 imanaba
 imanabais
@@ -196675,6 +197877,7 @@ impostor
 impostora
 impostoras
 impostores
+impr
 impractica|impráctica
 impractico|impráctico
 impreca
@@ -197071,6 +198274,7 @@ inauguren
 inaugures
 inauguro
 inauguro|inauguró
+inca
 incaica
 incaicas
 incaico
@@ -197362,6 +198566,7 @@ inciten
 incites
 incito
 incito|incitó
+incl
 inclaustra
 inclaustre
 inclaustre|inclaustré
@@ -198043,6 +199248,7 @@ incusen
 incuses
 incuso
 incuso|incusó
+inda
 indaga
 indagaba
 indagabais
@@ -198528,6 +199734,7 @@ indizases
 indizaste
 indizo
 indizo|indizó
+indo
 indochina
 indochinas
 indochino
@@ -199626,6 +200833,7 @@ infusque|infusqué
 infusqueis|infusquéis
 infusquen
 infusques
+inga
 ingas
 ingenia
 ingeniaba
@@ -200671,6 +201879,7 @@ inquirirse
 inquiris|inquirís
 inquiriste
 inquisidor
+inri
 inris
 insacula
 insaculaba
@@ -201139,6 +202348,7 @@ inspires
 inspirese|inspírese
 inspiro
 inspiro|inspiró
+inst
 insta
 instaba
 instabais
@@ -203180,6 +204390,7 @@ ionizo
 ionizo|ionizó
 ionosfera
 ionosferas
+iota
 iotas
 iracunda
 iracundas
@@ -203190,6 +204401,7 @@ iracundos
 iraki|irakí
 irakies|irakíes
 irakis|irakís
+iran|irán
 irani|iraní
 irania
 iranias
@@ -203200,15 +204412,19 @@ iranis|iranís
 iraqui|iraquí
 iraquies|iraquíes
 iraquis|iraquís
+iras
+iras|irás
 irascible
 irascibles
 ireis|iréis
 iremos
+irga
 irgais|irgáis
 irgamonos|irgámonos
 irgamos
 irgan
 irgas
+irgo
 irgue
 irguen
 irgues
@@ -203227,6 +204443,7 @@ irguieseis
 irguiesen
 irguieses
 irguio|irguió
+iria|iría
 iriais|iríais
 iriamos|iríamos
 irian|irían
@@ -203239,6 +204456,7 @@ irideos|irídeos
 irides|írides
 iridio
 iridios
+iris
 irisa
 irisaba
 irisabais
@@ -203300,7 +204518,10 @@ irlandes|irlandés
 irlandesa
 irlandesas
 irlandeses
+irle
 irles
+irlo
+irme
 irnos
 ironia|ironía
 ironias|ironías
@@ -203352,6 +204573,7 @@ iroques|iroqués
 iroquesa
 iroquesas
 iroqueses
+iros
 irradia
 irradiaba
 irradiaban
@@ -203643,6 +204865,8 @@ irruyesen
 irruyeses
 irruyo
 irruyo|irruyó
+irse
+irte
 isabela
 isabelas
 isabelina
@@ -203651,11 +204875,14 @@ isabelino
 isabelinos
 isabelo
 isabelos
+isas
+isba
 isbas
 isidoriana
 isidoriano
 isidril
 isidriles
+isla
 islam
 islamica|islámica
 islamicas|islámicas
@@ -203779,6 +205006,7 @@ italicas|itálicas
 italicense
 italico|itálico
 italicos|itálicos
+item|ítem
 items|ítems
 itera
 iteraba
@@ -203902,14 +205130,17 @@ izabais
 izabamos|izábamos
 izaban
 izabas
+izad
 izada
 izadas
 izado
 izados
 izais|izáis
 izamos
+izan
 izando
 izandose|izándose
+izar
 izara
 izara|izará
 izarais
@@ -203933,6 +205164,7 @@ izarian|izarían
 izarias|izarías
 izaron
 izarse
+izas
 izase
 izaseis
 izasemos|izásemos
@@ -204030,6 +205262,7 @@ jabegas|jábegas
 jabelgar
 jabeque
 jabeques
+jabi|jabí
 jabies|jabíes
 jabillo
 jabillos
@@ -204147,6 +205380,7 @@ jabris|jabrís
 jabriste
 jabristeis
 jabro
+jaca
 jacara|jácara
 jacaranda|jacarandá
 jacaras|jácaras
@@ -204194,6 +205428,7 @@ jacas
 jacer
 jacinto
 jacintos
+jaco
 jacobea
 jacobeas
 jacobeo
@@ -204268,6 +205503,7 @@ jacto
 jacto|jactó
 jacuzzi
 jacuzzis
+jade
 jadea
 jadeaba
 jadeabais
@@ -204394,6 +205630,7 @@ jaeceras
 jaecero
 jaeceros
 jaeces
+jaen|jaén
 jaenes
 jaenes|jaenés
 jaenesa
@@ -204496,6 +205733,7 @@ jaiba
 jaibas
 jaique
 jaiques
+jala
 jalaba
 jalabais
 jalabamos|jalábamos
@@ -204602,6 +205840,8 @@ jaldo
 jaldos
 jaldre
 jaldres
+jale
+jale|jalé
 jalea
 jaleaba
 jaleabais
@@ -204682,6 +205922,8 @@ jalma
 jalmas
 jalmero
 jalmeros
+jalo
+jalo|jaló
 jalon|jalón
 jalona
 jalonaba
@@ -204732,6 +205974,7 @@ jalono
 jalono|jalonó
 jaloque
 jaloques
+jama
 jamaba
 jamabais
 jamabamos|jamábamos
@@ -204837,6 +206080,8 @@ jambren
 jambres
 jambro
 jambro|jambró
+jame
+jame|jamé
 jameis|jaméis
 jamelgo
 jamelgos
@@ -204887,6 +206132,8 @@ jamierde
 jamierden
 jamierdes
 jamierdo
+jamo
+jamo|jamó
 jamon|jamón
 jamona
 jamonas
@@ -204941,6 +206188,7 @@ jamures
 jamuro
 jamuro|jamuró
 jamuscar
+jane
 janes
 jangada
 jangadas
@@ -205036,6 +206284,7 @@ jaquimazos
 jaquimero
 jaquimeros
 jaquir
+jara
 jarabe
 jarabea
 jarabeaba
@@ -205308,6 +206557,7 @@ jariqueis|jariquéis
 jariquemos
 jariquen
 jariques
+jaro
 jarocha
 jarochas
 jarocho
@@ -205561,6 +206811,7 @@ jarrones
 jarropa
 jarropas
 jarros
+jasa
 jasaba
 jasabais
 jasabamos|jasábamos
@@ -205610,10 +206861,14 @@ jasasen
 jasases
 jasaste
 jasasteis
+jase
+jase|jasé
 jaseis|jaséis
 jasemos
 jasen
 jases
+jaso
+jaso|jasó
 jaspe
 jaspea
 jaspeaba
@@ -205663,6 +206918,7 @@ jaspees
 jaspeo
 jaspeo|jaspeó
 jaspes
+jata
 jatas
 jateo
 jateos
@@ -205672,6 +206928,7 @@ jatives|jativés
 jativesa
 jativesas
 jativeses
+jato
 jatos
 jauda
 jaudas
@@ -205691,6 +206948,7 @@ jauta
 jautas
 jauto
 jautos
+java
 javanes|javanés
 javanesa
 javanesas
@@ -205698,6 +206956,7 @@ javaneses
 javas
 javera
 javeras
+javo
 javos
 jazarina
 jazarinas
@@ -205707,11 +206966,15 @@ jazmin|jazmín
 jazminero
 jazmineros
 jazmines
+jazz
+jeas
+jebe
 jebes
 jebusea
 jebuseas
 jebuseo
 jebuseos
+jeda
 jedaba
 jedabais
 jedabamos|jedábamos
@@ -205759,17 +207022,23 @@ jedasen
 jedases
 jedaste
 jedasteis
+jede
+jede|jedé
 jedeis|jedéis
 jedemos
 jeden
 jedes
 jedive
 jedives
+jedo
+jedo|jedó
 jedrea
 jedreas
+jefa
 jefas
 jefatura
 jefaturas
+jefe
 jefes
 jeito
 jeitos
@@ -205777,6 +207046,7 @@ jelices
 jeliz
 jemal
 jemales
+jeme
 jemer
 jemeres
 jemes
@@ -205792,6 +207062,7 @@ jenizaro|jenízaro
 jenizaros|jenízaros
 jeque
 jeques
+jera
 jerarca
 jerarcas
 jerarquia|jerarquía
@@ -205940,6 +207211,7 @@ jesuseen
 jesusees
 jesuseo
 jesuseo|jesuseó
+jeta
 jetaba
 jetabais
 jetabamos|jetábamos
@@ -205989,10 +207261,14 @@ jetaste
 jetasteis
 jetazo
 jetazos
+jete
+jete|jeté
 jeteis|jetéis
 jetemos
 jeten
 jetes
+jeto
+jeto|jetó
 jetuda
 jetudas
 jetudo
@@ -206011,6 +207287,8 @@ jienense
 jienenses
 jiennense
 jiennenses
+jies|jíes
+jifa
 jifas
 jifera
 jiferada
@@ -206020,6 +207298,7 @@ jifero
 jiferos
 jifia
 jifias
+jiga
 jigas
 jigote
 jigotes
@@ -206313,6 +207592,7 @@ jipismo
 jipismos
 jiquilete
 jiquiletes
+jira
 jirafa
 jirafas
 jirapliega
@@ -206376,6 +207656,7 @@ jirpeo
 jirpeo|jirpeó
 jisca
 jiscas
+jita
 jitaba
 jitabais
 jitabamos|jitábamos
@@ -206423,10 +207704,15 @@ jitasen
 jitases
 jitaste
 jitasteis
+jite
+jite|jité
 jiteis|jitéis
 jitemos
 jiten
 jites
+jito
+jito|jitó
+jobo
 jobos
 jocosa
 jocosas
@@ -206442,6 +207728,7 @@ jocundas
 jocundidad
 jocundo
 jocundos
+joda
 jodais|jodáis
 jodamonos|jodámonos
 jodamos
@@ -206449,6 +207736,7 @@ jodan
 jodanse|jódanse
 jodas
 jodase|jódase
+jode
 joded
 jodeis|jodéis
 jodemos
@@ -206473,6 +207761,7 @@ joderse
 joderte
 jodes
 jodete|jódete
+jodi|jodí
 jodia|jodía
 jodiais|jodíais
 jodiamos|jodíamos
@@ -206507,6 +207796,7 @@ jodimos
 jodio|jodió
 jodiste
 jodisteis
+jodo
 jofaina
 jofainas
 jofor
@@ -206572,6 +207862,7 @@ jonjaben
 jonjabes
 jonjabo
 jonjabo|jonjabó
+jopa
 jopaba
 jopabais
 jopabamos|jopábamos
@@ -206619,6 +207910,8 @@ jopasen
 jopases
 jopaste
 jopasteis
+jope
+jope|jopé
 jopea
 jopeaba
 jopeabais
@@ -206678,6 +207971,8 @@ jopen
 jopeo
 jopeo|jopeó
 jopes
+jopo
+jopo|jopó
 jorco
 jorcos
 jordan|jordán
@@ -206817,6 +208112,7 @@ joropos
 jorrar
 jorro
 jorros
+josa
 josas
 josefina
 josefinas
@@ -206828,6 +208124,7 @@ jostradas
 jostrado
 jostrados
 jostras
+jota
 jotas
 joule
 joules
@@ -206846,6 +208143,7 @@ jovenzuelo
 jovial
 joviales
 jovialidad
+joya
 joyante
 joyantes
 joyas
@@ -206857,9 +208155,11 @@ joyera
 joyeras
 joyero
 joyeros
+joyo
 joyos
 joyosa
 joyosas
+juan
 juanes
 juanete
 juanetero
@@ -206875,6 +208175,7 @@ juardosa
 juardosas
 juardoso
 juardosos
+juba
 jubada
 jubadas
 jubas
@@ -206944,6 +208245,7 @@ jubilosa
 jubilosas
 jubiloso
 jubilosos
+jubo
 jubon|jubón
 jubonero
 juboneros
@@ -207064,6 +208366,7 @@ juergueo
 juergueo|juergueó
 juerguista
 jueves
+juez
 jueza
 juezas
 jugaba
@@ -207156,6 +208459,8 @@ juglaresa
 juglaresas
 juglaresca
 juglaresco
+jugo
+jugo|jugó
 jugos
 jugosa
 jugosas
@@ -207310,7 +208615,9 @@ juliano
 julianos
 julio
 julios
+julo
 julos
+juma
 jumaba
 jumabais
 jumabamos|jumábamos
@@ -207358,6 +208665,8 @@ jumasen
 jumases
 jumaste
 jumasteis
+jume
+jume|jumé
 jumeis|juméis
 jumemos
 jumen
@@ -207368,6 +208677,8 @@ jumentos
 jumera
 jumeras
 jumes
+jumo
+jumo|jumó
 juncacea|juncácea
 juncaceas|juncáceas
 juncaceo|juncáceo
@@ -207533,6 +208844,7 @@ junzo
 jupiter|júpiter
 jupiterina
 jupiterino
+jura
 juraba
 jurabais
 jurabamos|jurábamos
@@ -207610,6 +208922,8 @@ jurdana
 jurdanas
 jurdano
 jurdanos
+jure
+jure|juré
 jureis|juréis
 jurel
 jureles
@@ -207628,11 +208942,14 @@ juridico|jurídico
 juridicos|jurídicos
 jurista
 juristas
+juro
+juro|juró
 juros
 jusbarba
 jusbarbas
 jusello
 jusellos
+jusi
 jusis
 justa
 justaba
@@ -207729,6 +209046,7 @@ justillos
 justo
 justo|justó
 justos
+juta
 jutas
 juvenal
 juvenales
@@ -207816,10 +209134,12 @@ juzgueis|juzguéis
 juzguemos
 juzguen
 juzgues
+juña
 juñais|juñáis
 juñamos
 juñan
 juñas
+juñe
 juñen
 juñendo
 juñendose|juñéndose
@@ -207840,6 +209160,7 @@ juñeseis
 juñesemos|juñésemos
 juñesen
 juñeses
+juñi|juñí
 juñia|juñía
 juñiais|juñíais
 juñiamos|juñíamos
@@ -207867,8 +209188,11 @@ juñirse
 juñis|juñís
 juñiste
 juñisteis
+juño
+juño|juñó
 kaiser|káiser
 kaiseres|káiseres
+kaki
 kakis
 kanato
 kanatos
@@ -207911,6 +209235,7 @@ ketchups
 kibutz
 kiliarea|kiliárea
 kiliareas|kiliáreas
+kilo
 kilociclo
 kilociclos
 kilometro|kilómetro
@@ -207929,6 +209254,7 @@ kirguiso
 kirguisos
 kirie
 kiries
+kits
 krausismo
 krausismos
 krausista
@@ -208156,6 +209482,7 @@ labro
 labro|labró
 labrusca
 labruscas
+laca
 lacada
 lacadas
 lacado
@@ -208169,6 +209496,8 @@ lacayuna
 lacayunas
 lacayuno
 lacayunos
+lace
+lace|lacé
 lacea
 laceaba
 laceabais
@@ -208467,6 +209796,7 @@ lacunario
 lacunarios
 lacustre
 lacustres
+lada
 ladano|ládano
 ladanos|ládanos
 ladas
@@ -208538,6 +209868,7 @@ ladina
 ladinas
 ladino
 ladinos
+lado
 lados
 ladra
 ladraba
@@ -208657,6 +209988,7 @@ ladrones
 ladronesca
 ladronesco
 ladronicio
+lady
 ladys
 lagar
 lagarea
@@ -208721,6 +210053,7 @@ lagartija
 lagartijas
 lagarto
 lagartos
+lago
 lagopo
 lagopos
 lagos
@@ -208910,9 +210243,12 @@ laido
 laidos
 lairen|lairén
 lairenes
+lais
 laismo|laísmo
 laismos|laísmos
+laja
 lajas
+lama
 lamais|lamáis
 lamamos
 laman
@@ -209039,6 +210375,7 @@ lambuceen
 lambucees
 lambuceo
 lambuceo|lambuceó
+lame
 lameculos
 lamed
 lamedal
@@ -209120,6 +210457,7 @@ lameros
 lamerse
 lamerte
 lames
+lami|lamí
 lamia
 lamia|lamía
 lamiais|lamíais
@@ -209256,6 +210594,7 @@ lamisquen
 lamisques
 lamiste
 lamisteis
+lamo
 lamosa
 lamosas
 lamoso
@@ -209402,6 +210741,7 @@ lampreo|lampreó
 lampuga
 lampugas
 lampuguera
+lana
 lanada
 lanadas
 lanado
@@ -209677,6 +211017,7 @@ laosiana
 laosianas
 laosiano
 laosianos
+lapa
 lapachar
 lapachares
 lapacho
@@ -209799,6 +211140,7 @@ lapizases
 lapizaste
 lapizo
 lapizo|lapizó
+lapo
 lapon|lapón
 lapona
 laponas
@@ -210085,6 +211427,7 @@ larvarias
 larvario
 larvarios
 larvas
+lasa
 lasarse
 lasas
 lasaña
@@ -210149,6 +211492,7 @@ laseres|láseres
 laserpicio
 lasitud
 lasitudes
+laso
 lasos
 lasque
 lasque|lasqué
@@ -210313,6 +211657,7 @@ lastren
 lastres
 lastro
 lastro|lastró
+lata
 lataces
 latais|latáis
 latamente
@@ -210324,6 +211669,7 @@ latas
 latastro
 latastros
 lataz
+late
 latebra
 latebras
 latebrosa
@@ -210348,6 +211694,7 @@ latero
 lateros
 lates
 latex|látex
+lati|latí
 latia|latía
 latiais|latíais
 latiamos|latíamos
@@ -210548,6 +211895,7 @@ latisteis
 latitar
 latitud
 latitudes
+lato
 laton|latón
 latonero
 latoneros
@@ -210575,6 +211923,7 @@ latvia
 latvias
 latvio
 latvios
+laud|laúd
 lauda
 laudaba
 laudabais
@@ -210710,6 +212059,7 @@ laurinos
 laurisilva
 lauro
 lauros
+lava
 lavaba
 lavabais
 lavabamos|lavábamos
@@ -210803,6 +212153,8 @@ lavativos
 lavatorio
 lavatorios
 lavazas
+lave
+lave|lavé
 laveis|lavéis
 lavemonos|lavémonos
 lavemos
@@ -210812,6 +212164,8 @@ laves
 lavese|lávese
 lavija
 lavijas
+lavo
+lavo|lavó
 lavotea
 lavoteaba
 lavoteaban
@@ -210852,6 +212206,7 @@ lavoteen
 lavotees
 lavoteo
 lavoteo|lavoteó
+laxa
 laxaba
 laxabais
 laxabamos|laxábamos
@@ -210908,6 +212263,8 @@ laxativa
 laxativas
 laxativo
 laxativos
+laxe
+laxe|laxé
 laxeis|laxéis
 laxemos
 laxen
@@ -210920,7 +212277,10 @@ laxista
 laxistas
 laxitud
 laxitudes
+laxo
+laxo|laxó
 laxos
+laya
 layaba
 layabais
 layabamos|layábamos
@@ -210968,6 +212328,8 @@ layasen
 layases
 layaste
 layasteis
+laye
+laye|layé
 layeis|layéis
 layemos
 layen
@@ -210976,6 +212338,9 @@ layetana
 layetanas
 layetano
 layetanos
+layo
+layo|layó
+laza
 lazaba
 lazabais
 lazabamos|lazábamos
@@ -211040,10 +212405,13 @@ lazases
 lazaste
 lazasteis
 lazdrar
+lazo
+lazo|lazó
 lazos
 lazrar
 lazulita
 lazulitas
+laña
 lañaba
 lañabais
 lañabamos|lañábamos
@@ -211091,18 +212459,26 @@ lañasen
 lañases
 lañaste
 lañasteis
+lañe
+lañe|lañé
 lañeis|lañéis
 lañemos
 lañen
 lañes
+laño
+laño|lañó
+ldas
 leais|leáis
+leal
 leales
 lealmente
 lealtad
 lealtades
 leamonos|leámonos
 leamos
+lean
 leanse|léanse
+leas
 lease|léase
 leasing
 lebaniega
@@ -211196,11 +212572,16 @@ lectoria|lectoría
 lectorias|lectorías
 lectura
 lecturas
+leda
 ledas
 ledes
+ledo
 ledos
+leed
 leeis|leéis
 leemos
+leen
+leer
 leera|leerá
 leeran|leerán
 leeras|leerás
@@ -211213,7 +212594,10 @@ leeriamos|leeríamos
 leerian|leerían
 leerias|leerías
 leerse
+lees
+lefa
 lefas
+lega
 legaba
 legabais
 legabamos|legábamos
@@ -211384,6 +212768,8 @@ legitimo
 legitimo|legitimó
 legitimo|legítimo
 legitimos|legítimos
+lego
+lego|legó
 legos
 legra
 legraba
@@ -211462,6 +212848,7 @@ legumbre
 legumbres
 leguminosa
 leguminoso
+leia|leía
 leiais|leíais
 leiamos|leíamos
 leian|leían
@@ -211479,6 +212866,7 @@ leismo|leísmo
 leismos|leísmos
 leiste|leíste
 leisteis|leísteis
+leja
 lejana
 lejanas
 lejania|lejanía
@@ -211490,8 +212878,11 @@ lejia|lejía
 lejias|lejías
 lejitos
 lejos
+lela
 lelas
+lelo
 lelos
+lema
 lemanita
 lemanitas
 lemario
@@ -211502,6 +212893,7 @@ lembarios
 lembo
 lembos
 lembrar
+leme
 lemes
 lemnia
 lemnias
@@ -211519,6 +212911,7 @@ lempiras
 lemur|lémur
 lemures|lémures
 lemurias
+lena
 lenas
 lenca
 lencas
@@ -211537,6 +212930,7 @@ lendrosa
 lendrosas
 lendroso
 lendrosos
+lene
 leneas
 lenes
 lengua
@@ -211707,6 +213101,7 @@ lento
 lentos
 lenzuelo
 lenzuelos
+leon|león
 leona
 leonada
 leonadas
@@ -211733,6 +213128,7 @@ leontinas
 leopardo
 leopardos
 leopoldina
+leos
 leotardo
 leotardos
 lepidio
@@ -211753,6 +213149,7 @@ lepton|leptón
 leptones
 leptorrina
 leptorrino
+lera
 leras
 lercha
 lerchas
@@ -211770,6 +213167,7 @@ lernea
 lerneas
 lerneo
 lerneos
+lesa
 lesas
 lesbia
 lesbiana
@@ -211834,6 +213232,7 @@ lesivo
 lesivos
 lesna
 lesnas
+leso
 lesos
 lesotense
 lesotenses
@@ -211964,6 +213363,7 @@ leuden
 leudes
 leudo
 leudo|leudó
+leva
 levaba
 levabais
 levabamos|levábamos
@@ -212077,6 +213477,8 @@ levasen
 levases
 levaste
 levasteis
+leve
+leve|levé
 levedad
 levedades
 leveis|levéis
@@ -212189,6 +213591,8 @@ levitico|levítico
 leviticos|levíticos
 levito
 levito|levitó
+levo
+levo|levó
 levogira|levógira
 levogiras|levógiras
 levogiro|levógiro
@@ -212231,6 +213635,7 @@ leyeseis
 leyesemos|leyésemos
 leyesen
 leyeses
+leyo|leyó
 lezda
 lezdas
 lezdero
@@ -212239,6 +213644,7 @@ lezna
 leznas
 lezne
 leznes
+leña
 leñaba
 leñabais
 leñabamos|leñábamos
@@ -212290,12 +213696,16 @@ leñasen
 leñases
 leñaste
 leñasteis
+leñe
+leñe|leñé
 leñeis|leñéis
 leñemos
 leñen
 leñera
 leñeras
 leñes
+leño
+leño|leñó
 leños
 leñosa
 leñosas
@@ -212306,6 +213716,7 @@ liabais
 liabamos|liábamos
 liaban
 liabas
+liad
 liada
 liadas
 liado
@@ -212313,6 +213724,7 @@ liados
 liais
 liais|liáis
 liamos
+lian|lían
 liana
 lianas
 liando
@@ -212322,6 +213734,7 @@ liandoos|liándoos
 liandose|liándose
 liandote|liándote
 liaos
+liar
 liara
 liara|liará
 liarais
@@ -212349,6 +213762,7 @@ liaron
 liaros
 liarse
 liarte
+lias|lías
 liase
 liaseis
 liasemos|liásemos
@@ -212359,6 +213773,7 @@ liasteis
 liate|líate
 liaza
 liazas
+liba
 libaba
 libabais
 libabamos|libábamos
@@ -212417,6 +213832,8 @@ libaste
 libasteis
 libatorio
 libatorios
+libe
+libe|libé
 libeis|libéis
 libela
 libelar
@@ -212565,6 +213982,8 @@ libido
 libidos
 libio
 libios
+libo
+libo|libó
 libra
 libraba
 librabais
@@ -213007,6 +214426,7 @@ liegos
 lieis
 lieis|liéis
 liemos
+lien|líen
 liendre
 liendres
 lienta
@@ -213019,9 +214439,11 @@ lienza
 lienzas
 lienzo
 lienzos
+lies|líes
 lievar
 lifara
 lifaras
+liga
 ligaba
 ligabais
 ligabamos|ligábamos
@@ -213113,6 +214535,8 @@ lignifique
 lignifique|lignifiqué
 lignito
 lignitos
+ligo
+ligo|ligó
 liguana
 liguanas
 liguano
@@ -213141,6 +214565,7 @@ ligustrina
 ligustrino
 ligustro
 ligustros
+lija
 lijaba
 lijabais
 lijabamos|lijábamos
@@ -213192,10 +214617,15 @@ lijasen
 lijases
 lijaste
 lijasteis
+lije
+lije|lijé
 lijeis|lijéis
 lijemos
 lijen
 lijes
+lijo
+lijo|lijó
+lila
 lilac
 lilacs
 lilaila
@@ -213207,6 +214637,7 @@ liliacea|liliácea
 liliaceas|liliáceas
 liliaceo|liliáceo
 liliaceos|liliáceos
+lima
 limaba
 limabais
 limabamos|limábamos
@@ -213268,6 +214699,8 @@ limaza
 limazas
 limbo
 limbos
+lime
+lime|limé
 limeis|liméis
 limemos
 limen
@@ -213353,6 +214786,8 @@ limito
 limito|limitó
 limitrofe|limítrofe
 limitrofes|limítrofes
+limo
+limo|limó
 limon|limón
 limonada
 limonadas
@@ -213754,6 +215189,7 @@ linimentos
 linimiento
 linio
 linios
+lino
 linoleo|linóleo
 linoleos|linóleos
 linos
@@ -213785,6 +215221,7 @@ lionesas
 lioneses
 liorna
 liornas
+lios|líos
 liosa
 liosas
 lioso
@@ -213859,6 +215296,7 @@ liquido
 liquido|liquidó
 liquido|líquido
 liquidos|líquidos
+lira
 lirada
 liradas
 lirado
@@ -213878,6 +215316,7 @@ liron|lirón
 lironero
 lironeros
 lirones
+lisa
 lisamente
 lisas
 lisboeta
@@ -213947,6 +215386,7 @@ lisinas
 lisio
 lisio|lisió
 lisis
+liso
 lisonja
 lisonjar
 lisonjas
@@ -214092,6 +215532,7 @@ listono|listonó
 listos
 lisura
 lisuras
+lita
 litaba
 litabais
 litabamos|litábamos
@@ -214142,6 +215583,8 @@ litasen
 litases
 litaste
 litasteis
+lite
+lite|lité
 liteis|litéis
 litemos
 liten
@@ -214226,6 +215669,8 @@ litinas
 litio
 litios
 litis
+lito
+lito|litó
 litoclasa
 litoclasas
 litocola
@@ -214398,8 +215843,11 @@ lixivien
 lixivies
 lixivio
 lixivio|lixivió
+liza
 lizas
+lizo
 lizos
+liña
 liñas
 llaca
 llacas
@@ -214669,6 +216117,7 @@ llanto
 llantos
 llanura
 llanuras
+llar
 llares
 llareta
 llaretas
@@ -215126,6 +216575,7 @@ loaban
 loabas
 loable
 loables
+load
 loada
 loadas
 loado
@@ -215136,10 +216586,12 @@ loadores
 loados
 loais|loáis
 loamos
+loan
 loanda
 loandas
 loando
 loandose|loándose
+loar
 loara
 loara|loará
 loarais
@@ -215163,6 +216615,7 @@ loarian|loarían
 loarias|loarías
 loaron
 loarse
+loas
 loase
 loaseis
 loasemos|loásemos
@@ -215170,6 +216623,7 @@ loasen
 loases
 loaste
 loasteis
+loba
 lobada
 lobadas
 lobado
@@ -215191,6 +216645,7 @@ lobezno
 lobeznos
 lobina
 lobinas
+lobo
 lobos
 lobosa
 lobosas
@@ -215215,6 +216670,7 @@ lobuna
 lobunas
 lobuno
 lobunos
+loca
 locacion|locación
 locaciones
 local
@@ -215260,6 +216716,7 @@ loche
 loches
 locion|loción
 lociones
+loco
 locomocion|locomoción
 locomotor
 locomotora
@@ -215293,6 +216750,7 @@ lodazal
 lodazales
 lodazar
 lodazares
+lodo
 lodos
 lodosa
 lodosas
@@ -215300,6 +216758,8 @@ lodoso
 lodosos
 loeis|loéis
 loemos
+loen
+loes
 logadero
 logaderos
 logar
@@ -215317,6 +216777,7 @@ logistica|logística
 logisticas|logísticas
 logistico|logístico
 logisticos|logísticos
+logo
 logogrifo
 logogrifos
 logomaquia
@@ -215444,6 +216905,7 @@ lojana
 lojanas
 lojano
 lojanos
+loma
 lomada
 lomadas
 lomas
@@ -215529,11 +216991,13 @@ lomera
 lomeras
 lometa
 lometas
+lomo
 lomos
 lomuda
 lomudas
 lomudo
 lomudos
+lona
 lonas
 loncha
 lonchas
@@ -215572,6 +217036,7 @@ lonjetas
 lonjista
 lonjistas
 lontananza
+loor
 loores
 lopigia
 lopigias
@@ -215633,9 +217098,11 @@ loquescas
 loquesco
 loquescos
 loquios
+lora
 loras
 lorcha
 lorchas
+lord
 lordosis
 lorenzana
 lorenzanas
@@ -215651,6 +217118,7 @@ lorigueras
 loriguero
 lorigueros
 loriguillo
+loro
 loros
 lorquina
 lorquinas
@@ -215658,6 +217126,7 @@ lorquino
 lorquinos
 lorza
 lorzas
+losa
 losaba
 losabais
 losabamos|losábamos
@@ -215707,6 +217176,8 @@ losasen
 losases
 losaste
 losasteis
+lose
+lose|losé
 loseis|loséis
 losemos
 losen
@@ -215717,7 +217188,11 @@ losina
 losinas
 losino
 losinos
+loso
+loso|losó
+lota
 lotas
+lote
 lotea
 loteaba
 loteabais
@@ -215782,9 +217257,11 @@ loteros
 lotes
 lotiforme
 lotiformes
+loto
 lotos
 lovaniense
 loxodromia
+loza
 lozana
 lozanas
 lozanea
@@ -215851,7 +217328,9 @@ lozanias|lozanías
 lozano
 lozanos
 lozas
+ltda
 ltdas
+ltdo
 lubigante
 lubigantes
 lubina
@@ -215915,6 +217394,7 @@ lucana
 lucanas
 lucano
 lucanos
+luce
 lucen
 lucense
 lucenses
@@ -215988,6 +217468,7 @@ luchen
 luches
 lucho
 lucho|luchó
+luci|lucí
 lucia
 lucia|lucía
 luciais|lucíais
@@ -216181,14 +217662,17 @@ lucubren
 lucubres
 lucubro
 lucubro|lucubró
+luda
 ludada
 ludadas
 ludais|ludáis
 ludamos
 ludan
 ludas
+lude
 luden
 ludes
+ludi|ludí
 ludia
 ludia|ludía
 ludiaba
@@ -216296,6 +217780,7 @@ ludirse
 ludis|ludís
 ludiste
 ludisteis
+ludo
 ludria
 ludrias
 luego
@@ -216305,6 +217790,7 @@ luenga
 luengas
 luengo
 luengos
+lues|lúes
 lugano
 luganos
 lugar
@@ -216318,15 +217804,18 @@ lugre
 lugres
 lugubre|lúgubre
 lugubres|lúgubres
+luia|luía
 luiais|luíais
 luiamos|luíamos
 luian|luían
 luias|luías
+luid
 luida
 luidas
 luido
 luidos
 luimos
+luir
 luira|luirá
 luiran|luirán
 luiras|luirás
@@ -216339,6 +217828,8 @@ luiriamos|luiríamos
 luirian|luirían
 luirias|luirías
 luirse
+luis
+luis|luís
 luisa
 luisas
 luises
@@ -216346,6 +217837,7 @@ luismo
 luismos
 luiste
 luisteis
+luja
 lujaba
 lujabais
 lujabamos|lujábamos
@@ -216393,10 +217885,14 @@ lujasen
 lujases
 lujaste
 lujasteis
+luje
+luje|lujé
 lujeis|lujéis
 lujemos
 lujen
 lujes
+lujo
+lujo|lujó
 lujos
 lujosa
 lujosas
@@ -216455,8 +217951,10 @@ lulismo
 lulismos
 lulista
 lulistas
+lulu|lulú
 lulues|lulúes
 lulus|lulús
+luma
 lumaquela
 lumaquelas
 lumas
@@ -216502,6 +218000,7 @@ luminosa
 luminosas
 luminoso
 luminosos
+luna
 lunacion|lunación
 lunaciones
 lunanca
@@ -216530,6 +218029,7 @@ lunfardo
 lunfardos
 lunula|lúnula
 lunulas|lúnulas
+lupa
 lupanar
 lupanares
 lupanaria
@@ -216559,6 +218059,7 @@ luquete
 luquetes
 lurte
 lurtes
+lusa
 lusas
 lusetana
 lusetanas
@@ -216568,6 +218069,7 @@ lusitana
 lusitanas
 lusitano
 lusitanos
+luso
 lusos
 lustra
 lustraba
@@ -216639,6 +218141,7 @@ luterana
 luteranas
 luterano
 luteranos
+luto
 lutos
 lutosa
 lutosas
@@ -216648,6 +218151,7 @@ lutria
 lutrias
 luvia
 luvias
+luxa
 luxaba
 luxabais
 luxabamos|luxábamos
@@ -216697,14 +218201,20 @@ luxasen
 luxases
 luxaste
 luxasteis
+luxe
+luxe|luxé
 luxeis|luxéis
 luxemos
 luxen
 luxes
+luxo
+luxo|luxó
+luya
 luyais|luyáis
 luyamos
 luyan
 luyas
+luye
 luyen
 luyendo
 luyendose|luyéndose
@@ -216725,6 +218235,8 @@ luyeseis
 luyesemos|luyésemos
 luyesen
 luyeses
+luyo
+luyo|luyó
 luzca
 luzcais|luzcáis
 luzcamos
@@ -216733,6 +218245,7 @@ luzcas
 luzco
 mabolo
 mabolos
+maca
 macaba
 macabais
 macabamos|macábamos
@@ -216824,6 +218337,8 @@ macasen
 macases
 macaste
 macasteis
+mace
+mace|macé
 macea
 maceaba
 maceabais
@@ -217245,6 +218760,8 @@ macizaste
 macizo
 macizo|macizó
 macizos
+maco
+maco|macó
 macoca
 macocas
 macolla
@@ -217623,6 +219140,7 @@ mafiosa
 mafiosas
 mafioso
 mafiosos
+maga
 magacin|magacín
 magacines
 maganel
@@ -217713,6 +219231,7 @@ magnolia
 magnolias
 magnos
 magnum|mágnum
+mago
 magos
 magosta
 magostaba
@@ -217889,8 +219408,10 @@ maitinada
 maitinadas
 maitinante
 maitines
+maiz|maíz
 maizal
 maizales
+maja
 majaba
 majabais
 majabamos|majábamos
@@ -218000,6 +219521,8 @@ majasen
 majases
 majaste
 majasteis
+maje
+maje|majé
 majeis|majéis
 majemos
 majen
@@ -218016,6 +219539,8 @@ majestuosa
 majestuoso
 majeza
 majezas
+majo
+majo|majó
 majolar
 majolares
 majoleta
@@ -218031,6 +219556,7 @@ majuelo
 majuelos
 majzen|majzén
 majzenes
+mala
 malabar
 malabares
 malacate
@@ -218475,6 +220001,7 @@ malhumoren
 malhumores
 malhumoro
 malhumoro|malhumoró
+mali|malí
 malicia
 maliciaba
 maliciaban
@@ -218716,6 +220243,7 @@ malnacido
 malnacidos
 malnutrida
 malnutrido
+malo
 malogra
 malograba
 malograban
@@ -219315,6 +220843,8 @@ malvivo
 malviz
 malvo
 malvo|malvó
+mama
+mama|mamá
 mamaba
 mamabais
 mamabamos|mamábamos
@@ -219387,6 +220917,8 @@ mambla
 mamblas
 mambo
 mambos
+mame
+mame|mamé
 mameis
 mameis|maméis
 mamella
@@ -219410,6 +220942,8 @@ mamiforme
 mamiformes
 mamila
 mamilas
+mamo
+mamo|mamó
 mamola
 mamolas
 mamon|mamón
@@ -219556,6 +221090,8 @@ mamullo
 mamullo|mamulló
 mamut
 mamuts
+mana
+mana|maná
 manaba
 manabais
 manabamos|manábamos
@@ -220051,6 +221587,8 @@ manduquen
 manduques
 mandurria
 mandurrias
+mane
+mane|mané
 manea
 maneaba
 maneabais
@@ -220360,6 +221898,7 @@ manguitas
 manguitero
 manguito
 manguitos
+mani|maní
 mania|manía
 maniaca|maníaca
 maniacas|maníacas
@@ -220624,6 +222163,8 @@ manjorrada
 manlevar
 manlieva
 manlievas
+mano
+mano|manó
 manobre
 manobrero
 manobreros
@@ -221042,6 +222583,7 @@ maoistas|maoístas
 maori|maorí
 maories|maoríes
 maoris|maorís
+mapa
 mapache
 mapaches
 mapamundi
@@ -221998,6 +223540,7 @@ marguen
 marguera
 margueras
 margues
+mari
 maria|maría
 mariana
 marianas
@@ -222421,6 +223964,7 @@ marmullen
 marmulles
 marmullo
 marmullo|marmulló
+maro
 marojal
 marojales
 marojo
@@ -222750,6 +224294,7 @@ marzoleta
 marzoletas
 marzoleto
 marzoletos
+masa
 masaba
 masabais
 masabamos|masábamos
@@ -223012,6 +224557,8 @@ mascullen
 masculles
 mascullo
 mascullo|masculló
+mase
+mase|masé
 masecoral
 maseis|maséis
 masemos
@@ -223071,6 +224618,8 @@ masivo
 masivos
 maslo
 maslos
+maso
+maso|masó
 mason|masón
 masona
 masonas
@@ -223186,6 +224735,7 @@ masturbo
 masturbo|masturbó
 masvale
 masvales
+mata
 mataba
 matabais
 matabamos|matábamos
@@ -223291,6 +224841,8 @@ matasietes
 mataste
 matasteis
 matate|mátate
+mate
+mate|maté
 matea
 mateaba
 mateabais
@@ -223432,6 +224984,8 @@ matizases
 matizaste
 matizo
 matizo|matizó
+mato
+mato|mató
 matojo
 matojos
 maton|matón
@@ -223712,6 +225266,7 @@ maximos|máximos
 maximum|máximum
 maxwell
 maxwells
+maya
 mayaba
 mayabais
 mayabamos|mayábamos
@@ -223765,6 +225320,8 @@ mayasen
 mayases
 mayaste
 mayasteis
+maye
+maye|mayé
 mayea
 mayeaba
 mayeabais
@@ -223828,6 +225385,8 @@ mayeto
 mayetos
 mayido
 mayidos
+mayo
+mayo|mayó
 mayonesa
 mayonesas
 mayor
@@ -223871,6 +225430,7 @@ mayuscula|mayúscula
 mayusculas|mayúsculas
 mayusculo|mayúsculo
 mayusculos|mayúsculos
+maza
 mazaba
 mazabais
 mazabamos|mazábamos
@@ -223991,6 +225551,8 @@ maznen
 maznes
 mazno
 mazno|maznó
+mazo
+mazo|mazó
 mazonada
 mazonadas
 mazonado
@@ -224047,6 +225609,7 @@ mazorrales
 mazos
 mazurca
 mazurcas
+maña
 mañana
 mañanas
 mañanea
@@ -224155,6 +225718,7 @@ mañera
 mañeras
 mañero
 mañeros
+maño
 maños
 mañosa
 mañosas
@@ -224165,6 +225729,7 @@ meabais
 meabamos|meábamos
 meaban
 meabas
+mead
 meada
 meadas
 meadero
@@ -224177,6 +225742,7 @@ meajas
 meajuela
 meajuelas
 meamos
+mean
 meando
 meandome|meándome
 meandonos|meándonos
@@ -224186,6 +225752,7 @@ meandote|meándote
 meandro
 meandros
 meaos
+mear
 meara
 meara|meará
 mearais
@@ -224213,6 +225780,7 @@ mearon
 mearos
 mearse
 mearte
+meas
 mease
 measeis
 measemos|meásemos
@@ -224225,6 +225793,7 @@ meato
 meatos
 meauca
 meaucas
+meca
 mecana
 mecanas
 mecanica|mecánica
@@ -224257,6 +225826,7 @@ mecanizo|mecanizó
 mecano
 mecanos
 mecas
+mece
 meced
 mecedero
 mecederos
@@ -224358,6 +225928,7 @@ mechosa
 mechosas
 mechoso
 mechosos
+meci|mecí
 mecia|mecía
 meciais|mecíais
 meciamos|mecíamos
@@ -224392,9 +225963,11 @@ mecimos
 mecio|meció
 meciste
 mecisteis
+meco
 meconio
 meconios
 mecos
+meda
 medalla
 medallas
 medallero
@@ -224409,6 +225982,7 @@ medanosas
 medanoso
 medanosos
 medas
+medi|medí
 media
 media|medía
 mediaba
@@ -224718,6 +226292,7 @@ medites
 medito
 medito|meditó
 medium|médium
+medo
 medos
 medra
 medraba
@@ -224797,6 +226372,9 @@ meduseo
 meduseos
 meeis|meéis
 meemos
+meen
+mees
+mega
 megafonia|megafonía
 megafonias|megafonías
 megafono|megáfono
@@ -224814,6 +226392,7 @@ megaterio
 megaterios
 megavatio
 megavatios
+mego
 megos
 megueces
 meguez
@@ -224825,10 +226404,12 @@ meigo
 meigos
 meitad
 meitades
+meja
 mejais|mejáis
 mejamos
 mejan
 mejas
+meje
 mejed
 mejeis|mejéis
 mejemos
@@ -224847,6 +226428,7 @@ mejerian|mejerían
 mejerias|mejerías
 mejerse
 mejes
+meji|mejí
 mejia|mejía
 mejiais|mejíais
 mejiamos|mejíamos
@@ -224886,6 +226468,7 @@ mejimos
 mejio|mejió
 mejiste
 mejisteis
+mejo
 mejor
 mejora
 mejoraba
@@ -224948,6 +226531,7 @@ mejoro
 mejoro|mejoró
 mejunje
 mejunjes
+mela
 melaba
 melabais
 melabamos|melábamos
@@ -225025,6 +226609,7 @@ melcochero
 meldar
 meldense
 meldenses
+mele|melé
 meleis|meléis
 melemos
 melena
@@ -225230,6 +226815,7 @@ mello
 mello|melló
 melloco
 mellocos
+melo|meló
 melocoton|melocotón
 melodia|melodía
 melodias|melodías
@@ -225281,6 +226867,7 @@ melsa
 melsas
 melva
 melvas
+mema
 memas
 membrada
 membradas
@@ -225306,6 +226893,7 @@ membruda
 membrudas
 membrudo
 membrudos
+meme
 memeces
 memento
 mementos
@@ -225313,6 +226901,7 @@ memes
 memez
 memnonida|memnónida
 memnonidas|memnónidas
+memo
 memora
 memoraba
 memorabais
@@ -225402,6 +226991,7 @@ memorizo|memorizó
 memoro
 memoro|memoró
 memos
+mena
 menaba
 menabais
 menabamos|menábamos
@@ -225533,6 +227123,8 @@ mendocino
 mendocinos
 mendrugo
 mendrugos
+mene
+mene|mené
 menea
 meneaba
 meneabais
@@ -225689,6 +227281,8 @@ menjunje
 menjunjes
 menjurje
 menjurjes
+meno
+meno|menó
 menologio
 menologios
 menonia
@@ -225933,6 +227527,7 @@ mentor
 mentora
 mentoras
 mentores
+menu|menú
 menuceles
 menuda
 menudas
@@ -226000,10 +227595,12 @@ meolluda
 meolludas
 meolludo
 meolludos
+meon|meón
 meona
 meonas
 meones
 mequetrefe
+mera
 meraba
 merabais
 merabamos|merábamos
@@ -226173,6 +227770,8 @@ merdosa
 merdosas
 merdoso
 merdosos
+mere
+mere|meré
 merece
 mereced
 merecedor
@@ -226433,6 +228032,8 @@ mermen
 mermes
 mermo
 mermo|mermó
+mero
+mero|meró
 merodea
 merodeaba
 merodeaban
@@ -226485,6 +228086,7 @@ merqueis|merquéis
 merquemos
 merquen
 merques
+mesa
 mesaba
 mesabais
 mesabamos|mesábamos
@@ -226540,6 +228142,8 @@ mesaste
 mesasteis
 mesclar
 mescolanza
+mese
+mese|mesé
 meseguera
 mesegueras
 meseguero
@@ -226582,6 +228186,8 @@ mesnada
 mesnadas
 mesnadero
 mesnaderos
+meso
+meso|mesó
 mesocarpio
 mesocefala|mesocéfala
 mesocefalo|mesocéfalo
@@ -226707,6 +228313,7 @@ mesuren
 mesures
 mesuro
 mesuro|mesuró
+meta
 metabolica|metabólica
 metabolico|metabólico
 metabolito
@@ -226813,6 +228420,7 @@ metatizo|metatizó
 metatorax|metatórax
 metazoo
 metazoos
+mete
 meteco
 metecos
 meted
@@ -226867,6 +228475,7 @@ meterte
 metes
 metesillas
 metete|métete
+meti|metí
 metia|metía
 metiais|metíais
 metiamos|metíamos
@@ -226915,6 +228524,7 @@ metimos
 metio|metió
 metiste
 metisteis
+meto
 metodica|metódica
 metodicas|metódicas
 metodice
@@ -226987,6 +228597,7 @@ mexicanas
 mexicano
 mexicanos
 mexicas
+meza
 mezais|mezáis
 mezamos
 mezan
@@ -227050,6 +228661,7 @@ mezclese|mézclese
 mezclo
 mezclo|mezcló
 mezcolanza
+mezo
 mezquina
 mezquinaba
 mezquinad
@@ -227085,6 +228697,7 @@ miabais
 miabamos|miábamos
 miaban
 miabas
+miad
 miada
 miadas
 miado
@@ -227151,8 +228764,10 @@ mialgia
 mialgias
 mialmas
 miamos
+mian|mían
 miando
 miandose|miándose
+miar
 miara
 miara|miará
 miarais
@@ -227176,6 +228791,7 @@ miarian|miarían
 miarias|miarías
 miaron
 miarse
+mias|mías
 miase
 miaseis
 miasemos|miásemos
@@ -227185,6 +228801,7 @@ miasma
 miasmas
 miaste
 miasteis
+miau
 miaña
 miañaba
 miañabais
@@ -227240,6 +228857,7 @@ miañen
 miañes
 miaño
 miaño|miañó
+mica
 micacita
 micacitas
 micado
@@ -227267,6 +228885,7 @@ michino
 michinos
 micho
 michos
+mico
 micologa|micóloga
 micologas|micólogas
 micologo|micólogo
@@ -227298,6 +228917,7 @@ microondas
 micros
 microspora
 microsurco
+mida
 midais|midáis
 midamonos|midámonos
 midamos
@@ -227305,6 +228925,7 @@ midan
 midanse|mídanse
 midas
 midase|mídase
+mide
 miden
 mides
 midete|mídete
@@ -227330,6 +228951,7 @@ midiesemos|midiésemos
 midiesen
 midieses
 midio|midió
+mido
 midriasis
 miedica
 miedicas
@@ -227340,6 +228962,7 @@ miedosas
 miedoso
 miedosos
 mieis|miéis
+miel
 miela
 mielan
 mielas
@@ -227359,6 +228982,7 @@ mielsas
 miembro
 miembros
 miemos
+mien|míen
 mienta
 mientan
 mientas
@@ -227377,7 +229001,10 @@ mierla
 mierlas
 mierra
 mierras
+mies
+mies|míes
 mieses
+miga
 migaba
 migabais
 migabamos|migábamos
@@ -227429,6 +229056,8 @@ migasen
 migases
 migaste
 migasteis
+migo
+migo|migó
 migra
 migraba
 migrabais
@@ -227507,6 +229136,7 @@ mihrab
 mihrabs
 mijero
 mijeros
+mijo
 mijos
 milagrea
 milagreaba
@@ -227577,6 +229207,7 @@ milgrana
 milgranar
 milgranas
 milhojas
+mili
 miliar
 miliares
 miliaria
@@ -227675,6 +229306,7 @@ milonguera
 milonguero
 milord
 milores
+mima
 mimaba
 mimabais
 mimabamos|mimábamos
@@ -227828,6 +229460,8 @@ mimbrosa
 mimbrosas
 mimbroso
 mimbrosos
+mime
+mime|mimé
 mimeis|miméis
 mimemos
 mimen
@@ -227862,6 +229496,8 @@ mimica|mímica
 mimicas|mímicas
 mimico|mímico
 mimicos|mímicos
+mimo
+mimo|mimó
 mimos
 mimosa
 mimosacea|mimosácea
@@ -227871,6 +229507,7 @@ mimosaceos|mimosáceos
 mimosas
 mimoso
 mimosos
+mina
 minaba
 minabais
 minabamos|minábamos
@@ -227935,6 +229572,8 @@ mindanguee
 mindanguee|mindangueé
 mindangueo
 mindangueo|mindangueó
+mine
+mine|miné
 mineis|minéis
 minemos
 minen
@@ -228074,6 +229713,8 @@ ministres
 ministro
 ministro|ministró
 ministros
+mino
+mino|minó
 minoica
 minoicas
 minoico
@@ -228238,6 +229879,7 @@ miope
 miopes
 miopia|miopía
 miopias|miopías
+mios|míos
 miosis
 miosota
 miosotas
@@ -228246,6 +229888,7 @@ miqueletes
 miquero
 miqueros
 miquis
+mira
 miraba
 mirabais
 mirabamos|mirábamos
@@ -228321,6 +229964,8 @@ mirasoles
 miraste
 mirasteis
 mirate|mírate
+mire
+mire|miré
 mireis|miréis
 miremonos|mirémonos
 miremos
@@ -228410,6 +230055,8 @@ mirles
 mirlo
 mirlo|mirló
 mirlos
+miro
+miro|miró
 mirobalano|mirobálano
 miron|mirón
 mirona
@@ -228443,6 +230090,7 @@ miruello
 miruellos
 mirza
 mirzas
+misa
 misaba
 misabais
 misabamos|misábamos
@@ -228500,6 +230148,8 @@ miscelanea|miscelánea
 miscelaneo|misceláneo
 miscible
 miscibles
+mise
+mise|misé
 miseis|miséis
 misemos
 misen
@@ -228632,12 +230282,15 @@ mismisimo|mismísimo
 mismisimos|mismísimos
 mismo
 mismos
+miso
+miso|misó
 misogina|misógina
 misoginas|misóginas
 misoginia
 misoginias
 misogino|misógino
 misoginos|misóginos
+miss
 misses
 mista
 mistaba
@@ -228767,6 +230420,7 @@ mistureros
 mistures
 misturo
 misturo|misturó
+mita
 mitad
 mitadenco
 mitadencos
@@ -228854,6 +230508,7 @@ mitin
 mitin|mitín
 mitines
 mitines|mítines
+mito
 mitologa|mitóloga
 mitologas|mitólogas
 mitologia|mitología
@@ -228996,17 +230651,21 @@ mixtureros
 mixtures
 mixturo
 mixturo|mixturó
+miza
 mizas
+mizo
 mizos
 moabita
 moabitas
 moare|moaré
 moares|moarés
+moas
 mobiliaria
 mobiliario
 moblaje
 moblajes
 moblar
+moca
 mocaba
 mocabais
 mocabamos|mocábamos
@@ -229213,11 +230872,14 @@ mocita
 mocitas
 mocito
 mocitos
+moco
+moco|mocó
 mocos
 mocosa
 mocosas
 mocoso
 mocosos
+moda
 modal
 modales
 modalidad
@@ -229423,6 +231085,7 @@ modistas
 modistilla
 modisto
 modistos
+modo
 modorra
 modorraba
 modorraban
@@ -229528,7 +231191,9 @@ modulosa
 modulosas
 moduloso
 modulosos
+moer
 moeres
+mofa
 mofaba
 mofabais
 mofabamos|mofábamos
@@ -229582,6 +231247,8 @@ mofasen
 mofases
 mofaste
 mofasteis
+mofe
+mofe|mofé
 mofeis|moféis
 mofemos
 mofen
@@ -229642,6 +231309,8 @@ mofletudas
 mofletudo
 mofletudos
 moflir
+mofo
+mofo|mofó
 mogata
 mogataces
 mogatas
@@ -229776,12 +231445,14 @@ mohindad
 mohindades
 mohino|mohíno
 mohinos|mohínos
+moho
 mohos
 mohosa
 mohosas
 mohoso
 mohosos
 moises|moisés
+moja
 mojaba
 mojabais
 mojabamos|mojábamos
@@ -229850,6 +231521,8 @@ mojases
 mojaste
 mojasteis
 mojate|mójate
+moje
+moje|mojé
 mojeis|mojéis
 mojel
 mojeles
@@ -229863,6 +231536,7 @@ mojes
 mojese|mójese
 mojete
 mojetes
+moji|mojí
 mojies|mojíes
 mojiganga
 mojigangas
@@ -229876,6 +231550,8 @@ mojinas
 mojinete
 mojinetes
 mojis|mojís
+mojo
+mojo|mojó
 mojon|mojón
 mojona
 mojonaba
@@ -229929,6 +231605,7 @@ mojones
 mojono
 mojono|mojonó
 mojos
+mola
 molaba
 molabais
 molabamos|molábamos
@@ -230127,6 +231804,8 @@ molduren
 moldures
 molduro
 molduro|molduró
+mole
+mole|molé
 molecula|molécula
 molecular
 moleculas|moléculas
@@ -230213,6 +231892,7 @@ molesto|molestó
 molestos
 moleta
 moletas
+moli|molí
 molia|molía
 moliais|molíais
 moliamos|molíamos
@@ -230442,6 +232122,8 @@ mollizneo|mollizneó
 molliznes
 mollizno
 mollizno|molliznó
+molo
+molo|moló
 molon|molón
 molona
 molonas
@@ -230590,9 +232272,11 @@ momifiquen
 momifiques
 momio
 momios
+momo
 momos
 momperada
 momperadas
+mona
 monacal
 monacales
 monacato
@@ -230924,6 +232608,7 @@ monjil
 monjiles
 monjita
 monjitas
+mono
 monocasco
 monocascos
 monocerote
@@ -231424,6 +233109,7 @@ moquiteen
 moquitees
 moquiteo
 moquiteo|moquiteó
+mora
 moraba
 morabais
 morabamos|morábamos
@@ -231750,6 +233436,8 @@ mordisqueo|mordisqueó
 mordisques
 mordiste
 mordisteis
+more
+more|moré
 moreda
 moredas
 moreis|moréis
@@ -231796,6 +233484,7 @@ morga
 morgas
 morgue
 morgues
+mori|morí
 moria|moría
 moriais|moríais
 moriamos|moríamos
@@ -231908,6 +233597,8 @@ mormullen
 mormulles
 mormullo
 mormullo|mormulló
+moro
+moro|moró
 morocada
 morocadas
 morocha
@@ -232384,9 +234075,11 @@ mostrencas
 mostrenco
 mostrencos
 mostro|mostró
+mota
 motacila
 motacilas
 motas
+mote
 motea
 moteaba
 moteabais
@@ -232604,6 +234297,7 @@ motives
 motivo
 motivo|motivó
 motivos
+moto
 motolita
 motolitas
 motolito
@@ -232682,6 +234376,7 @@ movernos
 moveros
 moverse
 moverte
+movi|moví
 movia|movía
 moviais|movíais
 moviamos|movíamos
@@ -232745,14 +234440,18 @@ movimos
 movio|movió
 moviste
 movisteis
+moxa
 moxas
 moxte
+moya
 moyana
 moyanas
 moyas
+moyo
 moyos
 moyuelo
 moyuelos
+moza
 mozalbete
 mozalbetes
 mozalbillo
@@ -232761,19 +234460,24 @@ mozarabes|mozárabes
 mozas
 mozcorra
 mozcorras
+mozo
 mozos
 mozuela
 mozuelas
 mozuelo
 mozuelos
+moña
 moñas
+moño
 moños
 moñuda
 moñudas
 moñudo
 moñudos
+mtro
 muare|muaré
 muares|muarés
+muca
 mucais|mucáis
 mucamos
 mucan
@@ -232811,6 +234515,7 @@ mucilago
 mucilago|mucílago
 mucilagos
 mucilagos|mucílagos
+muco
 mucosa
 mucosas
 mucosidad
@@ -232820,6 +234525,7 @@ mucronata
 mucronatas
 mucronato
 mucronatos
+muda
 mudaba
 mudabais
 mudabamos|mudábamos
@@ -232883,12 +234589,16 @@ mudasen
 mudases
 mudaste
 mudasteis
+mude
+mude|mudé
 mudeis|mudéis
 mudejar|mudéjar
 mudejares|mudéjares
 mudemos
 muden
 mudes
+mudo
+mudo|mudó
 mudos
 muebla
 mueblaba
@@ -232956,6 +234666,7 @@ mueles
 muelle
 muelles
 muelo
+muer
 muera
 mueran
 mueranse|muéranse
@@ -232991,6 +234702,8 @@ muerte
 muertes
 muerto
 muertos
+mues
+mues|múes
 muesca
 muescaba
 muescabais
@@ -233114,6 +234827,7 @@ muflis|muflís
 mufliste
 muflisteis
 muflo
+muga
 mugaba
 mugabais
 mugabamos|mugábamos
@@ -233161,8 +234875,10 @@ mugasen
 mugases
 mugaste
 mugasteis
+muge
 mugen
 muges
+mugi|mugí
 mugia|mugía
 mugiais|mugíais
 mugiamos|mugíamos
@@ -233213,6 +234929,8 @@ mugirse
 mugis|mugís
 mugiste
 mugisteis
+mugo
+mugo|mugó
 mugor
 mugores
 mugre
@@ -233238,15 +234956,18 @@ muguete
 muguetes
 muharra
 muharras
+muia|muía
 muiais|muíais
 muiamos|muíamos
 muian|muían
 muias|muías
+muid
 muida
 muidas
 muido
 muidos
 muimos
+muir
 muira|muirá
 muiran|muirán
 muiras|muirás
@@ -233259,10 +234980,12 @@ muiriamos|muiríamos
 muirian|muirían
 muirias|muirías
 muirse
+muis|muís
 muisca
 muiscas
 muiste
 muisteis
+muja
 mujada
 mujadas
 mujais|mujáis
@@ -233285,8 +235008,10 @@ mujeriles
 mujerona
 mujeronas
 mujerzuela
+mujo
 mujol|mújol
 mujoles|mújoles
+mula
 mulada
 muladar
 muladares
@@ -233433,6 +235158,7 @@ mulliste
 mullisteis
 mullo
 mullo|mulló
+mulo
 mulos
 mulsa
 mulsas
@@ -233586,6 +235312,8 @@ municipio
 municipios
 munitoria
 munitorias
+muon
+muon|muón
 muones
 muque
 muquen
@@ -233632,6 +235360,7 @@ muquirse
 muquis|muquís
 muquiste
 muquisteis
+mura
 muraba
 murabais
 murabamos|murábamos
@@ -233747,6 +235476,8 @@ murcies
 murciglero
 murcio
 murcio|murció
+mure
+mure|muré
 mureis|muréis
 muremos
 muren
@@ -233881,6 +235612,8 @@ murmurio
 murmurios
 murmuro
 murmuro|murmuró
+muro
+muro|muró
 muros
 murta
 murtal
@@ -233890,6 +235623,7 @@ murtina
 murtinas
 murueco
 muruecos
+musa
 musacea|musácea
 musaceas|musáceas
 musaceo|musáceo
@@ -233953,6 +235687,7 @@ musculosa
 musculosas
 musculoso
 musculosos
+muse
 muselina
 muselinas
 musen
@@ -233969,6 +235704,7 @@ musgosa
 musgosas
 musgoso
 musgosos
+musi|musí
 musia|musía
 musiais|musíais
 musiamos|musíamos
@@ -234134,6 +235870,7 @@ muslime
 muslimes
 muslo
 muslos
+muso
 musquerola
 mustaco
 mustacos
@@ -234195,6 +235932,7 @@ musulman|musulmán
 musulmana
 musulmanas
 musulmanes
+muta
 mutaba
 mutabais
 mutabamos|mutábamos
@@ -234248,6 +235986,8 @@ mutasen
 mutases
 mutaste
 mutasteis
+mute
+mute|muté
 muteis|mutéis
 mutemos
 muten
@@ -234305,6 +236045,8 @@ mutilo|mutiló
 mutis
 mutismo
 mutismos
+muto
+muto|mutó
 mutua
 mutual
 mutuales
@@ -234323,10 +236065,12 @@ mutuataria
 mutuatario
 mutuo
 mutuos
+muña
 muñais|muñáis
 muñamos
 muñan
 muñas
+muñe
 muñeca
 muñecas
 muñeco
@@ -234376,6 +236120,7 @@ muñeseis
 muñesemos|muñésemos
 muñesen
 muñeses
+muñi|muñí
 muñia|muñía
 muñiais|muñíais
 muñiamos|muñíamos
@@ -234405,8 +236150,11 @@ muñirse
 muñis|muñís
 muñiste
 muñisteis
+muño
+muño|muñó
 muñon|muñón
 muñones
+naba
 nabab
 nababo
 nababos
@@ -234428,6 +236176,7 @@ nabiza
 nabizas
 nabla
 nablas
+nabo
 nabos
 nacar|nácar
 nacarada
@@ -234439,6 +236188,7 @@ nacarina
 nacarinas
 nacarino
 nacarinos
+nace
 naced
 nacedero
 nacederos
@@ -234467,6 +236217,7 @@ nacha
 nachas
 nacho
 nachos
+naci|nací
 nacia|nacía
 naciais|nacíais
 naciamos|nacíamos
@@ -234511,6 +236262,7 @@ nacre
 nacres
 nacrita
 nacritas
+nada
 nadaba
 nadabais
 nadabamos|nadábamos
@@ -234566,6 +236318,8 @@ nadasen
 nadases
 nadaste
 nadasteis
+nade
+nade|nadé
 nadeis|nadéis
 nademos
 naden
@@ -234578,6 +236332,8 @@ nadilla
 nadillas
 nadir
 nadires
+nado
+nado|nadó
 nafra
 nafraba
 nafrabais
@@ -234660,6 +236416,7 @@ naipesco
 naipescos
 naire
 naires
+naja
 najas
 najerana
 najeranas
@@ -234771,6 +236528,7 @@ namoren
 namores
 namoro
 namoro|namoró
+nana
 nanas
 nanea
 naneaba
@@ -234894,6 +236652,8 @@ naonata
 naonatas
 naonato
 naonatos
+naos
+napa
 napas
 napea
 napeas
@@ -235056,6 +236816,7 @@ narval
 narvales
 narvaso
 narvasos
+nasa
 nasal
 nasales
 nasalice
@@ -235084,6 +236845,7 @@ nasardo
 nasardos
 nasas
 nascer
+naso
 nasos
 nastuerzo
 nastuerzos
@@ -235091,6 +236853,7 @@ nasuda
 nasudas
 nasudo
 nasudos
+nata
 natacion|natación
 nataciones
 natal
@@ -235111,6 +236874,7 @@ nativas
 natividad
 nativo
 nativos
+nato
 natos
 natron|natrón
 natrones
@@ -235224,6 +236988,7 @@ nautico|náutico
 nauticos|náuticos
 nautilo
 nautilos
+nava
 navacera
 navaceras
 navacero
@@ -235297,6 +237062,7 @@ navarros
 navas
 navazo
 navazos
+nave
 navega
 navegaba
 navegabais
@@ -235389,11 +237155,13 @@ nazcamos
 nazcan
 nazcas
 nazco
+nazi
 nazis
 nazismo
 neandertal
 nearca
 nearcas
+neas
 nebeda|nébeda
 nebedas|nébedas
 nebladura
@@ -235634,6 +237402,7 @@ negativas
 negativo
 negativos
 negligente
+nego|negó
 negocia
 negociaba
 negociaban
@@ -235866,6 +237635,8 @@ neguillas
 negundo
 negundos
 negus
+neis
+neja
 nejayote
 nejayotes
 neldo
@@ -235874,6 +237645,7 @@ nelumbio
 nelumbios
 nelumbo
 nelumbos
+nema
 nemas
 nematodo
 nematodos
@@ -235888,7 +237660,9 @@ nemorosas
 nemoroso
 nemorosos
 nemotecnia
+nena
 nenas
+nene
 nenes
 nenia
 nenias
@@ -235918,6 +237692,7 @@ neoliticos|neolíticos
 neologismo
 neomenia
 neomenias
+neon|neón
 neonatal
 neonatales
 neonazi
@@ -235932,6 +237707,7 @@ neopreno
 neoprenos
 neorama
 neoramas
+neos
 nepales|nepalés
 nepalesa
 nepalesas
@@ -236096,12 +237872,14 @@ nesguen
 nesgues
 nestoriana
 nestoriano
+neta
 netamente
 netas
 netezuela
 netezuelas
 netezuelo
 netezuelos
+neto
 netos
 neuma
 neumas
@@ -236218,6 +237996,7 @@ nevatilla
 nevatillas
 nevazo
 nevazos
+neve|nevé
 neveis|nevéis
 nevemos
 nevera
@@ -236265,6 +238044,7 @@ nevisque|nevisqué
 nevisqueis|nevisquéis
 nevisquen
 nevisques
+nevo|nevó
 nevosa
 nevosas
 nevoso
@@ -236273,10 +238053,13 @@ newton
 newtoniana
 newtoniano
 newtons
+nexo
 nexos
+nial
 niales
 niara
 niaras
+nias|nías
 niazo
 niazos
 nicaragua
@@ -236326,6 +238109,7 @@ nidifiquen
 nidifiques
 nidio
 nidios
+nido
 nidos
 nidria
 nidrias
@@ -236537,6 +238321,7 @@ niobio
 niobios
 nioto
 niotos
+nipa
 nipas
 nipon|nipón
 nipona
@@ -236600,6 +238385,7 @@ nitideces
 nitidez
 nitido|nítido
 nitidos|nítidos
+nito
 nitos
 nitra
 nitraba
@@ -236733,6 +238519,7 @@ nivelo
 nivelo|niveló
 niveo|níveo
 niveos|níveos
+niña
 niñas
 niñata
 niñatas
@@ -236797,6 +238584,7 @@ niñera
 niñeras
 niñero
 niñeros
+niño
 niños
 nobel
 nobeles
@@ -236812,6 +238600,7 @@ noblota
 noblotas
 noblote
 noblotes
+noca
 nocas
 noceda
 nocedas
@@ -236856,6 +238645,7 @@ nodal
 nodales
 nodatil|nodátil
 nodatiles|nodátiles
+nodo
 nodos
 nodriza
 nodrizas
@@ -236863,6 +238653,7 @@ nodular
 nodulares
 nodulo|nódulo
 nodulos|nódulos
+noes
 nogada
 nogadas
 nogal
@@ -236878,6 +238669,7 @@ nogueral
 noguerales
 nogueras
 nogueruela
+noma
 nomada|nómada
 nomadas|nómadas
 nomade|nómade
@@ -236997,9 +238789,11 @@ nominilla
 nominillas
 nomino
 nomino|nominó
+nomo
 nomon
 nomones
 nomos
+nona
 nonada
 nonadas
 nonagesima|nonagésima
@@ -237018,6 +238812,7 @@ nones
 nonio
 nonios
 nonius
+nono
 nonos
 noosfera
 noosferas
@@ -237219,6 +239014,7 @@ nostalgica|nostálgica
 nostalgico|nostálgico
 nosticismo
 nostras
+nota
 notaba
 notabais
 notabamos|notábamos
@@ -237282,6 +239078,8 @@ notasen
 notases
 notaste
 notasteis
+note
+note|noté
 noteis|notéis
 notemonos|notémonos
 notemos
@@ -237358,6 +239156,8 @@ notifique
 notifique|notifiqué
 notifiquen
 notifiques
+noto
+noto|notó
 notocordio
 notoria
 notorias
@@ -237369,6 +239169,7 @@ notro
 notros
 noumeno|noúmeno
 noumenos|noúmenos
+nova
 novaba
 novabais
 novabamos|novábamos
@@ -237424,6 +239225,8 @@ novatadas
 novatas
 novato
 novatos
+nove
+nove|nové
 novedad
 novedades
 novedosa
@@ -237556,9 +239359,13 @@ novisima|novísima
 novisimas|novísimas
 novisimo|novísimo
 novisimos|novísimos
+novo
+novo|novó
+noxa
 noxas
 nubarron|nubarrón
 nubarrones
+nube
 nubes
 nubia
 nubias
@@ -237642,6 +239449,7 @@ nubosas
 nubosidad
 nuboso
 nubosos
+nuca
 nucas
 nucir
 nuclear
@@ -237657,6 +239465,7 @@ nucleos|núcleos
 nucleotido|nucleótido
 nudismo
 nudismos
+nudo
 nudos
 nudosa
 nudosas
@@ -237685,13 +239494,16 @@ nueve
 nueves
 nuevo
 nuevos
+nuez
 nueza
 nuezas
+nula
 nulamente
 nulas
 nulidad
 nulidades
 nullius
+nulo
 nulos
 numantina
 numantinas
@@ -237767,6 +239579,7 @@ numerosa
 numerosas
 numeroso
 numerosos
+numo
 numos
 numular
 numulares
@@ -238251,9 +240064,11 @@ obnubilen
 obnubiles
 obnubilo
 obnubilo|obnubiló
+oboe
 oboes
 oboista|oboísta
 oboistas|oboístas
+obra
 obraba
 obrabais
 obrabamos|obrábamos
@@ -238313,6 +240128,8 @@ obrasen
 obrases
 obraste
 obrasteis
+obre
+obre|obré
 obreis|obréis
 obremos
 obren
@@ -238325,6 +240142,8 @@ obreristas
 obrero
 obreros
 obres
+obro
+obro|obró
 obron|obrón
 obrones
 obscena
@@ -238667,6 +240486,7 @@ obtuvieses
 obtuvimos
 obtuviste
 obtuvo
+obus|obús
 obusera
 obuseras
 obuses
@@ -238732,10 +240552,12 @@ obyecta
 obyectas
 obyecto
 obyectos
+ocal
 ocalear
 ocales
 ocarina
 ocarinas
+ocas
 ocasion|ocasión
 ocasiona
 ocasionaba
@@ -238845,7 +240667,9 @@ ochentava
 ochentavas
 ochentavo
 ochentavos
+ocho
 ochos
+ocia
 ociaba
 ociabais
 ociabamos|ociábamos
@@ -238893,16 +240717,21 @@ ociasen
 ociases
 ociaste
 ociasteis
+ocie
+ocie|ocié
 ocieis|ociéis
 ociemos
 ocien
 ocies
+ocio
+ocio|oció
 ocios
 ociosa
 ociosas
 ociosidad
 ocioso
 ociosos
+ocle
 ocles
 oclocracia
 oclui|ocluí
@@ -238968,6 +240797,7 @@ ocracea|ocrácea
 ocraceas|ocráceas
 ocraceo|ocráceo
 ocraceos|ocráceos
+ocre
 ocres
 octacordio
 octaedro
@@ -239248,8 +241078,10 @@ ocurriste
 ocurro
 odalisca
 odaliscas
+odas
 odeon|odeón
 odeones
+odia
 odiaba
 odiabais
 odiabamos|odiábamos
@@ -239301,10 +241133,14 @@ odiasen
 odiases
 odiaste
 odiasteis
+odie
+odie|odié
 odieis|odiéis
 odiemos
 odien
 odies
+odio
+odio|odió
 odios
 odiosa
 odiosas
@@ -239317,6 +241153,7 @@ odorifera|odorífera
 odoriferas|odoríferas
 odorifero|odorífero
 odoriferos|odoríferos
+odre
 odres
 oeste
 ofenda
@@ -239657,6 +241494,7 @@ ofusqueis|ofusquéis
 ofusquemos
 ofusquen
 ofusques
+ogro
 ogros
 ohmica|óhmica
 ohmicas|óhmicas
@@ -239666,6 +241504,9 @@ ohmio
 ohmios
 oiais|oíais
 oiamos|oíamos
+oian|oían
+oias|oías
+oida|oída
 oidas|oídas
 oidio|oídio
 oidios|oídios
@@ -239677,11 +241518,13 @@ oidlo|oídlo
 oidlos|oídlos
 oidme|oídme
 oidnos|oídnos
+oido|oído
 oidor
 oidora
 oidoras
 oidores
 oidos|oídos
+oiga
 oigais|oigáis
 oigala|óigala
 oigalas|óigalas
@@ -239698,10 +241541,13 @@ oiganme|óiganme
 oigannos|óigannos
 oiganos|óiganos
 oigas
+oigo
 oiles|oíles
 oimos|oímos
+oira|oirá
 oiran|oirán
 oiras|oirás
+oire|oiré
 oireis|oiréis
 oiremos
 oiria|oiría
@@ -239712,6 +241558,7 @@ oirias|oirías
 oirse|oírse
 oiste|oíste
 oisteis|oísteis
+ojal
 ojala
 ojala|ojalá
 ojalaba
@@ -239778,8 +241625,10 @@ ojalo
 ojalo|ojaló
 ojanco
 ojancos
+ojar
 ojaranzo
 ojaranzos
+ojea
 ojeaba
 ojeabais
 ojeabamos|ojeábamos
@@ -239829,10 +241678,14 @@ ojeasen
 ojeases
 ojeaste
 ojeasteis
+ojee
+ojee|ojeé
 ojeeis|ojeéis
 ojeemos
 ojeen
 ojees
+ojeo
+ojeo|ojeó
 ojeos
 ojera
 ojeras
@@ -239917,6 +241770,7 @@ ojizarca
 ojizarcas
 ojizarco
 ojizarcos
+ojos
 ojosa
 ojosas
 ojoso
@@ -239982,6 +241836,8 @@ olambre
 olambres
 olambrilla
 olamonos|olámonos
+olas
+olea
 oleaba
 oleabais
 oleabamos|oleábamos
@@ -240045,6 +241901,7 @@ oleastro
 oleastros
 oleaza
 oleazas
+oled
 oledera
 olederas
 oledero
@@ -240057,6 +241914,8 @@ oledor
 oledora
 oledoras
 oledores
+olee
+olee|oleé
 oleeis|oleéis
 oleemos
 oleen
@@ -240065,6 +241924,9 @@ oleico
 oleicos
 oleis|oléis
 olemos
+oleo
+oleo|oleó
+oleo|óleo
 oleoducto
 oleoductos
 oleos
@@ -240074,6 +241936,7 @@ oleosas
 oleosidad
 oleoso
 oleosos
+oler
 olera|olerá
 oleran|olerán
 oleras|olerás
@@ -240116,6 +241979,8 @@ olertela|olértela
 olertelas|olértelas
 olertelo|olértelo
 olertelos|olértelos
+oles
+oles|olés
 olfatea
 olfateaba
 olfateaban
@@ -240166,6 +242031,7 @@ olfatorias
 olfatorio
 olfatorios
 olfatos
+olia|olía
 oliais|olíais
 oliamos|olíamos
 olian|olían
@@ -240226,6 +242092,8 @@ olimpica|olímpica
 olimpicas|olímpicas
 olimpico|olímpico
 olimpicos|olímpicos
+olio
+olio|olió
 olios
 olisca
 oliscaba
@@ -240419,6 +242287,7 @@ olivosa
 olivosas
 olivoso
 olivosos
+olla
 ollado
 ollados
 ollao
@@ -240436,11 +242305,13 @@ olmeda
 olmedas
 olmedo
 olmedos
+olmo
 olmos
 olografa|ológrafa
 olografas|ológrafas
 olografo|ológrafo
 olografos|ológrafos
+olor
 olores
 olorice
 olorice|oloricé
@@ -240560,6 +242431,7 @@ ombligadas
 ombligo
 ombligos
 ombliguero
+ombu|ombú
 ombues|ombúes
 ombus|ombús
 omega
@@ -240710,6 +242582,7 @@ onanismo
 onanismos
 onanista
 onanistas
+once
 oncea
 onceaba
 onceabais
@@ -240772,7 +242645,9 @@ oncejos
 onceo
 onceo|onceó
 onces
+onda
 ondas
+onde
 ondea
 ondeaba
 ondeabais
@@ -240962,6 +242837,7 @@ ontologica|ontológica
 ontologico|ontológico
 onubense
 onubenses
+onza
 onzas
 opaca
 opacamente
@@ -241016,6 +242892,7 @@ opalizo
 opalizo|opalizó
 opalo|ópalo
 opalos|ópalos
+opas
 opcion|opción
 opcional
 opcionales
@@ -241231,6 +243108,7 @@ opinion|opinión
 opiniones
 opino
 opino|opinó
+opio
 opioide
 opioides
 opios
@@ -241239,6 +243117,7 @@ opiparas|opíparas
 opiparo|opíparo
 opiparos|opíparos
 opobalsamo|opobálsamo
+opon|opón
 opondra|opondrá
 opondran|opondrán
 opondras|opondrás
@@ -241426,6 +243305,7 @@ oprobiosa
 oprobiosas
 oprobioso
 oprobiosos
+opta
 optaba
 optabais
 optabamos|optábamos
@@ -241477,6 +243357,8 @@ optativa
 optativas
 optativo
 optativos
+opte
+opte|opté
 opteis|optéis
 optemos
 opten
@@ -241563,6 +243445,8 @@ optimo
 optimo|optimó
 optimo|óptimo
 optimos|óptimos
+opto
+opto|optó
 opuesta
 opuestas
 opuesto
@@ -241622,6 +243506,7 @@ opulento
 opulentos
 opuncia
 opuncias
+opus
 opusculo|opúsculo
 opusculos|opúsculos
 opuse
@@ -241642,6 +243527,7 @@ opusimos
 opusiste
 opusisteis
 opuso
+oque
 oquedad
 oquedades
 oqueruela
@@ -241657,6 +243543,7 @@ oracional
 oraciones
 oraculo|oráculo
 oraculos|oráculos
+orad
 orada
 oradas
 orado
@@ -241666,9 +243553,11 @@ oradoras
 oradores
 orados
 orais|oráis
+oral
 orales
 oralmente
 oramos
+oran
 orando
 orandose|orándose
 orangista
@@ -241676,6 +243565,7 @@ orangistas
 orangutan|orangután
 orante
 orantes
+orar
 orara
 orara|orará
 orarais
@@ -241701,6 +243591,7 @@ orario
 orarios
 oraron
 orarse
+oras
 orase
 oraseis
 orasemos|orásemos
@@ -241715,6 +243606,7 @@ oratoriano
 oratorias
 oratorio
 oratorios
+orbe
 orbes
 orbicular
 orbita
@@ -241774,12 +243666,16 @@ orbiten
 orbites
 orbito
 orbito|orbitó
+orca
 orcas
+orce
+orce|orcé
 orceis|orcéis
 orcemos
 orcen
 orces
 orcheliano
+orco
 orcos
 ordalia|ordalía
 ordalias|ordalías
@@ -241906,6 +243802,7 @@ ordinativa
 ordinativo
 ordovicica|ordovícica
 ordovicico|ordovícico
+orea
 oreaba
 oreabais
 oreabamos|oreábamos
@@ -241957,6 +243854,8 @@ oreasen
 oreases
 oreaste
 oreasteis
+oree
+oree|oreé
 oreeis|oreéis
 oreemos
 oreen
@@ -242026,13 +243925,17 @@ orejudos
 orejuela
 orejuelas
 oremos
+oren
 orensana
 orensanas
 orensano
 orensanos
 orense
 orenses
+oreo
+oreo|oreó
 oreoselino
+ores
 orfanato
 orfanatos
 orfandad
@@ -242043,6 +243946,7 @@ orfebres
 orfeon|orfeón
 orfeones
 orfeonista
+orfo
 orfos
 orfre
 orfres
@@ -242311,6 +244215,7 @@ orilleros
 orilles
 orillo
 orillo|orilló
+orin|orín
 orina
 orinaba
 orinabais
@@ -242407,6 +244312,7 @@ orino
 orino|orinó
 orinque
 orinques
+oris|orís
 oriunda
 oriundas
 oriundeces
@@ -242415,6 +244321,7 @@ oriundo
 oriundos
 orive
 orives
+orla
 orlaba
 orlabais
 orlabamos|orlábamos
@@ -242464,13 +244371,18 @@ orlasen
 orlases
 orlaste
 orlasteis
+orle
+orle|orlé
 orleanista
 orleis|orléis
 orlemos
 orlen
 orles
+orlo
+orlo|orló
 ormino
 orminos
+orna
 ornaba
 ornabais
 ornabamos|ornábamos
@@ -242533,6 +244445,8 @@ ornaste
 ornasteis
 ornato
 ornatos
+orne
+orne|orné
 ornea
 orneaba
 orneabais
@@ -242594,6 +244508,8 @@ orneo|orneó
 ornes
 ornitologa|ornitóloga
 ornitologo|ornitólogo
+orno
+orno|ornó
 orobanca
 orobancas
 orobias
@@ -242615,6 +244531,7 @@ oropelero
 oropeleros
 oropeles
 oropimente
+oros
 orozuces
 orozuz
 orquesta
@@ -242654,6 +244571,7 @@ ortiga
 ortigal
 ortigales
 ortigas
+orto
 ortodoncia
 ortodoxa
 ortodoxas
@@ -242709,6 +244627,7 @@ orvallasen
 orvalle
 orvallen
 orvallo|orvalló
+orza
 orzaba
 orzabais
 orzabamos|orzábamos
@@ -242758,6 +244677,8 @@ orzasen
 orzases
 orzaste
 orzasteis
+orzo
+orzo|orzó
 orzuelo
 orzuelos
 osaba
@@ -242765,6 +244686,7 @@ osabais
 osabamos|osábamos
 osaban
 osabas
+osad
 osada
 osadamente
 osadas
@@ -242778,8 +244700,10 @@ osambres
 osamenta
 osamentas
 osamos
+osan
 osando
 osandose|osándose
+osar
 osara
 osara|osará
 osarais
@@ -242805,6 +244729,7 @@ osario
 osarios
 osaron
 osarse
+osas
 osase
 osaseis
 osasemos|osásemos
@@ -242812,6 +244737,7 @@ osasen
 osases
 osaste
 osasteis
+osca
 oscas
 oscense
 oscenses
@@ -242867,6 +244793,7 @@ osciles
 oscilo
 oscilo|osciló
 oscitancia
+osco
 oscos
 osculatriz
 osculo|ósculo
@@ -242895,6 +244822,8 @@ oscurezco
 oscuridad
 oscuro
 oscuros
+osea
+osea|ósea
 oseaba
 oseabais
 oseabamos|oseábamos
@@ -242943,17 +244872,24 @@ oseasen
 oseases
 oseaste
 oseasteis
+osee
+osee|oseé
 oseeis|oseéis
 oseemos
 oseen
 osees
 oseis|oséis
 osemos
+osen
+oseo
+oseo|oseó
+oseo|óseo
 oseos|óseos
 osera
 oseras
 osero
 oseros
+oses
 osezno
 oseznos
 osezuelo
@@ -243005,6 +244941,7 @@ osmotica|osmótica
 osmoticas|osmóticas
 osmotico|osmótico
 osmoticos|osmóticos
+osos
 ostaga
 ostagas
 ostensible
@@ -243084,6 +245021,8 @@ osuna
 osunas
 osuno
 osunos
+otar
+otea
 oteaba
 oteabais
 oteabamos|oteábamos
@@ -243135,10 +245074,14 @@ oteasen
 oteases
 oteaste
 oteasteis
+otee
+otee|oteé
 oteeis|oteéis
 oteemos
 oteen
 otees
+oteo
+oteo|oteó
 otero
 oteros
 otila
@@ -243256,6 +245199,7 @@ otorguen
 otorgues
 otorrea
 otorreas
+otos
 otoscopia
 otoscopias
 otoscopio
@@ -243318,7 +245262,9 @@ otoñes
 otoño
 otoño|otoñó
 otoños
+otra
 otras
+otro
 otrora
 otros
 otrosi|otrosí
@@ -243351,11 +245297,13 @@ ovacionen
 ovaciones
 ovaciono
 ovaciono|ovacionó
+ovad
 ovada
 ovadas
 ovado
 ovados
 ovais|ováis
+oval
 ovala
 ovalaba
 ovalabais
@@ -243414,10 +245362,12 @@ ovalo|ovaló
 ovalo|óvalo
 ovalos|óvalos
 ovamos
+ovan
 ovando
 ovandose|ovándose
 ovante
 ovantes
+ovar
 ovara
 ovara|ovará
 ovarais
@@ -243447,6 +245397,7 @@ ovario
 ovarios
 ovaron
 ovarse
+ovas
 ovase
 ovaseis
 ovasemos|ovásemos
@@ -243466,10 +245417,12 @@ ovejunas
 ovejuno
 ovejunos
 ovemos
+oven
 overa
 overas
 overo
 overos
+oves
 ovetense
 ovetenses
 ovidiana
@@ -243538,6 +245491,7 @@ oviparo|ovíparo
 oviparos|ovíparos
 oviscapto
 oviscaptos
+ovni
 ovnis
 ovoide
 ovoidea
@@ -243609,6 +245563,7 @@ oxalica|oxálica
 oxalicas|oxálicas
 oxalico|oxálico
 oxalicos|oxálicos
+oxea
 oxeaba
 oxeabais
 oxeabamos|oxeábamos
@@ -243656,10 +245611,14 @@ oxeasen
 oxeases
 oxeaste
 oxeasteis
+oxee
+oxee|oxeé
 oxeeis|oxeéis
 oxeemos
 oxeen
 oxees
+oxeo
+oxeo|oxeó
 oxiacanta
 oxiacantas
 oxida
@@ -243778,6 +245737,7 @@ oxizacre
 oxizacres
 oxoniense
 oxonienses
+oxte
 oyela|óyela
 oyelas|óyelas
 oyele|óyele
@@ -243785,6 +245745,7 @@ oyeles|óyeles
 oyelo|óyelo
 oyelos|óyelos
 oyeme|óyeme
+oyen
 oyendo
 oyendose|oyéndose
 oyenos|óyenos
@@ -243801,6 +245762,7 @@ oyeremos|oyéremos
 oyeren
 oyeres
 oyeron
+oyes
 oyese
 oyeseis
 oyesemos|oyésemos
@@ -243818,6 +245780,7 @@ pabilos
 pabilos|pábilos
 pabulo|pábulo
 pabulos|pábulos
+paca
 pacais|pacáis
 pacana
 pacanas
@@ -243848,6 +245811,7 @@ paccionen
 pacciones
 pacciono
 pacciono|paccionó
+pace
 paced
 paceis|pacéis
 pacemos
@@ -243880,6 +245844,7 @@ pachucha
 pachuchas
 pachucho
 pachuchos
+paci|pací
 pacia|pacía
 paciais|pacíais
 paciamos|pacíamos
@@ -244115,6 +246080,7 @@ pafia
 pafias
 pafio
 pafios
+paga
 pagaba
 pagabais
 pagabamos|pagábamos
@@ -244261,11 +246227,14 @@ paginen
 pagines
 pagino
 pagino|paginó
+pago
+pago|pagó
 pagoda
 pagodas
 pagos
 pagro
 pagros
+pags|págs
 pague
 pague|pagué
 pagueis|paguéis
@@ -244340,6 +246309,7 @@ pairen
 paires
 pairo
 pairo|pairó
+pais|país
 paisaje
 paisajes
 paisajismo
@@ -244353,6 +246323,7 @@ paisanos
 paises|países
 paisista
 paisistas
+paja
 pajar
 pajara|pájara
 pajaras|pájaras
@@ -244418,6 +246389,7 @@ pajarracos
 pajas
 pajaza
 pajazas
+paje
 pajea
 pajeaba
 pajeabais
@@ -244483,6 +246455,7 @@ pajiza
 pajizas
 pajizo
 pajizos
+pajo
 pajolera
 pajoleras
 pajolero
@@ -244499,6 +246472,7 @@ pajuz
 pajuzo
 pajuzos
 pakistani|pakistaní
+pala
 palabra
 palabras
 palabreja
@@ -244636,6 +246610,7 @@ palauano
 palauanos
 palco
 palcos
+pale|palé
 palea
 paleaba
 paleabais
@@ -245124,6 +247099,7 @@ palmoteen
 palmotees
 palmoteo
 palmoteo|palmoteó
+palo
 paloma
 palomadura
 palomar
@@ -245373,6 +247349,7 @@ pampinos
 pamplina
 pamplinas
 pamporcino
+pana
 panacea
 panaceas
 panada
@@ -245671,6 +247648,7 @@ panique
 paniques
 panizo
 panizos
+pano
 panocha
 panochas
 panocho
@@ -245745,6 +247723,8 @@ panzuda
 panzudas
 panzudo
 panzudos
+papa
+papa|papá
 papaba
 papabais
 papabamos|papábamos
@@ -245826,6 +247806,8 @@ papaya
 papayas
 papayo
 papayos
+pape
+pape|papé
 papea
 papeaba
 papeabais
@@ -246000,6 +247982,8 @@ papismo
 papismos
 papista
 papistas
+papo
+papo|papó
 paporrea
 paporreaba
 paporread
@@ -246022,6 +248006,7 @@ paporrees
 paporreo
 paporreo|paporreó
 papos
+papu|papú
 papuana
 papuanas
 papuano
@@ -246091,6 +248076,7 @@ paqueteros
 paquetes
 paquidermo
 paquistani|paquistaní
+para
 paraba
 parabais
 parabamos|parábamos
@@ -246632,6 +248618,8 @@ parduzca
 parduzcas
 parduzco
 parduzcos
+pare
+pare|paré
 parea
 pareaba
 pareabais
@@ -246780,6 +248768,7 @@ parhelio
 parhelios
 parhilera
 parhileras
+pari|parí
 paria
 paria|paría
 pariais|paríais
@@ -246976,6 +248965,8 @@ parnasiana
 parnasiano
 parnaso
 parnasos
+paro
+paro|paró
 parodia
 parodiaba
 parodiaban
@@ -247418,6 +249409,7 @@ parvuleces
 parvulez
 parvulo|párvulo
 parvulos|párvulos
+pasa
 pasaba
 pasabais
 pasabamos|pasábamos
@@ -247553,6 +249545,8 @@ pascuero
 pascueros
 pascuilla
 pascuillas
+pase
+pase|pasé
 pasea
 paseaba
 paseabais
@@ -247739,6 +249733,8 @@ pasmosa
 pasmosas
 pasmoso
 pasmosos
+paso
+paso|pasó
 pasodoble
 pasodobles
 pasos
@@ -247968,6 +249964,7 @@ pasturaje
 pasturajes
 pasturar
 pasturas
+pata
 pataca
 patacas
 patache
@@ -248041,6 +250038,7 @@ patatero
 patateros
 patatus|patatús
 patatuses
+pate|paté
 patea
 pateaba
 pateabais
@@ -248270,6 +250268,7 @@ patizamba
 patizambas
 patizambo
 patizambos
+pato
 patochada
 patochadas
 patogena|patógena
@@ -248431,6 +250430,7 @@ patullen
 patulles
 patullo
 patullo|patulló
+paul|paúl
 paula
 paulaba
 paulabais
@@ -248614,6 +250614,7 @@ pauten
 pautes
 pauto
 pauto|pautó
+pava
 pavada
 pavadas
 pavana
@@ -248659,6 +250660,7 @@ pavitonta
 pavitontas
 pavitonto
 pavitontos
+pavo
 pavon|pavón
 pavona
 pavonaba
@@ -248786,6 +250788,7 @@ pavorosos
 pavos
 pavura
 pavuras
+paya
 payas
 payasa
 payasada
@@ -248797,6 +250800,7 @@ payes|payés
 payesa
 payesas
 payeses
+payo
 payos
 pazca
 pazcais|pazcáis
@@ -248808,6 +250812,7 @@ pazguata
 pazguatas
 pazguato
 pazguatos
+pazo
 pazos
 pazote
 pazotes
@@ -248819,21 +250824,29 @@ pañero
 pañeros
 pañete
 pañetes
+paño
 pañol
 pañoles
 paños
 pañuelo
 pañuelos
+pbro
+pdta
+pdte
 peais|peáis
 peaje
 peajero
 peajeros
 peajes
+peal
 peales
 peamos
+pean
+pean|peán
 peana
 peanas
 peanes
+peas
 peaton|peatón
 peatona
 peatonal
@@ -248848,6 +250861,7 @@ pebrada
 pebradas
 pebre
 pebres
+peca
 pecaba
 pecabais
 pecabamos|pecábamos
@@ -249042,6 +251056,8 @@ peciolo|pecíolo
 peciolos
 peciolos|pecíolos
 pecios
+peco
+peco|pecó
 pecorea
 pecoreaba
 pecoreaban
@@ -249251,6 +251267,7 @@ pedestal
 pedestales
 pedestre
 pedestres
+pedi|pedí
 pedia|pedía
 pediais|pedíais
 pediamos|pedíamos
@@ -249310,6 +251327,7 @@ pedirse
 pedis|pedís
 pediste
 pedisteis
+pedo
 pedofilia
 pedofilias
 pedorra
@@ -249381,8 +251399,11 @@ pedrusco
 pedruscos
 pedunculo|pedúnculo
 pedunculos|pedúnculos
+peed
 peeis|peéis
 peemos
+peen
+peer
 peera|peerá
 peeran|peerán
 peeras|peerás
@@ -249395,6 +251416,8 @@ peeriamos|peeríamos
 peerian|peerían
 peerias|peerías
 peerse
+pees
+pega
 pegaba
 pegabais
 pegabamos|pegábamos
@@ -249479,6 +251502,8 @@ pegatina
 pegatinas
 pegmatita
 pegmatitas
+pego
+pego|pegó
 pegos
 pegote
 pegotea
@@ -249574,6 +251599,7 @@ pegunto
 pegunto|peguntó
 pehuenche
 pehuenches
+peia|peía
 peiais|peíais
 peiamos|peíamos
 peian|peían
@@ -249664,6 +251690,7 @@ peino
 peino|peinó
 peiste|peíste
 peisteis|peísteis
+peje
 pejegallo
 pejegallos
 pejemuller
@@ -249680,6 +251707,7 @@ pejina
 pejinas
 pejino
 pejinos
+pela
 pelaba
 pelabais
 pelabamos|pelábamos
@@ -249792,6 +251820,8 @@ pelaza
 pelazas
 peldaño
 peldaños
+pele
+pele|pelé
 pelea
 peleaba
 peleabais
@@ -250070,6 +252100,8 @@ pelmaza
 pelmazas
 pelmazo
 pelmazos
+pelo
+pelo|peló
 pelon|pelón
 pelona
 pelonas
@@ -250166,6 +252198,7 @@ pelvianas
 pelviano
 pelvianos
 pelvis
+pena
 penaba
 penabais
 penabamos|penábamos
@@ -250429,6 +252462,8 @@ pendulo|péndulo
 pendulos|péndulos
 pendura
 penduras
+pene
+pene|pené
 peneca
 penecas
 peneis|penéis
@@ -250504,6 +252539,8 @@ penitencio
 penitencio|penitenció
 penitente
 penitentes
+peno
+peno|penó
 penol
 penoles
 penosa
@@ -250619,6 +252656,7 @@ penumbrosa
 penumbroso
 penuria
 penurias
+peon|peón
 peonada
 peonadas
 peones
@@ -250630,13 +252668,16 @@ peonio
 peonios
 peonza
 peonzas
+peor
 peora
 peorar
 peoras
 peores
 peoria|peoría
 peorias|peorías
+pepa
 pepas
+pepe
 pepes
 pepinar
 pepinares
@@ -250676,6 +252717,7 @@ pequeño
 pequeños
 pequines|pequinés
 pequineses
+pera
 peragrar
 peral
 peraleda
@@ -251558,6 +253600,7 @@ pergeñes
 pergeño
 pergeño|pergeñó
 pergeños
+peri
 periambo
 periambos
 periantio
@@ -252183,6 +254226,7 @@ pernoten
 pernotes
 pernoto
 pernoto|pernotó
+pero
 perojo
 perojos
 perol
@@ -252649,6 +254693,7 @@ pervulgue
 pervulgue|pervulgué
 pervulguen
 pervulgues
+pesa
 pesaba
 pesabais
 pesabamos|pesábamos
@@ -252783,6 +254828,8 @@ pescozudos
 pescudar
 pescuezo
 pescuezos
+pese
+pese|pesé
 pesebre
 pesebrejo
 pesebrejos
@@ -252811,6 +254858,8 @@ pesimista
 pesimistas
 pesimo|pésimo
 pesimos|pésimos
+peso
+peso|pesó
 pesos
 pespunta
 pespuntaba
@@ -252913,6 +254962,7 @@ pestillo
 pestillos
 pesuña
 pesuñas
+peta
 petaba
 petabais
 petabamos|petábamos
@@ -253000,6 +255050,8 @@ petaste
 petasteis
 petate
 petates
+pete
+pete|peté
 peteis|petéis
 petemos
 peten
@@ -253030,6 +255082,8 @@ petitoria
 petitorias
 petitorio
 petitorios
+peto
+peto|petó
 petos
 petraria
 petrarias
@@ -253105,6 +255159,7 @@ peyeseis
 peyesemos|peyésemos
 peyesen
 peyeses
+peyo|peyó
 peyorar
 peyorativa
 peyorativo
@@ -253120,6 +255175,7 @@ pezuelo
 pezuelos
 pezuña
 pezuñas
+peña
 peñas
 peñascal
 peñascales
@@ -253187,6 +255243,7 @@ piaban
 piabas
 piache
 piaches
+piad
 piada
 piadas
 piado
@@ -253263,6 +255320,8 @@ piamateres|piamáteres
 piamontes|piamontés
 piamontesa
 piamos
+pian
+pian|pían
 piando
 piandose|piándose
 pianes
@@ -253275,6 +255334,7 @@ pianolas
 pianos
 piante
 piantes
+piar
 piara
 piara|piará
 piarais
@@ -253302,6 +255362,7 @@ piariego
 piariegos
 piaron
 piarse
+pias|pías
 piase
 piaseis
 piasemos|piásemos
@@ -253311,6 +255372,7 @@ piaste
 piasteis
 piastra
 piastras
+pica
 picaba
 picabais
 picabamos|picábamos
@@ -253492,6 +255554,8 @@ pichonas
 pichones
 picnic|pícnic
 picnics|pícnics
+pico
+pico|picó
 picola
 picolas
 picoleta
@@ -253579,10 +255643,12 @@ picuda
 picudas
 picudo
 picudos
+pida
 pidais|pidáis
 pidamos
 pidan
 pidas
+pide
 piden
 pides
 pidiendo
@@ -253605,6 +255671,7 @@ pidiesemos|pidiésemos
 pidiesen
 pidieses
 pidio|pidió
+pido
 piececito
 piececitos
 piedad
@@ -253615,6 +255682,7 @@ pieis
 pieis|piéis
 piejo
 piejos
+piel
 pielago|piélago
 pielagos|piélagos
 pielero
@@ -253623,6 +255691,7 @@ pieles
 pielga
 pielgas
 piemos
+pien|píen
 piensa
 piensan
 piensas
@@ -253648,6 +255717,8 @@ pierios
 pierna
 piernas
 piernecita
+pies
+pies|píes
 pietismo
 pietismos
 pietista
@@ -253785,9 +255856,11 @@ pigricia
 pigricias
 pihuela
 pihuelas
+pija
 pijama
 pijamas
 pijas
+pijo
 pijos
 pijota
 pijotas
@@ -253797,6 +255870,7 @@ pijoteras
 pijotero
 pijoteros
 pijotes
+pila
 pilaba
 pilabais
 pilabamos|pilábamos
@@ -253854,6 +255928,8 @@ pildora|píldora
 pildoras|píldoras
 pildorero
 pildoreros
+pile
+pile|pilé
 pileis|piléis
 pilemos
 pilen
@@ -253980,6 +256056,8 @@ pilles
 pillo
 pillo|pilló
 pillos
+pilo
+pilo|piló
 pilon|pilón
 pilonera
 piloneras
@@ -254178,6 +256256,7 @@ pimpolluda
 pimpolludo
 pimpon|pimpón
 pimpones
+pina
 pinacoteca
 pinaculo|pináculo
 pinaculos|pináculos
@@ -254411,6 +256490,7 @@ pinnados
 pinnas
 pinnipedo|pinnípedo
 pinnipedos|pinnípedos
+pino
 pinocha
 pinochas
 pinochera
@@ -254738,6 +256818,8 @@ piolen
 pioles
 piolo
 piolo|pioló
+pion
+pion|pión
 piona
 pionas
 pionera
@@ -254753,6 +256835,8 @@ piorno
 piornos
 piorrea
 piorreas
+pios|píos
+pipa
 pipaba
 pipabais
 pipabamos|pipábamos
@@ -254800,6 +256884,8 @@ pipasen
 pipases
 pipaste
 pipasteis
+pipe
+pipe|pipé
 pipeis|pipéis
 pipemos
 pipen
@@ -254848,6 +256934,7 @@ pipeteen
 pipetees
 pipeteo
 pipeteo|pipeteó
+pipi|pipí
 pipia|pipía
 pipiaba
 pipiabais
@@ -254916,6 +257003,8 @@ pipirranas
 pipis|pipís
 pipita
 pipitas
+pipo
+pipo|pipó
 piporro
 piporros
 pipote
@@ -254936,6 +257025,7 @@ piquete
 piquetero
 piqueteros
 piquetes
+pira
 piraba
 pirabais
 pirabamos|pirábamos
@@ -255043,6 +257133,8 @@ pirausta
 piraustas
 piraña
 pirañas
+pire
+pire|piré
 pireis|piréis
 piremos
 piren
@@ -255069,6 +257161,8 @@ pirla
 pirlas
 pirlitero
 pirliteros
+piro
+piro|piró
 piroclasto
 pirogalica|pirogálica
 pirogalico|pirogálico
@@ -255215,6 +257309,7 @@ pirueteo
 pirueteo|pirueteó
 pirulo
 pirulos
+pisa
 pisaba
 pisabais
 pisabamos|pisábamos
@@ -255290,12 +257385,16 @@ piscivoros|piscívoros
 pisco
 piscolabis
 piscos
+pise
+pise|pisé
 piseis|piséis
 pisemos
 pisen
 pises
 pisiforme
 pisiformes
+piso
+piso|pisó
 pisonea
 pisoneaba
 pisoneaban
@@ -255468,6 +257567,7 @@ pistraque
 pistraques
 pistura
 pisturas
+pita
 pitaba
 pitabais
 pitabamos|pitábamos
@@ -255532,6 +257632,8 @@ pitasen
 pitases
 pitaste
 pitasteis
+pite
+pite|pité
 piteis|pitéis
 pitemos
 piten
@@ -255552,6 +257654,8 @@ pitiminis|pitiminís
 pitio
 pitios
 pitiriasis
+pito
+pito|pitó
 pitoche
 pitoches
 pitoflera
@@ -255803,6 +257907,7 @@ pizza
 pizzas
 pizzeria|pizzería
 pizzerias|pizzerías
+piña
 piñas
 piñata
 piñatas
@@ -256136,6 +258241,7 @@ plaguemos
 plaguen
 plagues
 plaguicida
+plan
 plana
 planada
 planadas
@@ -256929,6 +259035,7 @@ pleonasmos
 pleones
 plepa
 plepas
+ples
 pletina
 pletinas
 pletora|plétora
@@ -256957,6 +259064,8 @@ pliegos
 pliegue
 plieguen
 pliegues
+plim
+plin
 plinto
 plintos
 pliocena
@@ -257285,6 +259394,7 @@ pluralizar
 pluralizas
 pluralizo
 pluralizo|pluralizó
+plus
 plusmarca
 plusmarcas
 plusvalia|plusvalía
@@ -257304,6 +259414,7 @@ pluviosa
 pluviosas
 pluvioso
 pluviosos
+plza
 pobeda
 pobedas
 poblaba
@@ -257367,6 +259478,7 @@ poble|poblé
 pobleis|pobléis
 poblemos
 poblo|pobló
+pobo
 pobos
 pobre
 pobremente
@@ -257409,6 +259521,7 @@ pobreza
 pobrezas
 pobrismo
 pobrismos
+poca
 pocas
 pocero
 poceros
@@ -257426,7 +259539,9 @@ pocima|pócima
 pocimas|pócimas
 pocion|poción
 pociones
+poco
 pocos
+poda
 podaba
 podabais
 podabamos|podábamos
@@ -257484,6 +259599,8 @@ podasen
 podases
 podaste
 podasteis
+pode
+pode|podé
 poded
 podeis|podéis
 podemos
@@ -257521,6 +259638,8 @@ podido
 podio
 podios
 podium|pódium
+podo
+podo|podó
 podologa|podóloga
 podologas|podólogas
 podologo|podólogo
@@ -258016,6 +260135,7 @@ pollo
 pollos
 polluelo
 polluelos
+polo
 pololo
 pololos
 polones|polonés
@@ -258101,6 +260221,7 @@ polvorosas
 polvoroso
 polvorosos
 polvos
+poma
 pomada
 pomadas
 pomar
@@ -258118,6 +260239,7 @@ pomeranas
 pomerano
 pomeranos
 pomez|pómez
+pomo
 pomos
 pompa
 pompas
@@ -258275,6 +260397,7 @@ pondriais|pondríais
 pondriamos|pondríamos
 pondrian|pondrían
 pondrias|pondrías
+pone
 poned
 ponedera
 ponederas
@@ -258315,6 +260438,7 @@ ponganse|pónganse
 pongas
 pongase|póngase
 pongo
+poni
 ponia|ponía
 poniais|poníais
 poniamos|poníamos
@@ -258416,6 +260540,7 @@ ponzoñosa
 ponzoñosas
 ponzoñoso
 ponzoñosos
+popa
 popaba
 popabais
 popabamos|popábamos
@@ -258464,6 +260589,8 @@ popasen
 popases
 popaste
 popasteis
+pope
+pope|popé
 popeis|popéis
 popel
 popeles
@@ -258472,6 +260599,9 @@ popelinas
 popemos
 popen
 popes
+popo
+popo|popó
+pops
 populacho
 populachos
 popular
@@ -258667,6 +260797,7 @@ porno
 pornografa|pornógrafa
 pornografo|pornógrafo
 pornos
+poro
 poros
 porosa
 porosas
@@ -258998,6 +261129,7 @@ portulanos
 porvenir
 porvenires
 porvida
+posa
 posaba
 posabais
 posabamos|posábamos
@@ -259061,6 +261193,8 @@ posca
 poscas
 posdata
 posdatas
+pose
+pose|posé
 posea
 poseais|poseáis
 poseamos
@@ -259197,6 +261331,8 @@ posma
 posmas
 posmoderna
 posmoderno
+poso
+poso|posó
 poson|posón
 posones
 posos
@@ -259493,6 +261629,7 @@ postumo|póstumo
 postumos|póstumos
 postura
 posturas
+pota
 potaba
 potabais
 potabamos|potábamos
@@ -259561,6 +261698,8 @@ potasio
 potasios
 potaste
 potasteis
+pote
+pote|poté
 poteis|potéis
 potemos
 poten
@@ -259607,6 +261746,8 @@ potingue
 potingues
 potista
 potistas
+poto
+poto|potó
 potorillo
 potorillos
 potorro
@@ -259679,6 +261820,7 @@ potro
 potros
 povisa
 povisas
+poya
 poyaba
 poyabais
 poyabamos|poyábamos
@@ -259728,19 +261870,26 @@ poyaste
 poyasteis
 poyata
 poyatas
+poye
+poye|poyé
 poyeis|poyéis
 poyemos
 poyen
 poyes
+poyo
+poyo|poyó
 poyos
+poza
 pozalero
 pozaleros
 pozanco
 pozancos
 pozas
+pozo
 pozos
 pozuelo
 pozuelos
+ppal
 practica
 practica|práctica
 practicaba
@@ -259776,6 +261925,7 @@ prado
 prados
 pragmatica|pragmática
 pragmatico|pragmático
+pral
 prasio
 prasios
 prasma
@@ -261636,6 +263786,7 @@ previste
 previsteis
 previsto
 previstos
+prez
 preña
 preñaba
 preñabais
@@ -262107,6 +264258,7 @@ privilegio
 privilegio|privilegió
 privo
 privo|privó
+proa
 proas
 proba
 probaba
@@ -262552,6 +264704,7 @@ proemio
 proemios
 proeza
 proezas
+prof
 profa
 proface
 proface|profacé
@@ -262904,6 +265057,7 @@ prohijo|prohijó
 prohijo|prohíjo
 projimo|prójimo
 projimos|prójimos
+prol|pról
 prole
 prolepsis
 proles
@@ -263580,6 +265734,7 @@ prorrumpio|prorrumpió
 prorrumpir
 prorrumpis|prorrumpís
 prorrumpo
+pros
 prosa
 prosador
 prosadora
@@ -263833,6 +265988,7 @@ protozoos
 protractil|protráctil
 protutor
 protutores
+prov
 provagar
 provea
 proveais|proveáis
@@ -264112,6 +266268,7 @@ psiquismo
 psiquismos
 psitacismo
 psitacosis
+ptas
 ptolemaica
 ptolemaico
 puaba
@@ -264119,14 +266276,17 @@ puabais
 puabamos|puábamos
 puaban
 puabas
+puad
 puada
 puadas
 puado
 puados
 puais|puáis
 puamos
+puan|púan
 puando
 puandose|puándose
+puar
 puara
 puara|puará
 puarais
@@ -264150,6 +266310,7 @@ puarian|puarían
 puarias|puarías
 puaron
 puarse
+puas|púas
 puase
 puaseis
 puasemos|puásemos
@@ -264272,6 +266433,7 @@ pucheros
 puches
 pucia
 pucias
+pude
 pudela
 pudelaba
 pudelabais
@@ -264372,6 +266534,7 @@ pudios
 pudir
 pudiste
 pudisteis
+pudo
 pudor
 pudores
 pudorosa
@@ -264459,6 +266622,7 @@ pueis|puéis
 puelche
 puelches
 puemos
+puen|púen
 puente
 puentea
 puenteaba
@@ -264519,6 +266683,8 @@ puerta
 puertas
 puerto
 puertos
+pues
+pues|púes
 puesta
 puestas
 puestera
@@ -264527,7 +266693,9 @@ puestero
 puesteros
 puesto
 puestos
+pufo
 pufos
+puga
 pugas
 pugil|púgil
 pugilar
@@ -264599,6 +266767,7 @@ pugnen
 pugnes
 pugno
 pugno|pugnó
+puja
 pujaba
 pujabais
 pujabamos|pujábamos
@@ -264661,10 +266830,15 @@ pujaste
 pujasteis
 pujavante
 pujavantes
+puje
+puje|pujé
 pujeis|pujéis
 pujemos
 pujen
 pujes
+pujo
+pujo|pujó
+pula
 pulais|puláis
 pulamos
 pulan
@@ -264675,6 +266849,7 @@ pulcras
 pulcritud
 pulcro
 pulcros
+pule
 pulen
 pules
 pulga
@@ -264696,6 +266871,7 @@ pulgueras
 pulguero
 pulgueros
 pulguillas
+puli|pulí
 pulia|pulía
 puliais|pulíais
 puliamos|pulíamos
@@ -264785,6 +266961,7 @@ pulmonaria
 pulmones
 pulmonia|pulmonía
 pulmonias|pulmonías
+pulo
 pulpa
 pulpas
 pulpejo
@@ -264981,9 +267158,11 @@ pulverizar
 pulverizas
 pulverizo
 pulverizo|pulverizó
+puma
 pumas
 pumita
 pumitas
+puna
 punais|punáis
 punamos
 punan
@@ -265066,6 +267245,7 @@ punciono
 punciono|puncionó
 pundonor
 pundonores
+pune
 punen
 punes
 punge
@@ -265117,6 +267297,7 @@ pungitiva
 pungitivas
 pungitivo
 pungitivos
+puni|puní
 punia|punía
 puniais|puníais
 puniamos|puníamos
@@ -265179,9 +267360,11 @@ punjamos
 punjan
 punjas
 punjo
+punk
 punki
 punkis
 punks
+puno
 punta
 puntaba
 puntabais
@@ -265448,6 +267631,7 @@ punzonado
 punzonados
 punzones
 punzos|punzós
+pupa
 pupaba
 pupabais
 pupabamos|pupábamos
@@ -265495,6 +267679,8 @@ pupasen
 pupases
 pupaste
 pupasteis
+pupe
+pupe|pupé
 pupeis|pupéis
 pupemos
 pupen
@@ -265513,14 +267699,18 @@ pupilo
 pupilos
 pupitre
 pupitres
+pupo
+pupo|pupó
 puposa
 puposas
 puposo
 puposos
+pura
 puramente
 purana
 puranas
 puras
+pure|puré
 purea
 pureaba
 pureabais
@@ -265680,6 +267870,7 @@ puritana
 puritanas
 puritano
 puritanos
+puro
 puros
 purpura
 purpura|púrpura
@@ -265812,6 +268003,7 @@ purulenta
 purulentas
 purulento
 purulentos
+puse
 pusiera
 pusierais
 pusieramos|pusiéramos
@@ -265836,12 +268028,14 @@ pusinesco
 pusinescos
 pusiste
 pusisteis
+puso
 pustula|pústula
 pustulas|pústulas
 pustulosa
 pustulosas
 pustuloso
 pustulosos
+puta
 putada
 putadas
 putas
@@ -265948,6 +268142,7 @@ puterio|puterío
 puterios|puteríos
 putero
 puteros
+puto
 puton|putón
 putones
 putos
@@ -265959,6 +268154,7 @@ putrideces
 putridez
 putrido|pútrido
 putridos|pútridos
+puya
 puyas
 puyazo
 puyazos
@@ -265984,6 +268180,7 @@ puñetero
 puñeteros
 puñetes
 puñir
+puño
 puños
 quebraba
 quebrabais
@@ -266445,6 +268642,7 @@ querusca
 queruscas
 querusco
 queruscos
+ques|qués
 quesada
 quesadas
 quesea
@@ -266507,6 +268705,8 @@ quetzales
 quevedesca
 quevedesco
 quevedos
+quia
+quia|quía
 quiaca
 quiacas
 quianti
@@ -266522,6 +268722,7 @@ quicial
 quiciales
 quicio
 quicios
+quid
 quiebra
 quiebran
 quiebras
@@ -266888,6 +269089,7 @@ quinto|quintó
 quintos
 quintuple|quíntuple
 quintuples|quíntuples
+quio|quío
 quios|quíos
 quiosco
 quioscos
@@ -267073,6 +269275,7 @@ quitrin|quitrín
 quitrines
 quiza|quizá
 quizas|quizás
+raba
 rabada
 rabadan|rabadán
 rabadanes
@@ -267157,6 +269360,7 @@ rabeo
 rabeo|rabeó
 rabera
 raberas
+rabi|rabí
 rabia
 rabiaba
 rabiabais
@@ -267339,6 +269543,7 @@ rabiosos
 rabis|rabís
 rabiza
 rabizas
+rabo
 rabon|rabón
 rabona
 rabonas
@@ -267710,6 +269915,7 @@ racor
 racord
 racord|rácord
 racores
+rada
 radar
 radares
 radas
@@ -267850,10 +270056,13 @@ radiquemos
 radiquen
 radiques
 radon|radón
+raed
 raedura
 raeduras
 raeis|raéis
 raemos
+raen
+raer
 raera|raerá
 raeran|raerán
 raeras|raerás
@@ -267866,6 +270075,8 @@ raeriamos|raeríamos
 raerian|raerían
 raerias|raerías
 raerse
+raes
+rafa
 rafaga|ráfaga
 rafagas|ráfagas
 rafal
@@ -267875,6 +270086,7 @@ rafallas
 rafania
 rafanias
 rafas
+rafe
 rafea
 rafeaba
 rafeabais
@@ -267939,6 +270151,7 @@ raguas
 raheces
 rahez
 rahezar
+raia|raía
 raiais|raíais
 raiamos|raíamos
 raian|raían
@@ -267948,6 +270161,7 @@ raicilla
 raicillas
 raicita
 raicitas
+raid
 raida|raída
 raidas|raídas
 raides
@@ -267964,13 +270178,17 @@ raigas
 raigo
 raijo
 raijos
+rail|raíl
 railes|raíles
 raimiento
 raimientos
 raimos|raímos
+rain
 raines
 raiste|raíste
 raisteis|raísteis
+raiz|raíz
+raja
 rajaba
 rajabais
 rajabamos|rajábamos
@@ -268034,14 +270252,19 @@ rajaste
 rajasteis
 rajatabla
 rajatablas
+raje
+raje|rajé
 rajeis|rajéis
 rajemos
 rajen
 rajes
 rajeta
 rajetas
+rajo
+rajo|rajó
 rajuela
 rajuelas
+rala
 ralas
 ralba
 ralbaba
@@ -268228,7 +270451,9 @@ ralles
 rallo
 rallo|ralló
 rallos
+ralo
 ralos
+rama
 ramadan|ramadán
 ramadanes
 ramal
@@ -268320,6 +270545,7 @@ ramito
 ramitos
 ramiza
 ramizas
+ramo
 ramojo
 ramojos
 ramon|ramón
@@ -268434,6 +270660,7 @@ ramujo
 ramujos
 ramulla
 ramullas
+rana
 ranacuajo
 ranacuajos
 ranas
@@ -268543,6 +270770,7 @@ rango
 rangos
 ranina
 raninas
+rano
 ranos
 ranquel
 ranqueles
@@ -268597,6 +270825,7 @@ ranuren
 ranures
 ranuro
 ranuro|ranuró
+rapa
 rapaba
 rapabais
 rapabamos|rapábamos
@@ -268666,6 +270895,8 @@ rapaza
 rapazada
 rapazadas
 rapazas
+rape
+rape|rapé
 rapeis|rapéis
 rapemos
 rapen
@@ -268734,6 +270965,8 @@ rapiñen
 rapiñes
 rapiño
 rapiño|rapiñó
+rapo
+rapo|rapó
 raponchigo|rapónchigo
 raposa
 raposas
@@ -268791,6 +271024,7 @@ raposuna
 raposunas
 raposuno
 raposunos
+raps
 rapsoda
 rapsodas
 rapsodia
@@ -268973,6 +271207,7 @@ raquitico|raquítico
 raquiticos|raquíticos
 raquitis
 raquitismo
+rara
 raramente
 raras
 rarea
@@ -269055,7 +271290,9 @@ rarifique
 rarifique|rarifiqué
 rarifiquen
 rarifiques
+raro
 raros
+rasa
 rasaba
 rasabais
 rasabamos|rasábamos
@@ -269217,6 +271454,8 @@ rascuñen
 rascuñes
 rascuño
 rascuño|rascuñó
+rase
+rase|rasé
 raseis|raséis
 rasel
 raseles
@@ -269381,6 +271620,8 @@ rasguñes
 rasguño
 rasguño|rasguñó
 rasguños
+raso
+raso|rasó
 rasoliso
 rasolisos
 rasos
@@ -269738,6 +271979,7 @@ rasuren
 rasures
 rasuro
 rasuro|rasuró
+rata
 ratania
 ratanias
 ratas
@@ -269919,6 +272161,7 @@ ratino|ratinó
 ratio
 ratito
 ratitos
+rato
 raton|ratón
 ratona
 ratonaba
@@ -269989,6 +272232,7 @@ rauta
 rautas
 ravenala
 ravenalas
+raya
 rayaba
 rayabais
 rayabamos|rayábamos
@@ -270042,6 +272286,8 @@ rayasen
 rayases
 rayaste
 rayasteis
+raye
+raye|rayé
 rayeis|rayéis
 rayemos
 rayen
@@ -270064,6 +272310,8 @@ rayeseis
 rayesemos|rayésemos
 rayesen
 rayeses
+rayo
+rayo|rayó
 rayon|rayón
 rayones
 rayos
@@ -270075,6 +272323,7 @@ rayuela
 rayuelas
 rayuelo
 rayuelos
+raza
 razar
 razas
 razon|razón
@@ -270129,7 +272378,9 @@ razonen
 razones
 razono
 razono|razonó
+raña
 rañas
+raño
 raños
 reabastece
 reabasteci|reabastecí
@@ -270349,6 +272600,7 @@ reajusten
 reajustes
 reajusto
 reajusto|reajustó
+real
 realce
 realce|realcé
 realceis|realcéis
@@ -270761,6 +273013,7 @@ rearmo
 rearmo|rearmó
 rearo
 rearo|rearó
+reas
 reaseguro
 reaseguros
 reasigna
@@ -272844,6 +275097,8 @@ recayeseis
 recayesen
 recayeses
 recayo|recayó
+rece
+rece|recé
 receba
 recebaba
 recebabais
@@ -275388,6 +277643,7 @@ recuñen
 recuñes
 recuño
 recuño|recuñó
+reda
 redaba
 redabais
 redabamos|redábamos
@@ -275501,6 +277757,8 @@ redaste
 redasteis
 redaya
 redayas
+rede
+rede|redé
 redecia|redecía
 redeciais|redecíais
 redeciamos|redecíamos
@@ -275851,6 +278109,8 @@ redituen|reditúen
 reditues|reditúes
 redituo|redituó
 redituo|reditúo
+redo
+redo|redó
 redobla
 redoblaba
 redoblaban
@@ -278006,6 +280266,7 @@ regenteo|regenteó
 regentes
 regento
 regento|regentó
+regi|regí
 regia
 regia|regía
 regiais|regíais
@@ -278180,6 +280441,7 @@ reglo
 reglo|regló
 reglon|reglón
 reglones
+rego|regó
 regocija
 regocijaba
 regocijad
@@ -279221,6 +281483,7 @@ rehuyesen
 rehuyeses
 rehuyo
 rehuyo|rehuyó
+reia|reía
 reiais|reíais
 reiamos|reíamos
 reian|reían
@@ -279484,6 +281747,7 @@ reinventes
 reinvento
 reinvento|reinventó
 reios|reíos
+reir|reír
 reira|reirá
 reiran|reirán
 reiras|reirás
@@ -279500,6 +281764,7 @@ reirnos|reírnos
 reiros|reíros
 reirse|reírse
 reirte|reírte
+reis|reís
 reiste|reíste
 reisteis|reísteis
 reitera
@@ -279550,6 +281815,7 @@ reitres
 reivindica
 reivindico
 reivindico|reivindicó
+reja
 rejaca
 rejacaba
 rejacabais
@@ -279653,6 +281919,7 @@ rejiten
 rejites
 rejito
 rejito|rejitó
+rejo
 rejon|rejón
 rejoncillo
 rejonea
@@ -280101,6 +282368,7 @@ relazases
 relazaste
 relazo
 relazo|relazó
+rele|relé
 relea
 releais|releáis
 releamos
@@ -280730,6 +282998,7 @@ relven
 relves
 relvo
 relvo|relvó
+rema
 remaba
 remabais
 remabamos|remábamos
@@ -281124,6 +283393,8 @@ rembolsen
 rembolses
 rembolso
 rembolso|rembolsó
+reme
+reme|remé
 remece
 remeced
 remeceis|remecéis
@@ -281738,6 +284009,8 @@ remitirte
 remitis|remitís
 remitiste
 remito
+remo
+remo|remó
 remoce
 remoce|remocé
 remoceis|remocéis
@@ -282741,6 +285014,7 @@ rendiste
 rendisteis
 rendo
 rendo|rendó
+rene
 renegaba
 renegabais
 renegaban
@@ -282922,6 +285196,7 @@ reniles
 renitencia
 renitente
 renitentes
+reno
 renos
 renovaba
 renovabais
@@ -283221,6 +285496,7 @@ reorienten
 reorientes
 reoriento
 reoriento|reorientó
+reos
 reostato
 reostato|reóstato
 reostatos
@@ -286120,6 +288396,7 @@ rescritos
 rescuentra
 rescuentre
 rescuentro
+rese|resé
 reseca
 resecaba
 resecabais
@@ -287923,6 +290200,7 @@ resurtivas
 resurtivo
 resurtivos
 resurto
+reta
 retaba
 retabais
 retabamos|retábamos
@@ -288308,6 +290586,8 @@ retazaste
 retazo
 retazo|retazó
 retazos
+rete
+rete|reté
 reteis|retéis
 reteja
 retejaba
@@ -288775,6 +291055,8 @@ retiñis|retiñís
 retiñiste
 retiño
 retiño|retiñó
+reto
+reto|retó
 retoca
 retocaba
 retocabais
@@ -289864,6 +292146,7 @@ revaluo|revaluó
 revaluo|revalúo
 revancha
 revanchas
+reve|revé
 revea
 reveais|reveáis
 reveamos
@@ -290350,6 +292633,7 @@ revezaste
 revezo
 revezo|revezó
 revezos
+revi|reví
 revida
 revidaba
 revidabais
@@ -290974,6 +293258,7 @@ reyertas
 reyes
 reyezuelo
 reyezuelos
+reza
 rezaba
 rezabais
 rezabamos|rezábamos
@@ -291079,6 +293364,8 @@ rezaste
 rezasteis
 rezno
 reznos
+rezo
+rezo|rezó
 rezon|rezón
 rezones
 rezonga
@@ -291229,6 +293516,7 @@ rezurzamos
 rezurzan
 rezurzas
 rezurzo
+reñi|reñí
 reñia|reñía
 reñiais|reñíais
 reñiamos|reñíamos
@@ -291268,7 +293556,9 @@ riais
 riais|riáis
 riamonos|riámonos
 riamos
+rian|rían
 rianse|ríanse
+rias|rías
 riase|ríase
 riatillo
 riatillos
@@ -291345,6 +293635,7 @@ ribosa
 ribosas
 ribosoma
 ribosomas
+rica
 ricacha
 ricachas
 ricacho
@@ -291352,6 +293643,8 @@ ricachos
 ricahembra
 ricamente
 ricas
+rice
+rice|ricé
 riceis|ricéis
 ricemos
 ricen
@@ -291364,6 +293657,7 @@ ricino
 ricinos
 ricio
 ricios
+rico
 ricohombre
 ricos
 rictus
@@ -291387,6 +293681,7 @@ riegos
 riegue
 rieguen
 riegues
+riel
 riela
 rielaba
 rielabais
@@ -291444,6 +293739,7 @@ rieleras
 rieles
 rielo
 rielo|rieló
+rien|ríen
 rienda
 riendas
 riendo
@@ -291463,6 +293759,7 @@ rieremos|riéremos
 rieren
 rieres
 rieron
+ries|ríes
 riese
 rieseis
 riesemos|riésemos
@@ -291473,6 +293770,7 @@ riesgos
 riestra
 riestras
 riete|ríete
+rifa
 rifaba
 rifabais
 rifabamos|rifábamos
@@ -291528,6 +293826,8 @@ rifasen
 rifases
 rifaste
 rifasteis
+rife
+rife|rifé
 rifeis|riféis
 rifemos
 rifen
@@ -291536,6 +293836,9 @@ rifirrafe
 rifirrafes
 rifle
 rifles
+rifo
+rifo|rifó
+rige
 rigen
 rigente
 rigentes
@@ -291582,6 +293885,7 @@ rigurosa
 rigurosas
 riguroso
 rigurosos
+rija
 rijador
 rijadora
 rijadoras
@@ -291590,10 +293894,12 @@ rijais|rijáis
 rijamos
 rijan
 rijas
+rijo
 rijosa
 rijosas
 rijoso
 rijosos
+rila
 rilaba
 rilabais
 rilabamos|rilábamos
@@ -291641,10 +293947,15 @@ rilasen
 rilases
 rilaste
 rilasteis
+rile
+rile|rilé
 rileis|riléis
 rilemos
 rilen
 riles
+rilo
+rilo|riló
+rima
 rimaba
 rimabais
 rimabamos|rimábamos
@@ -291717,12 +294028,16 @@ rimbomben
 rimbombes
 rimbombo
 rimbombo|rimbombó
+rime
+rime|rimé
 rimeis|riméis
 rimemos
 rimen
 rimero
 rimeros
 rimes
+rimo
+rimo|rimó
 rincon|rincón
 rinconada
 rinconadas
@@ -291828,6 +294143,7 @@ riolada
 rioladas
 rionegrina
 rionegrino
+rios|ríos
 riosellana
 riosellano
 riostra
@@ -291938,6 +294254,7 @@ riquisima|riquísima
 riquisimas|riquísimas
 riquisimo|riquísimo
 riquisimos|riquísimos
+risa
 risada
 risadas
 risas
@@ -291998,6 +294315,7 @@ riscoso
 riscosos
 risible
 risibles
+riso
 risos
 risotada
 risotadas
@@ -292065,7 +294383,9 @@ risueña
 risueñas
 risueño
 risueños
+rita
 ritas
+rite
 ritma
 ritmaba
 ritmabais
@@ -292126,6 +294446,7 @@ ritmicos|rítmicos
 ritmo
 ritmo|ritmó
 ritmos
+rito
 ritos
 ritual
 rituales
@@ -292158,6 +294479,7 @@ rivalizo
 rivalizo|rivalizó
 rivera
 riveras
+riza
 rizaba
 rizabais
 rizabamos|rizábamos
@@ -292209,6 +294531,8 @@ rizasen
 rizases
 rizaste
 rizasteis
+rizo
+rizo|rizó
 rizoide
 rizoides
 rizoma
@@ -292222,10 +294546,12 @@ rizosa
 rizosas
 rizoso
 rizosos
+riña
 riñais|riñáis
 riñamos
 riñan
 riñas
+riñe
 riñen
 riñendo
 riñendose|riñéndose
@@ -292245,6 +294571,8 @@ riñeseis
 riñesemos|riñésemos
 riñesen
 riñeses
+riño
+riño|riñó
 riñon|riñón
 riñonada
 riñonadas
@@ -292253,10 +294581,13 @@ riñoneras
 riñones
 roais|roáis
 roamos
+roan
 roana
 roanas
 roano
 roanos
+roas
+roba
 robaba
 robabais
 robabamos|robábamos
@@ -292324,6 +294655,8 @@ robasen
 robases
 robaste
 robasteis
+robe
+robe|robé
 robeco
 robecos
 robeis|robéis
@@ -292445,6 +294778,8 @@ roblonen
 roblones
 roblono
 roblono|roblonó
+robo
+robo|robó
 robora
 roboraba
 roborabais
@@ -292548,6 +294883,7 @@ robustezca
 robustezco
 robusto
 robustos
+roca
 rocada
 rocadas
 rocadero
@@ -292561,6 +294897,8 @@ rocallosos
 rocambola
 rocambolas
 rocas
+roce
+roce|rocé
 roceis|rocéis
 rocemos
 rocen
@@ -292698,6 +295036,7 @@ rocinos
 rocio|roció
 rocio|rocío
 rocios|rocíos
+rock
 rocks
 rococo|rococó
 rococos|rococós
@@ -292707,6 +295046,7 @@ rocosa
 rocosas
 rocoso
 rocosos
+roda
 rodaba
 rodabais
 rodaballo
@@ -292784,6 +295124,7 @@ rodasen
 rodases
 rodaste
 rodasteis
+rode|rodé
 rodea
 rodeaba
 rodeabais
@@ -292886,6 +295227,7 @@ rodilludo
 rodilludos
 rodio
 rodios
+rodo|rodó
 rododendro
 rodomiel
 rodomieles
@@ -292934,6 +295276,7 @@ rodrigue|rodrigué
 rodrigueis|rodriguéis
 rodriguen
 rodrigues
+roed
 roedor
 roedora
 roedoras
@@ -292944,6 +295287,8 @@ roeis|roéis
 roela
 roelas
 roemos
+roen
+roer
 roera|roerá
 roeran|roerán
 roeras|roerás
@@ -292956,6 +295301,7 @@ roeriamos|roeríamos
 roerian|roerían
 roerias|roerías
 roerse
+roes
 roete
 roetes
 rogaba
@@ -293015,9 +295361,11 @@ rogatoria
 rogatorias
 rogatorio
 rogatorios
+rogo|rogó
 rogue|rogué
 rogueis|roguéis
 roguemos
+roia|roía
 roiais|roíais
 roiamos|roíamos
 roian|roían
@@ -293035,6 +295383,7 @@ roigo
 roimos|roímos
 roiste|roíste
 roisteis|roísteis
+roja
 rojal
 rojales
 rojas
@@ -293105,9 +295454,11 @@ rojiza
 rojizas
 rojizo
 rojizos
+rojo
 rojos
 rojura
 rojuras
+rola
 rolaba
 rolabais
 rolabamos|rolábamos
@@ -293212,6 +295563,8 @@ rolden
 roldes
 roldo
 roldo|roldó
+role
+role|rolé
 roleis|roléis
 rolemos
 rolen
@@ -293282,6 +295635,9 @@ rollo|rolló
 rollona
 rollonas
 rollos
+rolo
+rolo|roló
+roma
 romadice
 romadice|romadicé
 romadiceis|romadicéis
@@ -293543,12 +295899,14 @@ romeriego
 romeriegos
 romero
 romeros
+romi|romí
 romies|romíes
 romin|romín
 romina
 rominas
 romines
 romis|romís
+romo
 romos
 rompa
 rompais|rompáis
@@ -293982,6 +296340,7 @@ ronzo
 ronzo|ronzó
 ronzuella
 ronzuellas
+ropa
 ropaje
 ropajes
 ropas
@@ -294015,6 +296374,7 @@ roqueta
 roquetas
 roquete
 roquetes
+rora
 roraba
 rorabais
 rorabamos|rorábamos
@@ -294066,12 +296426,17 @@ roraste
 rorasteis
 rorcual
 rorcuales
+rore
+rore|roré
 roreis|roréis
 roremos
 roren
 rores
+roro
+roro|roró
 rorro
 rorros
+rosa
 rosaba
 rosabais
 rosabamos|rosábamos
@@ -294197,6 +296562,8 @@ rosco
 rosco|roscó
 roscon|roscón
 roscones
+rose
+rose|rosé
 rosea
 rosea|rósea
 roseaba
@@ -294321,6 +296688,8 @@ rosmarino
 rosmarinos
 rosmaro
 rosmaros
+roso
+roso|rosó
 rosoli
 rosolis
 rosos
@@ -294395,6 +296764,7 @@ rostrizo
 rostrizos
 rostro
 rostros
+rota
 rotaba
 rotabais
 rotabamos|rotábamos
@@ -294456,10 +296826,14 @@ rotatoria
 rotatorias
 rotatorio
 rotatorios
+rote
+rote|roté
 roteis|rotéis
 rotemos
 roten
 rotes
+roto
+roto|rotó
 rotonda
 rotondas
 rotor
@@ -294580,6 +296954,7 @@ roturo
 roturo|roturó
 rouge
 rouges
+roya
 royais|royáis
 royan
 royas
@@ -294603,7 +296978,10 @@ royeseis
 royesemos|royésemos
 royesen
 royeses
+royo
+royo|royó
 royos
+roza
 rozaba
 rozabais
 rozabamos|rozábamos
@@ -294729,6 +297107,9 @@ roznido
 roznidos
 rozno
 rozno|roznó
+rozo
+rozo|rozó
+roña
 roñaba
 roñabais
 roñabamos|roñábamos
@@ -294776,21 +297157,28 @@ roñasen
 roñases
 roñaste
 roñasteis
+roñe
+roñe|roñé
 roñeis|roñéis
 roñemos
 roñen
 roñes
+roño
+roño|roñó
 ruaba
 ruabais
 ruabamos|ruábamos
 ruaban
 ruabas
+ruad
 ruada
 ruadas
 ruado
 ruados
 ruais|ruáis
 ruamos
+ruan
+ruan|rúan
 ruana
 ruanas
 ruandes|ruandés
@@ -294804,6 +297192,7 @@ ruano
 ruanos
 ruante
 ruantes
+ruar
 ruara
 ruara|ruará
 ruarais
@@ -294827,6 +297216,7 @@ ruarian|ruarían
 ruarias|ruarías
 ruaron
 ruarse
+ruas|rúas
 ruase
 ruaseis
 ruasemos|ruásemos
@@ -294837,6 +297227,7 @@ ruasteis
 rubescente
 rubeta
 rubetas
+rubi|rubí
 rubia
 rubiacea|rubiácea
 rubiaceas|rubiáceas
@@ -294888,6 +297279,7 @@ rubios
 rubis|rubís
 rublo
 rublos
+rubo
 rubor
 rubores
 ruborice
@@ -294963,6 +297355,7 @@ rubriquen
 rubriques
 rubro
 rubros
+ruca
 rucaba
 rucabais
 rucabamos|rucábamos
@@ -295071,8 +297464,11 @@ ruciaderas
 rucias
 rucio
 rucios
+ruco
+ruco|rucó
 rucula|rúcula
 ruculas|rúculas
+ruda
 rudamente
 rudas
 rudeza
@@ -295080,6 +297476,7 @@ rudezas
 rudimental
 rudimento
 rudimentos
+rudo
 rudos
 rueca
 ruecas
@@ -295107,8 +297504,11 @@ ruejos
 ruello
 ruellos
 ruemos
+ruen|rúen
+rues|rúes
 ruezno
 rueznos
+rufa
 rufas
 rufeta
 rufetas
@@ -295142,7 +297542,9 @@ rufianeria|rufianería
 rufianes
 rufianesca
 rufianesco
+rufo
 rufos
+ruga
 rugaba
 rugabais
 rugabamos|rugábamos
@@ -295191,8 +297593,10 @@ rugases
 rugaste
 rugasteis
 rugby
+ruge
 rugen
 ruges
+rugi|rugí
 rugia|rugía
 rugiais|rugíais
 rugiamos|rugíamos
@@ -295249,6 +297653,8 @@ rugirse
 rugis|rugís
 rugiste
 rugisteis
+rugo
+rugo|rugó
 rugosa
 rugosas
 rugosidad
@@ -295268,6 +297674,7 @@ ruidosa
 ruidosas
 ruidoso
 ruidosos
+ruin
 ruina
 ruinaba
 ruinabais
@@ -295336,6 +297743,7 @@ ruiponce
 ruiponces
 ruiseñor
 ruiseñores
+ruja
 rujais|rujáis
 rujamos
 rujan
@@ -295395,6 +297803,8 @@ rujien|rujíen
 rujies|rujíes
 rujio|rujió
 rujio|rujío
+rujo
+rula
 rulaba
 rulabais
 rulabamos|rulábamos
@@ -295442,12 +297852,16 @@ rulasen
 rulases
 rulaste
 rulasteis
+rule
+rule|rulé
 ruleis|ruléis
 rulemos
 rulen
 rules
 ruleta
 ruletas
+rulo
+rulo|ruló
 rulos
 rumana
 rumanas
@@ -295578,6 +297992,7 @@ rumien
 rumies
 rumio
 rumio|rumió
+rumo
 rumor
 rumorea
 rumoreaba
@@ -295625,6 +298040,7 @@ rumorosas
 rumoroso
 rumorosos
 rumos
+runa
 runas
 rundel
 rundeles
@@ -295683,6 +298099,7 @@ runica|rúnica
 runicas|rúnicas
 runico|rúnico
 runicos|rúnicos
+runo
 runos
 runrun|runrún
 runrunea
@@ -295728,6 +298145,7 @@ ruquetas
 rural
 rurales
 ruralmente
+rusa
 rusas
 rusco
 ruscos
@@ -295793,6 +298211,7 @@ rusifique
 rusifique|rusifiqué
 rusifiquen
 rusifiques
+ruso
 rusos
 rusta
 rustais|rustáis
@@ -295940,6 +298359,7 @@ rustrirse
 rustris|rustrís
 rustriste
 rustro
+ruta
 rutaba
 rutabais
 rutabamos|rutábamos
@@ -295991,6 +298411,8 @@ rutasen
 rutases
 rutaste
 rutasteis
+rute
+rute|ruté
 ruteis|rutéis
 rutel
 ruteles
@@ -296063,6 +298485,9 @@ rutinera
 rutineras
 rutinero
 rutineros
+ruto
+ruto|rutó
+ruña
 ruñaba
 ruñabais
 ruñabamos|ruñábamos
@@ -296110,10 +298535,15 @@ ruñasen
 ruñases
 ruñaste
 ruñasteis
+ruñe
+ruñe|ruñé
 ruñeis|ruñéis
 ruñemos
 ruñen
 ruñes
+ruño
+ruño|ruñó
+rvdo
 sabadeña
 sabadeñas
 sabadeño
@@ -296179,6 +298609,7 @@ sabaya
 sabayas
 sabañon|sabañón
 sabañones
+sabe
 sabea
 sabeas
 sabed
@@ -296425,6 +298856,7 @@ sabulosos
 saburra
 saburrar
 saburras
+saca
 sacaba
 sacabais
 sacabala
@@ -296646,6 +299078,8 @@ sacies
 sacio
 sacio|sació
 sacios
+saco
+saco|sacó
 sacomano
 sacomanos
 sacos
@@ -296875,6 +299309,7 @@ safena
 safenas
 safismo
 safismos
+saga
 sagaces
 sagacidad
 sagallino
@@ -297007,6 +299442,7 @@ sahumerios
 sahumes|sahúmes
 sahumo|sahumó
 sahumo|sahúmo
+sain|saín
 saina|saína
 sainaba
 sainabais
@@ -297094,6 +299530,7 @@ sainetista
 saino|sainó
 saino|saíno
 sainos|saínos
+saja
 sajaba
 sajabais
 sajabamos|sajábamos
@@ -297145,6 +299582,8 @@ sajasen
 sajases
 sajaste
 sajasteis
+saje
+saje|sajé
 sajeis|sajéis
 sajela
 sajelaba
@@ -297196,10 +299635,13 @@ sajelo|sajeló
 sajemos
 sajen
 sajes
+sajo
+sajo|sajó
 sajon|sajón
 sajona
 sajonas
 sajones
+sala
 salaba
 salabais
 salabamos|salábamos
@@ -297439,6 +299881,8 @@ saldriamos|saldríamos
 saldrian|saldrían
 saldrias|saldrías
 saldubense
+sale
+sale|salé
 salea
 saleaba
 saleabais
@@ -297639,6 +300083,7 @@ salgueras
 salguero
 salgueros
 salgues
+sali|salí
 salia
 salia|salía
 saliais|salíais
@@ -298041,6 +300486,8 @@ salmueren
 salmueres
 salmuero
 salmuero|salmueró
+salo
+salo|saló
 salobral
 salobrales
 salobre
@@ -298566,6 +301013,7 @@ salvo|salvó
 salvohonor
 salvos
 salzmimbre
+sama
 samanta
 samantas
 samaria
@@ -298671,6 +301119,7 @@ samurren
 samurres
 samurro
 samurro|samurró
+sana
 sanaba
 sanabais
 sanabamos|sanábamos
@@ -298829,6 +301278,8 @@ sandunga
 sandungas
 sandwich|sándwich
 sandwiches|sándwiches
+sane
+sane|sané
 sanea
 saneaba
 saneabais
@@ -299066,6 +301517,8 @@ sanluisera
 sanluisero
 sanluiseña
 sanluiseño
+sano
+sano|sanó
 sanos
 sansa
 sansas
@@ -299146,6 +301599,8 @@ santucho
 santuchos
 santurron|santurrón
 santurrona
+saos
+sapa
 sapas
 sapenco
 sapencos
@@ -299160,6 +301615,7 @@ sapindacea|sapindácea
 sapindaceo|sapindáceo
 sapino
 sapinos
+sapo
 saponaria
 saponarias
 saponifica
@@ -299582,6 +302038,7 @@ satisfice
 satisfizo
 sativa
 sativas
+sato
 satos
 satrapa|sátrapa
 satrapas|sátrapas
@@ -299673,17 +302130,20 @@ sauseria|sausería
 sauserias|sauserías
 sausier
 sausieres
+sauz
 savia
 savias
 saxafrax
 saxifraga|saxífraga
 saxifragas|saxífragas
 saxifragia
+saxo
 saxofon|saxofón
 saxofones
 saxofono|saxófono
 saxofonos|saxófonos
 saxos
+saya
 sayal
 sayalera
 sayaleras
@@ -299697,6 +302157,7 @@ sayalescos
 sayalete
 sayaletes
 sayas
+sayo
 sayon|sayón
 sayones
 sayos
@@ -299758,6 +302219,7 @@ sazonen
 sazones
 sazono
 sazono|sazonó
+saña
 sañas
 sañuda
 sañudas
@@ -299765,14 +302227,19 @@ sañudo
 sañudos
 scooter
 scooters
+sdad
 seais|seáis
 seamos
+sean
+seas
 sebado
 sebados
 sebastiano
+sebe
 sebes
 sebesten|sebestén
 sebestenes
+sebo
 seborrea
 seborreas
 sebos
@@ -299780,6 +302247,7 @@ sebosa
 sebosas
 seboso
 sebosos
+seca
 secaba
 secabais
 secabamos|secábamos
@@ -299887,6 +302355,8 @@ secesion|secesión
 secesiones
 seceso
 secesos
+seco
+seco|secó
 secos
 secoya
 secoyas
@@ -300063,6 +302533,7 @@ secuoyas
 secura
 securas
 secutar
+seda
 sedaba
 sedabais
 sedabamos|sedábamos
@@ -300122,6 +302593,8 @@ sedativa
 sedativas
 sedativo
 sedativos
+sede
+sede|sedé
 sedea
 sedeaba
 sedeabais
@@ -300215,6 +302688,8 @@ sedimentes
 sedimento
 sedimento|sedimentó
 sedimentos
+sedo
+sedo|sedó
 sedosa
 sedosas
 sedoso
@@ -300277,10 +302752,12 @@ seduzcamos
 seduzcan
 seduzcas
 seduzco
+seer
 sefardi|sefardí
 sefardies|sefardíes
 sefardita
 sefarditas
+sega
 segaba
 segabais
 segabamos|segábamos
@@ -300361,6 +302838,7 @@ segmentes
 segmento
 segmento|segmentó
 segmentos
+sego|segó
 segorbina
 segorbinas
 segorbino
@@ -300543,6 +303021,8 @@ seguyanse|segúyanse
 seguyase|segúyase
 seico
 seicos
+seis
+seis|séis
 seisava
 seisavaba
 seisavaban
@@ -300931,6 +303411,7 @@ semos
 semoviente
 sempiterna
 sempiterno
+sena
 senada
 senadas
 senado
@@ -301019,6 +303500,7 @@ sendero|senderó
 senderos
 senderuela
 sendos
+sene
 seneca|séneca
 senecas|sénecas
 senectud
@@ -301037,6 +303519,7 @@ seniles
 senilidad
 senior
 seniores
+seno
 senoidal
 senoidales
 senoide
@@ -301175,9 +303658,13 @@ sentis|sentís
 sentiste
 sentisteis
 sento|sentó
+seor
 seora
 seoras
 seores
+seos
+seos|seós
+sepa
 sepais|sepáis
 sepalo|sépalo
 sepalos|sépalos
@@ -301351,6 +303838,8 @@ sequiza
 sequizas
 sequizo
 sequizos
+sera
+sera|será
 serado
 serados
 serafica|seráfica
@@ -301418,6 +303907,7 @@ serbia
 serbias
 serbio
 serbios
+sere|seré
 sereis|seréis
 seremos
 serena
@@ -302079,6 +304569,7 @@ sesma
 sesmas
 sesmo
 sesmos
+seso
 sesos
 sestar
 sestea
@@ -302139,6 +304630,7 @@ sesudeces
 sesudez
 sesudo
 sesudos
+seta
 setabitana
 setabitano
 setas
@@ -302201,7 +304693,9 @@ setero
 seteros
 setiembre
 setiembres
+seto
 setos
+sets
 seudonima|seudónima
 seudonimas|seudónimas
 seudonimo|seudónimo
@@ -302215,6 +304709,7 @@ sevillana
 sevillanas
 sevillano
 sevillanos
+sexa
 sexaba
 sexabais
 sexabamos|sexábamos
@@ -302264,6 +304759,8 @@ sexasen
 sexases
 sexaste
 sexasteis
+sexe
+sexe|sexé
 sexeis|sexéis
 sexemos
 sexen
@@ -302281,6 +304778,8 @@ sexmero
 sexmeros
 sexmo
 sexmos
+sexo
+sexo|sexó
 sexos
 sexta
 sextaferia
@@ -302360,7 +304859,9 @@ sexualizar
 sexualizas
 sexualizo
 sexualizo|sexualizó
+sexy
 sexys
+seña
 señal
 señala
 señalaba
@@ -302535,6 +305036,7 @@ señuelo
 señuelos
 sheriff
 sheriffs
+show
 shows
 siais|síais
 sialismo
@@ -302544,6 +305046,8 @@ siamesa
 siamesas
 siameses
 siamos|síamos
+sian|sían
+sias|sías
 sibarita
 sibaritas
 siberiana
@@ -302599,6 +305103,7 @@ sicotica|sicótica
 sicoticas|sicóticas
 sicotico|sicótico
 sicoticos|sicóticos
+sida
 sidas
 sidecar
 sideral
@@ -302613,6 +305118,7 @@ siderosa
 siderosas
 siderosis
 siderurgia
+sido
 sidos
 sidra
 sidras
@@ -302631,6 +305137,7 @@ siembren
 siembres
 siembro
 siempre
+sien
 siena
 sienas
 siendo
@@ -302678,6 +305185,7 @@ sierva
 siervas
 siervo
 siervos
+sies|síes
 sieso
 siesos
 siesta
@@ -302691,6 +305199,7 @@ sifilitico|sifilítico
 sifon|sifón
 sifones
 sifosis
+siga
 sigais|sigáis
 sigamonos|sigámonos
 sigamos
@@ -302831,6 +305340,7 @@ signifique|signifiqué
 signo
 signo|signó
 signos
+sigo
 sigue
 siguen
 sigues
@@ -303168,6 +305678,7 @@ sillin|sillín
 sillines
 sillon|sillón
 sillones
+silo
 silogice
 silogice|silogicé
 silogiceis|silogicéis
@@ -303273,6 +305784,7 @@ silvosa
 silvosas
 silvoso
 silvosos
+sima
 simada
 simadas
 simado
@@ -303758,6 +306270,7 @@ siniestro
 siniestros
 sinnumero|sinnúmero
 sinnumeros|sinnúmeros
+sino
 sinoble
 sinobles
 sinoca|sínoca
@@ -303889,6 +306402,7 @@ siquicas|síquicas
 siquico|síquico
 siquicos|síquicos
 siquiera
+sira
 siracusana
 siracusano
 siras
@@ -303975,6 +306489,7 @@ sirle
 sirles
 sirmiense
 sirmienses
+siro
 siroco
 sirocos
 sirope
@@ -304015,6 +306530,7 @@ sirviesen
 sirvieses
 sirvio|sirvió
 sirvo
+sisa
 sisaba
 sisabais
 sisabamos|sisábamos
@@ -304070,6 +306586,8 @@ sisaste
 sisasteis
 sisca
 siscas
+sise
+sise|sisé
 sisea
 siseaba
 siseabais
@@ -304140,6 +306658,8 @@ sismico|sísmico
 sismicos|sísmicos
 sismo
 sismos
+siso
+siso|sisó
 sison|sisón
 sisona
 sisonas
@@ -304156,6 +306676,7 @@ sistolica|sistólica
 sistolicas|sistólicas
 sistolico|sistólico
 sistolicos|sistólicos
+sita
 sitacismo
 sitacismos
 sitacosis
@@ -304226,6 +306747,7 @@ sities
 sitio
 sitio|sitió
 sitios
+sito
 sitos
 situa|sitúa
 situaba
@@ -304397,6 +306919,7 @@ soasen
 soases
 soaso
 soaso|soasó
+soba
 sobaba
 sobabais
 sobabamos|sobábamos
@@ -304591,6 +307114,8 @@ sobasen
 sobases
 sobaste
 sobasteis
+sobe
+sobe|sobé
 sobeis|sobéis
 sobeja
 sobejana
@@ -304627,6 +307152,8 @@ soberbias
 soberbio
 soberbios
 sobes
+sobo
+sobo|sobó
 sobordo
 sobordos
 soborna
@@ -305174,6 +307701,7 @@ sobrio
 sobrios
 sobro
 sobro|sobró
+soca
 socaces
 socaire
 socairero
@@ -305435,6 +307963,7 @@ socratico|socrático
 socraticos|socráticos
 socrocio
 socrocios
+soda
 sodas
 sodica|sódica
 sodicas|sódicas
@@ -305468,8 +307997,10 @@ sodomizase
 sodomizo
 sodomizo|sodomizó
 soeces
+soez
 soeza
 soezas
+sofa|sofá
 sofalda
 sofaldaba
 sofaldaban
@@ -305729,6 +308260,7 @@ sofritas
 sofrito
 sofritos
 software
+soga
 sogas
 soguea
 sogueaba
@@ -305782,6 +308314,8 @@ sogueros
 soguillo
 soguillos
 sogun|sogún
+sois
+soja
 sojas
 sojuzga
 sojuzgaba
@@ -305823,6 +308357,7 @@ sojuzgue|sojuzgué
 sojuzgueis|sojuzguéis
 sojuzguen
 sojuzgues
+sola
 solaba
 solabais
 solabamos|solábamos
@@ -306093,6 +308628,7 @@ solde|soldé
 soldeis|soldéis
 soldemos
 soldo|soldó
+sole|solé
 solea
 soleaba
 soleabais
@@ -306642,6 +309178,9 @@ solmenen
 solmenes
 solmeno
 solmeno|solmenó
+solo
+solo|soló
+solo|sólo
 solomo
 solomos
 solos
@@ -306765,6 +309304,7 @@ solventes
 solvento
 solvento|solventó
 solver
+soma
 somali|somalí
 somalies|somalíes
 somalis|somalís
@@ -307005,6 +309545,7 @@ somnifera|somnífera
 somniferas|somníferas
 somnifero|somnífero
 somniferos|somníferos
+somo
 somontana
 somontanas
 somontano
@@ -307298,6 +309839,7 @@ sondeos
 sondes
 sondo
 sondo|sondó
+sone|soné
 sonecillo
 sonecillos
 soneis|sonéis
@@ -307386,6 +309928,7 @@ sonlocada
 sonlocadas
 sonlocado
 sonlocados
+sono|sonó
 sonocha
 sonochaba
 sonochaban
@@ -307762,6 +310305,7 @@ sonso
 sonsonete
 sonsonetes
 sonsos
+sopa
 sopaba
 sopabais
 sopabamos|sopábamos
@@ -307864,6 +310408,8 @@ sopasen
 sopases
 sopaste
 sopasteis
+sope
+sope|sopé
 sopea
 sopeaba
 sopeabais
@@ -308123,6 +310669,8 @@ soploneo
 soploneo|soploneó
 soplones
 soplos
+sopo
+sopo|sopó
 soponcio
 soponcios
 sopor
@@ -308219,6 +310767,7 @@ sopunten
 sopuntes
 sopunto
 sopunto|sopuntó
+sora
 soras
 sorba
 sorbais|sorbáis
@@ -308370,6 +310919,7 @@ sornen
 sornes
 sorno
 sorno|sornó
+soro
 soroche
 soroches
 soros
@@ -308594,6 +311144,7 @@ sortilegas|sortílegas
 sortilegio
 sortilego|sortílego
 sortilegos|sortílegos
+sosa
 sosacar
 sosamente
 sosar
@@ -308751,6 +311302,7 @@ soslayes
 soslayo
 soslayo|soslayó
 soslayos
+soso
 sosos
 sospecha
 sospechaba
@@ -308855,6 +311407,7 @@ sostuviese
 sostuvimos
 sostuviste
 sostuvo
+sota
 sotabanco
 sotabancos
 sotabarba
@@ -308984,6 +311537,7 @@ sotierren
 sotierres
 sotierro
 sotilmente
+soto
 sotobosque
 sotos
 sotuer
@@ -309058,16 +311612,22 @@ soñasen
 soñases
 soñaste
 soñasteis
+soñe|soñé
 soñeis|soñéis
 soñemos
+soño|soñó
 soñolencia
 soñolienta
 soñoliento
 sport
 sports
+sras
+sres
 srilanques|srilanqués
+srta
 stand
 stands
+stas
 suadir
 suajili
 suajilis
@@ -309126,6 +311686,7 @@ suavizo
 suavizo|suavizó
 suazi
 suazis
+suba
 subais|subáis
 subalterna
 subalterne
@@ -309213,6 +311774,7 @@ subdividir
 subdividis|subdividís
 subdivido
 subduccion|subducción
+sube
 suben
 suberifica
 suberifico
@@ -309238,6 +311800,7 @@ subfamilia
 subfiador
 subfusil
 subfusiles
+subi|subí
 subia|subía
 subiais|subíais
 subiamos|subíamos
@@ -309428,6 +311991,7 @@ submarinas
 submarino
 submarinos
 submundo
+subo
 suborden
 subordenes|subórdenes
 subordina
@@ -310121,6 +312685,7 @@ sucumbiste
 sucumbo
 sucursal
 sucursales
+suda
 sudaba
 sudabais
 sudabamos|sudábamos
@@ -310184,6 +312749,8 @@ sudatoria
 sudatorias
 sudatorio
 sudatorios
+sude
+sude|sudé
 sudeis|sudéis
 sudemos
 suden
@@ -310192,6 +312759,8 @@ sudeste
 sudestes
 sudista
 sudistas
+sudo
+sudo|sudó
 sudoeste
 sudoestes
 sudoku
@@ -310282,6 +312851,7 @@ sueñen
 sueñes
 sueño
 sueños
+sufi|sufí
 suficiente
 sufies|sufíes
 sufija
@@ -310620,6 +313190,7 @@ sujetes
 sujeto
 sujeto|sujetó
 sujetos
+sula
 sulas
 sulcar
 sulfamida
@@ -310731,6 +313302,7 @@ sultanas
 sultanato
 sultanatos
 sultanes
+suma
 sumaba
 sumabais
 sumabamos|sumábamos
@@ -310805,6 +313377,8 @@ sumatoria
 sumatorias
 sumatorio
 sumatorios
+sume
+sume|sumé
 sumeis|suméis
 sumemos
 sumen
@@ -310856,6 +313430,7 @@ sumerjase|sumérjase
 sumerjo
 sumersion|sumersión
 sumes
+sumi|sumí
 sumia|sumía
 sumiais|sumíais
 sumiamos|sumíamos
@@ -310926,6 +313501,8 @@ sumista
 sumistas
 sumiste
 sumisteis
+sumo
+sumo|sumó
 sumonte
 sumontes
 sumos
@@ -310934,6 +313511,7 @@ sumulista
 sumulistas
 sunami
 sunamis
+suni|suní
 sunies|suníes
 sunis|sunís
 suntuaria
@@ -310944,6 +313522,7 @@ suntuosa
 suntuosas
 suntuoso
 suntuosos
+supe
 supedita
 supeditaba
 supeditad
@@ -311229,6 +313808,7 @@ suplis|suplís
 supliste
 suplisteis
 suplo
+supo
 supon|supón
 supondra|supondrá
 supondran|supondrán
@@ -311791,6 +314371,7 @@ suscrita
 suscritas
 suscrito
 suscritos
+suso
 susodicha
 susodichas
 susodicho
@@ -312102,8 +314683,11 @@ suturen
 sutures
 suturo
 suturo|suturó
+suya
 suyas
+suyo
 suyos
+taba
 tabacal
 tabacalera
 tabacalero
@@ -312442,6 +315026,7 @@ tabloza
 tablozas
 tabor
 tabores
+tabu|tabú
 tabuco
 tabucos
 tabues|tabúes
@@ -312497,6 +315082,7 @@ tabulo|tabuló
 taburete
 taburetes
 tabus|tabús
+taca
 tacada
 tacadas
 tacar
@@ -312545,6 +315131,8 @@ tacañeo
 tacañeo|tacañeó
 tacaño
 tacaños
+tace
+tace|tacé
 taceis|tacéis
 tacemos
 tacen
@@ -312672,6 +315260,7 @@ taciturna
 taciturnas
 taciturno
 taciturnos
+taco
 tacon|tacón
 taconea
 taconeaba
@@ -312745,6 +315334,7 @@ tafiletees
 tafileteo
 tafileteo|tafileteó
 tafiletes
+tafo
 tafos
 tafurea
 tafureas
@@ -312769,6 +315359,7 @@ tagaroteo
 tagaroteo|tagaroteó
 tagasaste
 tagasastes
+taha
 tahali|tahalí
 tahalies|tahalíes
 tahalis|tahalís
@@ -312813,6 +315404,7 @@ taiwanes|taiwanés
 taiwanesa
 taiwanesas
 taiwaneses
+taja
 tajaba
 tajabais
 tajabamos|tajábamos
@@ -312875,6 +315467,8 @@ tajasen
 tajases
 tajaste
 tajasteis
+taje
+taje|tajé
 tajea
 tajeas
 tajeis|tajéis
@@ -312883,6 +315477,8 @@ tajen
 tajero
 tajeros
 tajes
+tajo
+tajo|tajó
 tajon|tajón
 tajones
 tajos
@@ -312890,6 +315486,7 @@ tajuela
 tajuelas
 tajuelo
 tajuelos
+tala
 talaba
 talabais
 talabamos|talábamos
@@ -313013,6 +315610,8 @@ talcosa
 talcosas
 talcoso
 talcosos
+tale
+tale|talé
 talega
 talegada
 talegadas
@@ -313193,6 +315792,8 @@ talludos
 talma
 talmas
 talmente
+talo
+talo|taló
 talofita
 talofitas
 talon|talón
@@ -313405,6 +316006,7 @@ tamizases
 tamizaste
 tamizo
 tamizo|tamizó
+tamo
 tamojal
 tamojales
 tamojo
@@ -313723,6 +316325,8 @@ taoismo|taoísmo
 taoismos|taoísmos
 taoista|taoísta
 taoistas|taoístas
+taos
+tapa
 tapaba
 tapabais
 tapabamos|tapábamos
@@ -313811,6 +316415,8 @@ tapatia|tapatía
 tapatias|tapatías
 tapatio|tapatío
 tapatios|tapatíos
+tape
+tape|tapé
 tapeis|tapéis
 tapemonos|tapémonos
 tapemos
@@ -313989,6 +316595,8 @@ tapizases
 tapizaste
 tapizo
 tapizo|tapizó
+tapo
+tapo|tapó
 tapon|tapón
 tapona
 taponaba
@@ -314106,6 +316714,7 @@ taquion|taquión
 taquiones
 taquionica|taquiónica
 taquionico|taquiónico
+tara
 taraba
 tarabais
 tarabamos|tarábamos
@@ -314515,6 +317124,8 @@ tardisimos|tardísimos
 tardo
 tardo|tardó
 tardos
+tare
+tare|taré
 tarea
 tareas
 tareco
@@ -314656,6 +317267,8 @@ tarjetero
 tarjeteros
 tarjo
 tarjo|tarjó
+taro
+taro|taró
 tarquia
 tarquias
 tarquin|tarquín
@@ -314795,6 +317408,7 @@ tarumba
 tarumbas
 tarusa
 tarusas
+tasa
 tasaba
 tasabais
 tasabamos|tasábamos
@@ -314901,6 +317515,8 @@ tasco
 tasco|tascó
 tasconio
 tasconios
+tase
+tase|tasé
 taseis|taséis
 tasemos
 tasen
@@ -314909,6 +317525,8 @@ tasia
 tasias
 tasio
 tasios
+taso
+taso|tasó
 tasque
 tasque|tasqué
 tasquea
@@ -314968,6 +317586,7 @@ tasto
 tastos
 tasugo
 tasugos
+tata
 tatarea
 tatareaba
 tatareaban
@@ -315009,6 +317628,8 @@ tatarees
 tatareo
 tatareo|tatareó
 tatas
+tate
+tato
 tatos
 tatua|tatúa
 tatuaba
@@ -315080,12 +317701,14 @@ taurinos
 taurios
 tauro
 tauros
+taus
 tauteo
 tauteos
 taxativa
 taxativas
 taxativo
 taxativos
+taxi
 taxidermia
 taximetro|taxímetro
 taximetros|taxímetros
@@ -315106,6 +317729,7 @@ tayika
 tayikas
 tayiko
 tayikos
+taza
 tazaba
 tazabais
 tazabamos|tazábamos
@@ -315153,8 +317777,11 @@ tazasen
 tazases
 tazaste
 tazasteis
+tazo
+tazo|tazó
 tazon|tazón
 tazones
+taña
 tañaba
 tañabais
 tañabamos|tañábamos
@@ -315202,6 +317829,8 @@ tañasen
 tañases
 tañaste
 tañasteis
+tañe
+tañe|tañé
 tañed
 tañedor
 tañedora
@@ -315242,6 +317871,7 @@ tañeseis
 tañesemos|tañésemos
 tañesen
 tañeses
+tañi|tañí
 tañia|tañía
 tañiais|tañíais
 tañiamos|tañíamos
@@ -315254,6 +317884,9 @@ tañidos
 tañimos
 tañiste
 tañisteis
+taño
+taño|tañó
+teas
 teatral
 teatrales
 teatralice
@@ -315275,6 +317908,7 @@ tebea
 tebeas
 tebeo
 tebeos
+teca
 tecas
 techa
 techaba
@@ -315411,6 +318045,7 @@ tectonica|tectónica
 tectonicas|tectónicas
 tectonico|tectónico
 tectonicos|tectónicos
+teda
 tedas
 tedero
 tederos
@@ -315438,6 +318073,7 @@ tehuelche
 tehuelches
 teinada
 teinadas
+teja
 tejaba
 tejabais
 tejabamos|tejábamos
@@ -315491,6 +318127,8 @@ tejaste
 tejasteis
 tejavana
 tejavanas
+teje
+teje|tejé
 tejed
 tejedera
 tejederas
@@ -315527,6 +318165,7 @@ tejeros
 tejerse
 tejerte
 tejes
+teji|tejí
 tejia|tejía
 tejiais|tejíais
 tejiamos|tejíamos
@@ -315559,6 +318198,8 @@ tejimos
 tejio|tejió
 tejiste
 tejisteis
+tejo
+tejo|tejó
 tejoleta
 tejoletas
 tejon|tejón
@@ -315570,6 +318211,7 @@ tejuela
 tejuelas
 tejuelo
 tejuelos
+tela
 telamon|telamón
 telamones
 telar
@@ -315577,6 +318219,7 @@ telaraña
 telarañas
 telares
 telas
+tele
 telecabina
 telediario
 telef|teléf
@@ -315671,6 +318314,7 @@ televiso|televisó
 televisor
 telina
 telinas
+tell
 tellices
 tellina
 tellinas
@@ -315688,6 +318332,7 @@ telonio
 telonios
 telurio
 telurios
+tema
 temais|temáis
 temamos
 teman
@@ -315780,6 +318425,7 @@ temblosa
 temblosas
 tembloso
 temblosos
+teme
 temed
 temedera
 temederas
@@ -315815,6 +318461,7 @@ temerosos
 temerse
 temerte
 temes
+temi|temí
 temia|temía
 temiais|temíais
 temiamos|temíamos
@@ -315849,6 +318496,7 @@ temimos
 temio|temió
 temiste
 temisteis
+temo
 temor
 temores
 temorizar
@@ -316078,6 +318726,7 @@ temulenta
 temulentas
 temulento
 temulentos
+tena
 tenace
 tenacea
 tenaceaba
@@ -316578,6 +319227,7 @@ teoso
 teosos
 tepalo|tépalo
 tepalos|tépalos
+tepe
 tepes
 tequila
 tequilas
@@ -317110,6 +319760,7 @@ terzuela
 terzuelas
 terzuelo
 terzuelos
+tesa
 tesaba
 tesabais
 tesabamos|tesábamos
@@ -317187,6 +319838,8 @@ tesauro
 tesauros
 tesbita
 tesbitas
+tese
+tese|tesé
 teseis|teséis
 tesela
 teselada
@@ -317205,6 +319858,8 @@ tesituras
 tesla
 teslametro|teslámetro
 teslas
+teso
+teso|tesó
 teson|tesón
 tesonera
 tesoneras
@@ -317221,6 +319876,7 @@ tesorizar
 tesoro
 tesoros
 tesos
+test
 testa
 testaba
 testabais
@@ -317328,6 +319984,7 @@ testuzo
 testuzos
 tesura
 tesuras
+teta
 tetaba
 tetabais
 tetabamos|tetábamos
@@ -317382,6 +320039,8 @@ tetasen
 tetases
 tetaste
 tetasteis
+tete
+tete|teté
 teteis|tetéis
 tetemos
 teten
@@ -317390,6 +320049,8 @@ teteras
 tetes
 teticiega
 teticiegas
+teto
+teto|tetó
 teton|tetón
 tetona
 tetonas
@@ -317461,12 +320122,15 @@ texturizar
 texturizas
 texturizo
 texturizo|texturizó
+teya
 teyas
+teyo
 teyos
 tezcucana
 tezcucanas
 tezcucano
 tezcucanos
+teñi|teñí
 teñia|teñía
 teñiais|teñíais
 teñiamos|teñíamos
@@ -317498,6 +320162,7 @@ teñirte
 teñis|teñís
 teñiste
 teñisteis
+tfno
 tiaca
 tiacas
 tialina
@@ -317506,6 +320171,7 @@ tialismo
 tialismos
 tiara
 tiaras
+tias|tías
 tiberina
 tiberinas
 tiberino
@@ -317583,6 +320249,7 @@ tiburtino
 tiburtinos
 ticinense
 ticinenses
+tics
 tictac
 tiembla
 tiemblan
@@ -317639,6 +320306,7 @@ tiesto
 tiestos
 tiesura
 tiesuras
+tifa
 tifacea|tifácea
 tifaceas|tifáceas
 tifaceo|tifáceo
@@ -317648,6 +320316,7 @@ tifica|tífica
 tificas|tíficas
 tifico|tífico
 tificos|tíficos
+tifo
 tifoidea
 tifoideas
 tifoideo
@@ -317660,6 +320329,7 @@ tigre
 tigres
 tigresa
 tigresas
+tija
 tijas
 tijera
 tijerada
@@ -317682,6 +320352,7 @@ tijereteo
 tijereteo|tijereteó
 tijeruela
 tijeruelas
+tila
 tilas
 tilda
 tildaba
@@ -317795,7 +320466,9 @@ tillen
 tilles
 tillo
 tillo|tilló
+tilo
 tilos
+tima
 timaba
 timabais
 timabamos|timábamos
@@ -317909,6 +320582,8 @@ timbreos
 timbres
 timbro
 timbro|timbró
+time
+time|timé
 timeis|timéis
 timemos
 timen
@@ -317921,6 +320596,8 @@ timideces
 timidez
 timido|tímido
 timidos|tímidos
+timo
+timo|timó
 timocracia
 timol
 timoles
@@ -318000,6 +320677,7 @@ timpanizo|timpanizó
 timpano|tímpano
 timpanos|tímpanos
 timpas
+tina
 tinaco
 tinacos
 tinada
@@ -318046,6 +320724,7 @@ tingle
 tingles
 tiniebla
 tinieblas
+tino
 tinola
 tinolas
 tinos
@@ -318218,8 +320897,10 @@ tinturo
 tinturo|tinturó
 tioneo
 tioneos
+tios|tíos
 tiovivo
 tiovivos
+tipa
 tipas
 tipeja
 tipejas
@@ -318256,6 +320937,7 @@ tipismo
 tipismos
 tiple
 tiples
+tipo
 tipografa|tipógrafa
 tipografas|tipógrafas
 tipografia|tipografía
@@ -318269,6 +320951,7 @@ tipulas|típulas
 tique
 tiques
 tiquis
+tira
 tiraba
 tirabais
 tirabamos|tirábamos
@@ -318409,6 +321092,8 @@ tiratacos
 tirate|tírate
 tiratiros
 tiratrillo
+tire
+tire|tiré
 tireis|tiréis
 tirela
 tirelas
@@ -318478,6 +321163,8 @@ tiriteras
 tirites
 tirito
 tirito|tiritó
+tiro
+tiro|tiró
 tirocinio
 tirocinios
 tiroidea
@@ -318609,6 +321296,7 @@ tisular
 tisulares
 tisuria
 tisurias
+tita
 titaba
 titabais
 titabamos|titábamos
@@ -318666,6 +321354,8 @@ titasen
 titases
 titaste
 titasteis
+tite
+tite|tité
 titea
 titeaba
 titeabais
@@ -318810,6 +321500,8 @@ titiritero
 titirites
 titirito
 titirito|titiritó
+tito
+tito|titó
 titos
 tituba
 titubaba
@@ -318980,6 +321672,7 @@ titulo|título
 titulos|títulos
 tiufado
 tiufados
+tiza
 tizana
 tizanas
 tizas
@@ -319048,6 +321741,7 @@ tizneros
 tiznes
 tizno
 tizno|tiznó
+tizo
 tizon|tizón
 tizona
 tizonada
@@ -319098,10 +321792,12 @@ tizonera
 tizoneras
 tizones
 tizos
+tiña
 tiñais|tiñáis
 tiñamos
 tiñan
 tiñas
+tiñe
 tiñen
 tiñendo
 tiñendose|tiñéndose
@@ -319121,11 +321817,14 @@ tiñeseis
 tiñesemos|tiñésemos
 tiñesen
 tiñeses
+tiño
+tiño|tiñó
 toaba
 toabais
 toabamos|toábamos
 toaban
 toabas
+toad
 toada
 toadas
 toado
@@ -319136,8 +321835,10 @@ toallas
 toallero
 toalleros
 toamos
+toan
 toando
 toandose|toándose
+toar
 toara
 toara|toará
 toarais
@@ -319161,6 +321862,7 @@ toarian|toarían
 toarias|toarías
 toaron
 toarse
+toas
 toase
 toaseis
 toasemos|toásemos
@@ -319168,6 +321870,7 @@ toasen
 toases
 toaste
 toasteis
+toba
 tobaja
 tobajas
 toballa
@@ -319193,6 +321896,7 @@ tobosa
 tobosas
 toboso
 tobosos
+toca
 tocaba
 tocabais
 tocabamos|tocábamos
@@ -319270,6 +321974,8 @@ tocaya
 tocayas
 tocayo
 tocayos
+toce
+toce|tocé
 toceis|tocéis
 tocemos
 tocen
@@ -319296,6 +322002,8 @@ tocino
 tocinos
 tocio
 tocios
+toco
+toco|tocó
 tocologa|tocóloga
 tocologas|tocólogas
 tocologo|tocólogo
@@ -319306,18 +322014,24 @@ toconas
 tocones
 tocorno
 tocornos
+toda
 todabuena
 todabuenas
 todas
 todavia|todavía
+todo
 todos
 toeis|toéis
 toemos
+toen
+toes
 toesa
 toesas
 tofana
 tofanas
+tofo
 tofos
+toga
 togada
 togadas
 togado
@@ -319333,6 +322047,7 @@ tojal
 tojales
 tojino
 tojinos
+tojo
 tojos
 tolano
 tolanos
@@ -319400,6 +322115,7 @@ toldillas
 toldo
 toldo|toldó
 toldos
+tole
 toledana
 toledanas
 toledano
@@ -319493,6 +322209,7 @@ tolva
 tolvanera
 tolvaneras
 tolvas
+toma
 tomaba
 tomabais
 tomabamos|tomábamos
@@ -319576,6 +322293,8 @@ tomaza
 tomazas
 tombola|tómbola
 tombolas|tómbolas
+tome
+tome|tomé
 tomeis|toméis
 tomemonos|tomémonos
 tomemos
@@ -319599,8 +322318,11 @@ tominejos
 tomines
 tomiza
 tomizas
+tomo
+tomo|tomó
 tomografia|tomografía
 tomos
+tona
 tonaba
 tonabais
 tonabamos|tonábamos
@@ -319663,6 +322385,8 @@ tondinos
 tondiz
 tondo
 tondos
+tone
+tone|toné
 toneis|tonéis
 tonel
 tonelada
@@ -319718,6 +322442,8 @@ tonifiquen
 tonifiques
 tonina
 toninas
+tono
+tono|tonó
 tonos
 tonsila
 tonsilar
@@ -319835,6 +322561,7 @@ tontucio
 tontucios
 tontuna
 tontunas
+topa
 topaba
 topabais
 topabamos|topábamos
@@ -319900,6 +322627,8 @@ topasen
 topases
 topaste
 topasteis
+tope
+tope|topé
 topeis|topéis
 topemos
 topen
@@ -319978,6 +322707,8 @@ topiqueras
 topiquero
 topiqueros
 topless
+topo
+topo|topó
 topografia|topografía
 topologia|topología
 topologias|topologías
@@ -319990,6 +322721,7 @@ toponimico|toponímico
 toponimo|topónimo
 toponimos|topónimos
 topos
+tops
 toque
 toque|toqué
 toqueado
@@ -320366,6 +323098,7 @@ torniquete
 torno
 torno|tornó
 tornos
+toro
 torondo
 torondos
 toronja
@@ -320667,6 +323400,7 @@ torzonados
 torzones
 torzuelo
 torzuelos
+tosa
 tosais|tosáis
 tosamos
 tosan
@@ -320680,6 +323414,7 @@ toscanos
 toscas
 tosco
 toscos
+tose
 tosed
 tosegosa
 tosegosas
@@ -320702,6 +323437,7 @@ toserian|toserían
 toserias|toserías
 toserse
 toses
+tosi|tosí
 tosia|tosía
 tosiais|tosíais
 tosiamos|tosíamos
@@ -320788,6 +323524,7 @@ tosimos
 tosio|tosió
 tosiste
 tosisteis
+toso
 tosquedad
 tostaba
 tostabais
@@ -320887,7 +323624,9 @@ totonaca
 totonacas
 totonaco
 totonacos
+tour
 tours
+tova
 tovas
 toxica
 toxica|tóxica
@@ -320945,6 +323684,7 @@ toxiqueis|toxiquéis
 toxiquemos
 toxiquen
 toxiques
+toza
 tozaba
 tozabais
 tozabamos|tozábamos
@@ -320996,6 +323736,8 @@ tozasen
 tozases
 tozaste
 tozasteis
+tozo
+tozo|tozó
 tozolada
 tozoladas
 tozos
@@ -321225,6 +323967,7 @@ tractores
 tractoro
 tractoro|tractoró
 tractos
+trad
 tradicion|tradición
 traduccion|traducción
 traduce
@@ -321270,6 +324013,7 @@ traduzcais|traduzcáis
 traduzcan
 traduzcas
 traduzco
+trae
 traed
 traediza
 traedizas
@@ -322514,6 +325258,7 @@ traquido
 traquidos
 traquita
 traquitas
+tras
 trasaltar
 trasborda
 trasbordad
@@ -324447,6 +327192,7 @@ tremulenta
 tremulento
 tremulo|trémulo
 tremulos|trémulos
+tren
 trena
 trenada
 trenadas
@@ -324525,6 +327271,7 @@ trenzases
 trenzaste
 trenzo
 trenzo|trenzó
+treo
 treos
 trepa
 trepaba
@@ -324673,6 +327420,7 @@ trepo
 trepo|trepó
 treponema
 treponemas
+tres
 tresdobla
 tresdoblad
 tresdoblan
@@ -324695,6 +327443,7 @@ treta
 tretas
 trezna
 treznas
+tria|tría
 triaba
 triabais
 triabamos|triábamos
@@ -324951,6 +327700,8 @@ triduano
 triduanos
 triduo
 triduos
+trie|trié
+trie|tríe
 triedro
 triedros
 trieis|triéis
@@ -325279,6 +328030,8 @@ trinquen
 trinques
 trinquete
 trinquetes
+trio|trió
+trio|trío
 trios|tríos
 trioxido|trióxido
 trioxidos|trióxidos
@@ -325437,6 +328190,7 @@ triquina
 triquinas
 trirreme
 trirremes
+tris
 trisa
 trisaba
 trisabais
@@ -325891,6 +328645,7 @@ troficas|tróficas
 trofico|trófico
 troficos|tróficos
 troglodita
+troj
 troja
 trojas
 troje
@@ -325901,6 +328656,7 @@ trojeros
 trojes
 trojezada
 trojezadas
+trol
 trola
 trolas
 trole
@@ -326557,7 +329313,9 @@ trovista
 trovistas
 trovo
 trovo|trovó
+trox
 troxes
+troy
 troyana
 troyanas
 troyano
@@ -326675,6 +329433,8 @@ truco|trucó
 trucos
 truculenta
 truculento
+true
+true|trué
 trueca
 truecan
 truecas
@@ -326893,6 +329653,7 @@ tsunami
 tsunamis
 tuareg
 tuaregs
+tuba
 tubas
 tuberculo|tubérculo
 tuberculos|tubérculos
@@ -326902,6 +329663,7 @@ tuberosa
 tuberosas
 tuberoso
 tuberosos
+tubo
 tubos
 tubular
 tubulares
@@ -326909,14 +329671,17 @@ tubulosa
 tubulosas
 tubuloso
 tubulosos
+tuca
 tucas
 tuciorismo
 tuciorista
+tuco
 tucos
 tucumana
 tucumanas
 tucumano
 tucumanos
+tuda
 tudas
 tudel
 tudelana
@@ -326959,9 +329724,11 @@ tuesto
 tuetano|tuétano
 tuetanos|tuétanos
 tufillas
+tufo
 tufos
 tugurio
 tugurios
+tuit
 tuitea
 tuiteaba
 tuiteabais
@@ -327161,6 +329928,7 @@ tumefacta
 tumefactas
 tumefacto
 tumefactos
+tumo
 tumor
 tumoracion|tumoración
 tumoral
@@ -327202,6 +329970,7 @@ tumultuo
 tumultuo|tumultuó
 tumultuosa
 tumultuoso
+tuna
 tunaba
 tunabais
 tunabamos|tunábamos
@@ -327386,6 +330155,8 @@ tundra
 tundras
 tunduque
 tunduques
+tune
+tune|tuné
 tunea
 tuneaba
 tuneabais
@@ -327465,15 +330236,22 @@ tunicadas
 tunicado
 tunicados
 tunicas|túnicas
+tuno
+tuno|tunó
+tupa
 tupais|tupáis
 tupamos
 tupan
 tupas
 tupaya
 tupayas
+tupe
+tupe|tupé
 tupen
 tupes
 tupes|tupés
+tupi
+tupi|tupí
 tupia|tupía
 tupiais|tupíais
 tupiamos|tupíamos
@@ -327526,6 +330304,8 @@ tupiste
 tupisteis
 tupitaina
 tupitainas
+tupo
+tura
 turar
 turas
 turba
@@ -327855,6 +330635,7 @@ turules|turulés
 turuleses
 turullo
 turullos
+tusa
 tusas
 tusturra
 tusturraba
@@ -327879,6 +330660,7 @@ tusturro
 tusturro|tusturró
 tutano|tútano
 tutanos|tútanos
+tute
 tutea
 tuteaba
 tuteabais
@@ -328068,6 +330850,7 @@ tuvaluana
 tuvaluanas
 tuvaluano
 tuvaluanos
+tuve
 tuviera
 tuvierais
 tuvieramos|tuviéramos
@@ -328087,7 +330870,10 @@ tuvieses
 tuvimos
 tuviste
 tuvisteis
+tuvo
+tuya
 tuyas
+tuyo
 tuyos
 uberrima|ubérrima
 uberrimas|ubérrimas
@@ -328157,6 +330943,7 @@ ubicuas
 ubicuidad
 ubicuo
 ubicuos
+ubio
 ubios
 ubique
 ubique|ubiqué
@@ -328167,6 +330954,7 @@ ubiquense|ubíquense
 ubiques
 ubiquese|ubíquese
 ubiquidad
+ubre
 ubrera
 ubreras
 ubres
@@ -328246,6 +331034,7 @@ ufanias|ufanías
 ufano
 ufano|ufanó
 ufanos
+ufos
 ugandes|ugandés
 ugandesa
 ugandesas
@@ -328559,6 +331348,7 @@ unalo|únalo
 unalos|únalos
 unamonos|unámonos
 unamos
+unan
 unanime|unánime
 unanimes|unánimes
 unanimidad
@@ -328573,9 +331363,12 @@ unaria
 unarias
 unario
 unarios
+unas
 unase|únase
+unce
 uncen
 unces
+unci|uncí
 uncia
 uncia|uncía
 unciais|uncíais
@@ -328689,9 +331482,13 @@ undulen
 undules
 undulo
 undulo|unduló
+unen
+unes
 unete|únete
+unge
 ungen
 unges
+ungi|ungí
 ungia|ungía
 ungiais|ungíais
 ungiamos|ungíamos
@@ -328748,6 +331545,7 @@ ungulado
 ungulados
 ungular
 ungulares
+unia|unía
 uniais|uníais
 uniamos|uníamos
 unian|unían
@@ -328767,6 +331565,7 @@ unicolores
 unicornio
 unicornios
 unicos|únicos
+unid
 unida
 unidad
 unidades
@@ -328899,6 +331698,7 @@ unimismes
 unimismo
 unimismo|unimismó
 unimos
+unio|unió
 union|unión
 uniones
 unionista
@@ -328906,6 +331706,7 @@ unionistas
 unios|uníos
 unipolar
 unipolares
+unir
 unira|unirá
 uniran|unirán
 uniras|unirás
@@ -328922,6 +331723,7 @@ unirnos
 uniros
 unirse
 unirte
+unis|unís
 unisexual
 unisona
 unisona|unísona
@@ -328978,6 +331780,7 @@ unitiva
 unitivas
 unitivo
 unitivos
+univ
 univalva
 univalvas
 univalvo
@@ -329031,10 +331834,14 @@ univoque|univoqué
 univoqueis|univoquéis
 univoquen
 univoques
+unja
 unjais|unjáis
 unjamos
 unjan
 unjas
+unjo
+unos
+unta
 untaba
 untabais
 untabamos|untábamos
@@ -329111,6 +331918,8 @@ untasteis
 untate|úntate
 untaza
 untazas
+unte
+unte|unté
 unteis|untéis
 untela|úntela
 untelas|úntelas
@@ -329128,6 +331937,8 @@ untenlos|úntenlos
 untense|úntense
 untes
 untese|úntese
+unto
+unto|untó
 untos
 untosa
 untosas
@@ -329140,23 +331951,28 @@ untuoso
 untuosos
 untura
 unturas
+unza
 unzais|unzáis
 unzamos
 unzan
 unzas
+unzo
 upaba
 upabais
 upabamos|upábamos
 upaban
 upabas
+upad
 upada
 upadas
 upado
 upados
 upais|upáis
 upamos
+upan
 upando
 upandose|upándose
+upar
 upara
 upara|upará
 uparais
@@ -329180,6 +331996,7 @@ uparian|uparían
 uparias|uparías
 uparon
 uparse
+upas
 upase
 upaseis
 upasemos|upásemos
@@ -329189,6 +332006,8 @@ upaste
 upasteis
 upeis|upéis
 upemos
+upen
+upes
 urajea
 urajeaba
 urajeabais
@@ -329272,14 +332091,19 @@ urbanizo
 urbanizo|urbanizó
 urbano
 urbanos
+urbe
 urbes
+urca
 urcas
+urda
 urdais|urdáis
 urdamos
 urdan
 urdas
+urde
 urden
 urdes
+urdi|urdí
 urdia|urdía
 urdiais|urdíais
 urdiamos|urdíamos
@@ -329338,7 +332162,10 @@ urdirse
 urdis|urdís
 urdiste
 urdisteis
+urdo
+urdu
 urdus
+urea
 ureas
 uremia
 uremias
@@ -329355,12 +332182,14 @@ uretral
 uretrales
 uretras
 uretritis
+urge
 urgen
 urgencia
 urgencias
 urgente
 urgentes
 urges
+urgi|urgí
 urgia|urgía
 urgiais|urgíais
 urgiamos|urgíamos
@@ -329415,10 +332244,13 @@ urinaria
 urinarias
 urinario
 urinarios
+urja
 urjais|urjáis
 urjamos
 urjan
 urjas
+urjo
+urna
 urnas
 urodelo
 urodelos
@@ -329426,6 +332258,7 @@ urogallo
 urogallos
 uromancia
 uromancias
+uros
 uroscopia
 uroscopias
 urraca
@@ -329450,6 +332283,7 @@ usabamos|usábamos
 usaban
 usabas
 usabilidad
+usad
 usada
 usadas
 usadla
@@ -329473,6 +332307,7 @@ usalo|úsalo
 usalos|úsalos
 usame|úsame
 usamos
+usan
 usando
 usandome|usándome
 usandonos|usándonos
@@ -329482,6 +332317,7 @@ usandote|usándote
 usanos|úsanos
 usanza
 usanzas
+usar
 usara
 usara|usará
 usarais
@@ -329509,6 +332345,7 @@ usaron
 usaros
 usarse
 usarte
+usas
 usase
 usaseis
 usasemos|usásemos
@@ -329528,6 +332365,7 @@ uselos|úselos
 useme|úseme
 usemonos|usémonos
 usemos
+usen
 usenla|úsenla
 usenlas|úsenlas
 usenle|úsenle
@@ -329538,11 +332376,13 @@ usenme|úsenme
 usennos|úsennos
 usenos|úsenos
 usense|úsense
+uses
 usese|úsese
 usier
 usieres
 uslero
 usleros
+usos
 ustaga
 ustagas
 usted
@@ -329728,6 +332568,7 @@ usurpen
 usurpes
 usurpo
 usurpo|usurpó
+utas
 utensilio
 utensilios
 uterina
@@ -329738,6 +332579,7 @@ utero|útero
 uteros|úteros
 uticense
 uticenses
+util|útil
 utiles|útiles
 utilice
 utilice|utilicé
@@ -329813,11 +332655,14 @@ uvada
 uvadas
 uvaduces
 uvaduz
+uvas
+uvea|úvea
 uveas|úveas
 uvera
 uveras
 uvero
 uveros
+uves
 uviar
 uvula|úvula
 uvular
@@ -329831,8 +332676,12 @@ uzbeka
 uzbekas
 uzbeko
 uzbekos
+uzos
 uñais|uñáis
 uñamos
+uñan
+uñas
+uñen
 uñendo
 uñendose|uñéndose
 uñera
@@ -329848,20 +332697,24 @@ uñeres
 uñero
 uñeron
 uñeros
+uñes
 uñese
 uñeseis
 uñesemos|uñésemos
 uñesen
 uñeses
+uñia|uñía
 uñiais|uñíais
 uñiamos|uñíamos
 uñian|uñían
 uñias|uñías
+uñid
 uñida
 uñidas
 uñido
 uñidos
 uñimos
+uñir
 uñira|uñirá
 uñiran|uñirán
 uñiras|uñirás
@@ -329874,8 +332727,10 @@ uñiriamos|uñiríamos
 uñirian|uñirían
 uñirias|uñirías
 uñirse
+uñis|uñís
 uñiste
 uñisteis
+vaca
 vacaba
 vacabais
 vacabamos|vacábamos
@@ -330070,6 +332925,8 @@ vacilo|vaciló
 vacio|vació
 vacio|vacío
 vacios|vacíos
+vaco
+vaco|vacó
 vacua
 vacuas
 vacuidad
@@ -330130,6 +332987,7 @@ vacuno|vacunó
 vacunos
 vacuo
 vacuos
+vade
 vadea
 vadeaba
 vadeabais
@@ -330197,7 +333055,9 @@ vadiana
 vadianas
 vadiano
 vadianos
+vado
 vados
+vaga
 vagaba
 vagabais
 vagabamos|vagábamos
@@ -330279,6 +333139,8 @@ vaginal
 vaginales
 vaginas
 vaginitis
+vago
+vago|vagó
 vagon|vagón
 vagones
 vagoneta
@@ -330347,6 +333209,7 @@ vaguida
 vaguidas
 vaguido
 vaguidos
+vaha
 vahaba
 vahabais
 vahabamos|vahábamos
@@ -330394,6 +333257,8 @@ vahasen
 vahases
 vahaste
 vahasteis
+vahe
+vahe|vahé
 vahea
 vaheaba
 vaheabais
@@ -330455,6 +333320,8 @@ vaheo|vaheó
 vahes
 vahido|vahído
 vahidos|vahídos
+vaho
+vaho|vahó
 vahos
 vaida|vaída
 vaidas|vaídas
@@ -330467,6 +333334,7 @@ vainicas
 vainilla
 vainillas
 vainiquera
+vais
 vaiven|vaivén
 vaivenear
 vaivenes
@@ -330488,6 +333356,7 @@ valdriais|valdríais
 valdriamos|valdríamos
 valdrian|valdrían
 valdrias|valdrías
+vale
 valed
 valedera
 valederas
@@ -330541,6 +333410,7 @@ valganse|válganse
 valgas
 valgase|válgase
 valgo
+vali|valí
 valia|valía
 valiais|valíais
 valiamos|valíamos
@@ -330834,6 +333704,7 @@ valoro
 valoro|valoró
 valquiria
 valquirias
+vals
 valsa
 valsaba
 valsabais
@@ -330959,6 +333830,7 @@ vampiresas
 vampirismo
 vampiro
 vampiros
+vana
 vanadio
 vanagloria
 vanaglorie
@@ -331047,6 +333919,7 @@ vanidoso
 vanidosos
 vaniloquio
 vanistorio
+vano
 vanos
 vapor
 vapora
@@ -331317,6 +334190,7 @@ vaqueros
 vaques
 vaqueta
 vaquetas
+vara
 varaba
 varabais
 varabamos|varábamos
@@ -331376,6 +334250,8 @@ varaste
 varasteis
 varazo
 varazos
+vare
+vare|varé
 varea
 vareaba
 vareabais
@@ -331581,6 +334457,8 @@ varitas
 varitero
 variteros
 variz
+varo
+varo|varó
 varon|varón
 varones
 varonil
@@ -331601,6 +334479,7 @@ varraqueo|varraqueó
 varraquera
 varsoviana
 varsoviano
+vasa
 vasalla
 vasallaje
 vasallajes
@@ -331638,6 +334517,7 @@ vasera
 vaseras
 vasija
 vasijas
+vaso
 vasos
 vasta
 vastago|vástago
@@ -331647,6 +334527,7 @@ vastedad
 vastedades
 vasto
 vastos
+vate
 vater|váter
 vateres|váteres
 vates
@@ -331679,6 +334560,7 @@ vaticino
 vaticino|vaticinó
 vatio
 vatios
+vaya
 vayais|vayáis
 vayamonos|vayámonos
 vayamos
@@ -331689,8 +334571,12 @@ vayase|váyase
 veais|veáis
 veamonos|veámonos
 veamos
+vean
 veanse|véanse
+veas
 vease|véase
+vece
+vece|vecé
 veceis|vecéis
 vecemos
 vecen
@@ -331714,6 +334600,7 @@ vecinos
 vector
 vectores
 vectorial
+veda
 vedaba
 vedabais
 vedabamos|vedábamos
@@ -331762,6 +334649,8 @@ vedasen
 vedases
 vedaste
 vedasteis
+vede
+vede|vedé
 vedegambre
 vedeis|vedéis
 vedeja
@@ -331773,10 +334662,14 @@ vedete
 vedetes
 vedija
 vedijas
+vedo
+vedo|vedó
 veedor
 veedora
 veedoras
 veedores
+veer
+vega
 vegana
 veganas
 veganismo
@@ -331845,6 +334738,7 @@ vehementes
 vehicular
 vehiculo|vehículo
 vehiculos|vehículos
+veia|veía
 veiais|veíais
 veiamos|veíamos
 veian|veían
@@ -331873,6 +334767,8 @@ veintiuna
 veintiunas
 veintiuno
 veintiunos
+veis
+veja
 vejaba
 vejabais
 vejabamos|vejábamos
@@ -331932,6 +334828,8 @@ vejatoria
 vejatorias
 vejatorio
 vejatorios
+veje
+veje|vejé
 vejecer
 vejeces
 vejeis|vejéis
@@ -331956,6 +334854,9 @@ vejigosa
 vejigosas
 vejigoso
 vejigosos
+vejo
+vejo|vejó
+vela
 velaba
 velabais
 velabamos|velábamos
@@ -332043,6 +334944,8 @@ velatorio
 velatorios
 velcro
 velcros
+vele
+vele|velé
 veleidad
 veleidades
 veleidosa
@@ -332185,6 +335088,8 @@ velludo
 velludos
 velmeces
 velmez
+velo
+velo|veló
 veloces
 velocidad
 velocipedo|velocípedo
@@ -332206,6 +335111,7 @@ velos
 veloz
 velozmente
 vemos
+vena
 venablo
 venablos
 venadero
@@ -332909,6 +335815,9 @@ venzamos
 venzan
 venzas
 venzo
+veos
+vera
+vera|verá
 veraces
 veracidad
 veran|verán
@@ -333284,6 +336193,7 @@ verdusca
 verduscas
 verdusco
 verduscos
+vere|veré
 vereda
 veredas
 veredero
@@ -333450,6 +336360,7 @@ vernaculos|vernáculos
 vernal
 vernales
 vernos
+vero
 veronal
 veronales
 veronense
@@ -333803,6 +336714,7 @@ vestuario
 vestuarios
 vestugo
 vestugos
+veta
 vetaba
 vetabais
 vetabamos|vetábamos
@@ -333850,6 +336762,8 @@ vetasen
 vetases
 vetaste
 vetasteis
+vete
+vete|veté
 vetea
 veteaba
 veteabais
@@ -333913,6 +336827,8 @@ veteranas
 veterano
 veteranos
 vetes
+veto
+veto|vetó
 vetos
 vetusta
 vetustas
@@ -333920,6 +336836,7 @@ vetusteces
 vetustez
 vetusto
 vetustos
+veza
 vezaba
 vezabais
 vezabamos|vezábamos
@@ -333967,6 +336884,8 @@ vezasen
 vezases
 vezaste
 vezasteis
+vezo
+vezo|vezó
 viabilidad
 viable
 viables
@@ -334043,6 +336962,7 @@ viajeros
 viajes
 viajo
 viajo|viajó
+vial
 viales
 vialidad
 vialidades
@@ -334054,6 +336974,7 @@ viaria
 viarias
 viario
 viarios
+vias|vías
 viatica
 viaticaba
 viaticaban
@@ -334323,6 +337244,7 @@ victorioso
 victos
 vicuña
 vicuñas
+vida
 vidarra
 vidarras
 vidas
@@ -334455,6 +337377,7 @@ viesemos|viésemos
 viesen
 vieses
 vietnamita
+viga
 vigas
 vigencia
 vigencias
@@ -334690,6 +337613,7 @@ villazgos
 villorrio
 villorrios
 vilmente
+vilo
 vilorda
 vilordas
 vilordo
@@ -334835,6 +337759,7 @@ vindique|vindiqué
 vindiqueis|vindiquéis
 vindiquen
 vindiques
+vine
 vinica|vínica
 vinicas|vínicas
 vinico|vínico
@@ -334870,6 +337795,7 @@ vinilos
 vinimos
 viniste
 vinisteis
+vino
 vinolenta
 vinolentas
 vinolento
@@ -334994,6 +337920,7 @@ viperina
 viperinas
 viperino
 viperinos
+vira
 viraba
 virabais
 virabamos|virábamos
@@ -335053,6 +337980,8 @@ viraste
 virasteis
 virazon|virazón
 virazones
+vire
+vire|viré
 vireis|viréis
 viremos
 viren
@@ -335106,6 +338035,8 @@ virilizase
 virilizo
 virilizo|virilizó
 virilmente
+viro
+viro|viró
 virola
 virolas
 virolenta
@@ -335142,6 +338073,7 @@ virulentos
 virus
 viruta
 virutas
+visa
 visaba
 visabais
 visabamos|visábamos
@@ -335204,6 +338136,8 @@ viscosas
 viscosidad
 viscoso
 viscosos
+vise
+vise|visé
 visea
 viseaba
 viseabais
@@ -335397,6 +338331,8 @@ vislumbren
 vislumbres
 vislumbro
 vislumbro|vislumbró
+viso
+viso|visó
 visontina
 visontinas
 visontino
@@ -335461,6 +338397,7 @@ visualizo
 visualizo|visualizó
 visura
 visuras
+vita
 vitaba
 vitabais
 vitabamos|vitábamos
@@ -335526,6 +338463,8 @@ vitasen
 vitases
 vitaste
 vitasteis
+vite
+vite|vité
 viteis|vitéis
 vitela
 vitelas
@@ -335541,6 +338480,8 @@ vites
 viticola|vitícola
 viticolas|vitícolas
 viticultor
+vito
+vito|vitó
 vitola
 vitolas
 vitor|vítor
@@ -335666,6 +338607,7 @@ viudedades
 viudez
 viudo
 viudos
+viva
 vivac
 vivaces
 vivacidad
@@ -335712,6 +338654,7 @@ vivarios
 vivas
 vivaz
 vivazmente
+vive
 viven
 vivencia
 vivencias
@@ -335725,6 +338668,7 @@ viverridos|vivérridos
 vives
 viveza
 vivezas
+vivi|viví
 vivia|vivía
 viviais|vivíais
 viviamos|vivíamos
@@ -335818,6 +338762,7 @@ vivista
 vivistas
 viviste
 vivisteis
+vivo
 vivos
 vizcaina|vizcaína
 vizcainas|vizcaínas
@@ -335827,6 +338772,7 @@ vizcondado
 vizconde
 vizcondes
 vizcondesa
+viña
 viñador
 viñadores
 viñas
@@ -336143,6 +339089,7 @@ volcases
 volcaste
 volcasteis
 volco|volcó
+vole|volé
 volea
 voleaba
 voleabais
@@ -336260,6 +339207,7 @@ volitivo
 volitivos
 volito
 volito|volitó
+volo|voló
 volque|volqué
 volquea
 volqueaba
@@ -336306,6 +339254,7 @@ volqueo|volqueó
 volquete
 volquetero
 volquetes
+volt
 voltaico
 voltaicos
 voltaje
@@ -336604,6 +339553,7 @@ voseo
 voseo|voseó
 vosotras
 vosotros
+vota
 votaba
 votabais
 votabamos|votábamos
@@ -336659,10 +339609,14 @@ votasen
 votases
 votaste
 votasteis
+vote
+vote|voté
 voteis|votéis
 votemos
 voten
 votes
+voto
+voto|votó
 votos
 vozarron|vozarrón
 vozarrones
@@ -336721,6 +339675,8 @@ voznen
 voznes
 vozno
 vozno|voznó
+vtas
+vudu|vudú
 vudues|vudúes
 vudus|vudús
 vuecencia
@@ -336855,11 +339811,14 @@ vustedes
 wagneriana
 wagneriano
 waterpolo
+watt
 watts
 weber
 webers
+webs
 whisky
 whiskys
+wifi
 wifis
 wolframio
 xenofobia
@@ -336881,6 +339840,7 @@ xerografie|xerografié
 xerografie|xerografíe
 xerografio|xerografió
 xerografio|xerografío
+xies|xíes
 xifoidea
 xifoideas
 xifoideo
@@ -336892,7 +339852,9 @@ xilofono|xilófono
 xilofonos|xilófonos
 xilotila
 xilotilas
+yaca
 yacas
+yace
 yaced
 yacedor
 yacedores
@@ -336915,6 +339877,7 @@ yacerian|yacerían
 yacerias|yacerías
 yacerse
 yaces
+yaci|yací
 yacia|yacía
 yaciais|yacíais
 yaciamos|yacíamos
@@ -336955,15 +339918,19 @@ yaciste
 yacisteis
 yacusi
 yacusis
+yaga
 yagais|yagáis
 yagan
 yagas
+yago
 yagua
 yaguar
 yaguares
 yaguas
+yaks
 yambo
 yambos
+yang
 yanqui
 yanquis
 yanta
@@ -336971,8 +339938,11 @@ yantar
 yantas
 yarda
 yardas
+yate
 yates
+yaya
 yayas
+yayo
 yayos
 yazca
 yazcais|yazcáis
@@ -336986,6 +339956,7 @@ yazgamos
 yazgan
 yazgas
 yazgo
+yebo
 yebos
 yedra
 yedras
@@ -336999,6 +339970,7 @@ yeguarizos
 yeguas
 yelmo
 yelmos
+yema
 yemas
 yemeni|yemení
 yemenies|yemeníes
@@ -337086,6 +340058,7 @@ yermo|yermó
 yermos
 yerno
 yernos
+yero
 yeros
 yerra
 yerran
@@ -337111,6 +340084,7 @@ yeseria|yesería
 yeserias|yeserías
 yesero
 yeseros
+yeso
 yesos
 yesosa
 yesosas
@@ -337137,6 +340111,7 @@ yodada
 yodadas
 yodado
 yodados
+yodo
 yodoformo
 yodoformos
 yodos
@@ -337190,19 +340165,24 @@ yoduro|yoduró
 yogar
 yogur
 yogures
+yola
 yolas
 yoqueis
 yoquey|yóquey
+york
 yoruba
 yubarta
 yubartas
+yuca
 yucas
 yucateca
 yucatecas
 yucateco
 yucatecos
+yudo
 yugada
 yugadas
+yugo
 yugos
 yugoslava
 yugoslavas
@@ -337272,6 +340252,8 @@ yusera
 yuseras
 yusero
 yuseros
+yuso
+yute
 yutes
 yutoazteca
 yutonahua
@@ -337540,6 +340522,7 @@ zaceen
 zacees
 zaceo
 zaceo|zaceó
+zafa
 zafaba
 zafabais
 zafabamos|zafábamos
@@ -337594,6 +340577,8 @@ zafasen
 zafases
 zafaste
 zafasteis
+zafe
+zafe|zafé
 zafeis|zaféis
 zafemos
 zafen
@@ -337607,6 +340592,9 @@ zafio
 zafios
 zafiro
 zafiros
+zafo
+zafo|zafó
+zaga
 zagal
 zagala
 zagalas
@@ -338465,6 +341453,7 @@ zanqueo
 zanqueo|zanqueó
 zanquivana
 zanquivano
+zapa
 zapaba
 zapabais
 zapabamos|zapábamos
@@ -338581,6 +341570,8 @@ zapatuda
 zapatudas
 zapatudo
 zapatudos
+zape
+zape|zapé
 zapea
 zapeaba
 zapeabais
@@ -338640,6 +341631,8 @@ zapen
 zapeo
 zapeo|zapeó
 zapes
+zapo
+zapo|zapó
 zapote
 zapoteca
 zapotecas
@@ -339074,12 +342067,15 @@ zarzuelas
 zarzuelera
 zarzuelero
 zascandil
+zata
 zatara
 zataras
 zatas
 zatico
 zaticos
+zaya
 zayas
+zeda
 zedas
 zelote
 zelotes
@@ -339088,6 +342084,7 @@ zendas
 zendo
 zendos
 zenit
+zeta
 zetas
 zeugma
 zeugmas
@@ -339110,10 +342107,12 @@ zigzaguees
 zigzagueo
 zigzagueo|zigzagueó
 zigzagues
+zinc
 zipizape
 zipizapes
 ziszas|ziszás
 ziszases
+zoca
 zocalo|zócalo
 zocalos|zócalos
 zocas
@@ -339161,6 +342160,7 @@ zocateo
 zocateo|zocateó
 zocato
 zocatos
+zoco
 zocos
 zodiacal
 zodiacales
@@ -339216,6 +342216,7 @@ zolocha
 zolochas
 zolocho
 zolochos
+zoma
 zomas
 zombi
 zombis
@@ -339223,6 +342224,7 @@ zompa
 zompas
 zompo
 zompos
+zona
 zonal
 zonales
 zonas
@@ -339277,10 +342279,12 @@ zoomorfas
 zoomorfo
 zoomorfos
 zoonosis
+zoos
 zoospora
 zoosporas
 zootecnia
 zootecnias
+zopa
 zopas
 zopenca
 zopencas
@@ -339293,6 +342297,7 @@ zopilotes
 zopisa
 zopisas
 zopitas
+zopo
 zopos
 zoqueta
 zoquetas
@@ -339384,6 +342389,7 @@ zorzaleño
 zorzaleños
 zoster|zóster
 zosteres|zósteres
+zote
 zotes
 zozobra
 zozobraba
@@ -339433,6 +342439,7 @@ zuavo
 zuavos
 zubia
 zubias
+zuda
 zudas
 zueca
 zuecas
@@ -339565,6 +342572,7 @@ zullen
 zulles
 zullo
 zullo|zulló
+zulu|zulú
 zulues|zulúes
 zulus|zulús
 zumaca
@@ -339690,11 +342698,13 @@ zumbon|zumbón
 zumbona
 zumbonas
 zumbones
+zumo
 zumos
 zumosa
 zumosas
 zumoso
 zumosos
+zums
 zuncha
 zunchaba
 zunchabais
@@ -339743,6 +342753,7 @@ zunches
 zuncho
 zuncho|zunchó
 zunchos
+zura
 zurana
 zuranas
 zurano
@@ -339914,6 +342925,7 @@ zurito
 zuritos
 zuriza
 zurizas
+zuro
 zuros
 zurra
 zurraba
@@ -340128,10 +343140,12 @@ zutanas
 zutano
 zutanos
 zuzar
+zuña
 zuñais|zuñáis
 zuñamos
 zuñan
 zuñas
+zuñe
 zuñen
 zuñendo
 zuñendose|zuñéndose
@@ -340152,6 +343166,7 @@ zuñeseis
 zuñesemos|zuñésemos
 zuñesen
 zuñeses
+zuñi|zuñí
 zuñia|zuñía
 zuñiais|zuñíais
 zuñiamos|zuñíamos
@@ -340179,6 +343194,9 @@ zuñirse
 zuñis|zuñís
 zuñiste
 zuñisteis
+zuño
+zuño|zuñó
+ñame
 ñames
 ñandu|ñandú
 ñandubais|ñandubáis
@@ -340187,8 +343205,10 @@ zuñisteis
 ñandus|ñandús
 ñaque
 ñaques
+ñoña
 ñoñas
 ñoñeces
 ñoñez
+ñoño
 ñoños
 ñublar`;

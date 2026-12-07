@@ -13,6 +13,8 @@
     <nav class="pestanas" role="tablist">
       <button class="pestana activa" data-vista="letras" role="tab">La palabra más larga</button>
       <button class="pestana" data-vista="cifras" role="tab">La cifra exacta</button>
+      <!-- Duelos ocultos de momento (ver README). Para activarlos, descomenta esta línea:
+      <button class="pestana" data-vista="duelos" role="tab">Duelos</button> -->
     </nav>
   </header>
 
@@ -107,6 +109,64 @@
 
       <div class="panel oculto" id="cifras-resultado"></div>
     </section>
+
+    <!-- ============ DUELOS ============ -->
+    <section id="vista-duelos" class="vista">
+      <div class="barra-config">
+        <div class="ajustes">
+          <label>Tiempo
+            <select id="duelos-tiempo">
+              <option value="20">20 s</option>
+              <option value="30" selected>30 s (TV)</option>
+              <option value="45">45 s</option>
+              <option value="60">60 s</option>
+              <option value="0">Sin límite</option>
+            </select>
+          </label>
+          <label>Dificultad
+            <select id="duelos-dificultad">
+              <option value="facil">Fácil</option>
+              <option value="normal" selected>Normal</option>
+              <option value="dificil">Difícil</option>
+            </select>
+          </label>
+        </div>
+        <div class="marcador" id="duelos-marcador"></div>
+      </div>
+
+      <div class="panel" id="duelos-seleccion">
+        <p class="pregunta">Elige un duelo</p>
+        <div class="tarjetas-duelo">
+          <button class="tarjeta" data-duelo="doble">
+            <b>Doble palabra</b>
+            <span>10 letras, dos palabras que las usan todas.</span>
+          </button>
+          <button class="tarjeta" data-duelo="calculo">
+            <b>Cálculo</b>
+            <span>Una cadena de operaciones para resolver de cabeza.</span>
+          </button>
+          <button class="tarjeta" data-duelo="sprint">
+            <b>Sprint numérico</b>
+            <span>Llega al número exacto con pocos números, sin calculadora.</span>
+          </button>
+        </div>
+        <p class="pista">Próximamente: duelos con definiciones (3 en 1, Doble sentido, 2 para 2).</p>
+      </div>
+
+      <div class="panel oculto" id="duelos-juego">
+        <div class="reloj"><div class="reloj-barra" id="duelos-reloj-barra"></div><span id="duelos-reloj-num"></span></div>
+        <h2 class="titulo-duelo" id="duelos-titulo"></h2>
+        <p class="descripcion-duelo" id="duelos-descripcion"></p>
+        <div id="duelos-enunciado"></div>
+        <form id="duelos-form" class="entrada" autocomplete="off">
+          <div class="caja-input"><input id="duelos-input" type="text" spellcheck="false" autocapitalize="off"></div>
+          <button type="submit">Responder</button>
+        </form>
+        <p class="aviso" id="duelos-aviso"></p>
+      </div>
+
+      <div class="panel oculto" id="duelos-resultado"></div>
+    </section>
   </main>
 
   <footer>
@@ -119,5 +179,7 @@
   <script src="js/comun.js"></script>
   <script src="js/letras.js"></script>
   <script src="js/cifras.js"></script>
+  <script src="data/comunes.js"></script>
+  <script src="js/duelos.js"></script>
 </body>
 </html>

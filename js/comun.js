@@ -59,7 +59,7 @@
   }
 
   /** Marcador de sesión guardado en localStorage. */
-  function marcador(clave, elemento) {
+  function marcador(clave, elemento, etiquetaOptimas = "Óptimas") {
     const k = "qm-marcador-" + clave;
     let datos;
     try { datos = JSON.parse(localStorage.getItem(k)) || null; } catch (e) { datos = null; }
@@ -67,7 +67,7 @@
     function pintar() {
       elemento.innerHTML =
         `Jugadas: <b>${datos.jugadas}</b> · Puntos: <b>${datos.puntos}</b> · ` +
-        `Óptimas: <b>${datos.maximos}</b>`;
+        `${etiquetaOptimas}: <b>${datos.maximos}</b>`;
     }
     pintar();
     return {

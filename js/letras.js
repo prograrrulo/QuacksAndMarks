@@ -83,7 +83,7 @@
     const cuenta = contar(letras);
     const res = [];
     for (const p of listaPalabras) {
-      if (p.length <= letras.length && cabe(p, cuenta)) res.push(p);
+      if (p.length >= 5 && p.length <= letras.length && cabe(p, cuenta)) res.push(p);
     }
     res.sort((a, b) => b.length - a.length || a.localeCompare(b, "es"));
     return res;
