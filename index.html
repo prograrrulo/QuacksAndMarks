@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuacksAndMarks · Entrena Cifras y Letras</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <h1>Quacks<span>&amp;</span>Marks</h1>
+    <p class="sub">Entrena las pruebas de cifras y letras (reglas RTVE 2024)</p>
+    <nav class="pestanas" role="tablist">
+      <button class="pestana activa" data-vista="letras" role="tab">La palabra más larga</button>
+      <button class="pestana" data-vista="cifras" role="tab">La cifra exacta</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ LETRAS ============ -->
+    <section id="vista-letras" class="vista activa">
+      <div class="barra-config">
+        <label>Tiempo
+          <select id="letras-tiempo">
+            <option value="30" selected>30 s (TV)</option>
+            <option value="45">45 s</option>
+            <option value="60">60 s</option>
+            <option value="90">90 s</option>
+            <option value="0">Sin límite</option>
+          </select>
+        </label>
+        <div class="marcador" id="letras-marcador"></div>
+      </div>
+
+      <div class="panel centrado" id="letras-eleccion">
+        <p class="pregunta">¿Cuántas vocales quieres en la tirada de 10 letras?</p>
+        <div class="botones-vocales">
+          <button data-vocales="3"><b>3</b><small>vocales</small></button>
+          <button data-vocales="4"><b>4</b><small>vocales</small></button>
+          <button data-vocales="5"><b>5</b><small>vocales</small></button>
+          <button data-vocales="6"><b>6</b><small>vocales</small></button>
+          <button data-vocales="azar" class="secundario"><b>?</b><small>al azar</small></button>
+        </div>
+        <p class="pista">Atajo: pulsa <kbd>3</kbd>–<kbd>6</kbd> en el teclado.</p>
+      </div>
+
+      <div class="panel oculto" id="letras-juego">
+        <div class="reloj"><div class="reloj-barra" id="letras-reloj-barra"></div><span id="letras-reloj-num"></span></div>
+        <div class="fichas" id="letras-fichas"></div>
+        <form id="letras-form" class="entrada" autocomplete="off">
+          <div class="caja-input">
+            <input id="letras-input" type="text" placeholder="Escribe tu palabra…" spellcheck="false" autocapitalize="off">
+            <span class="contador" id="letras-contador">0</span>
+          </div>
+          <button type="button" id="letras-borrar" class="secundario" title="Borrar la última letra">⌫</button>
+          <button type="submit">Dar palabra</button>
+        </form>
+        <p class="aviso" id="letras-aviso"></p>
+      </div>
+
+      <div class="panel oculto" id="letras-resultado"></div>
+    </section>
+
+    <!-- ============ CIFRAS ============ -->
+    <section id="vista-cifras" class="vista">
+      <div class="barra-config">
+        <label>Tiempo
+          <select id="cifras-tiempo">
+            <option value="30">30 s</option>
+            <option value="40" selected>40 s (TV)</option>
+            <option value="45">45 s</option>
+            <option value="60">60 s</option>
+            <option value="90">90 s</option>
+            <option value="0">Sin límite</option>
+          </select>
+        </label>
+        <div class="marcador" id="cifras-marcador"></div>
+      </div>
+
+      <div class="panel" id="cifras-inicio">
+        <p class="pregunta">Seis números y un objetivo de tres cifras. Suma, resta, multiplica y divide para llegar lo más cerca posible.</p>
+        <button id="cifras-empezar" class="grande">Nueva tirada</button>
+        <p class="pista">Cuenta tu número final o, si no usas todos, el más cercano de los que te queden sin usar.<br>
+          Atajos: <kbd>+</kbd> <kbd>-</kbd> <kbd>*</kbd> <kbd>/</kbd> operar · <kbd>Retroceso</kbd> deshacer · <kbd>Esc</kbd> cancelar · <kbd>Enter</kbd> nueva tirada</p>
+      </div>
+
+      <div class="panel oculto" id="cifras-juego">
+        <div class="reloj"><div class="reloj-barra" id="cifras-reloj-barra"></div><span id="cifras-reloj-num"></span></div>
+        <div class="objetivo" id="cifras-objetivo"></div>
+        <div class="fichas numeros" id="cifras-fichas"></div>
+        <div class="operadores">
+          <button data-op="+">+</button>
+          <button data-op="-">−</button>
+          <button data-op="*">×</button>
+          <button data-op="/">÷</button>
+        </div>
+        <div class="linea-op" id="cifras-linea"></div>
+        <div class="estado-actual" id="cifras-actual"></div>
+        <ol class="pasos" id="cifras-pasos"></ol>
+        <div class="acciones">
+          <button id="cifras-deshacer" class="secundario">Deshacer</button>
+          <button id="cifras-reiniciar" class="secundario">Reiniciar</button>
+          <button id="cifras-terminar">Terminar</button>
+        </div>
+        <p class="aviso" id="cifras-aviso"></p>
+      </div>
+
+      <div class="panel oculto" id="cifras-resultado"></div>
+    </section>
+  </main>
+
+  <footer>
+    Proyecto de práctica sin relación con RTVE. Diccionario: es_ES de
+    <a href="https://github.com/sbosio/rla-es" target="_blank" rel="noopener">RLA-ES</a>
+    (aproximación al DLE: puede aceptar o rechazar alguna palabra que el programa no).
+  </footer>
+
+  <script src="data/palabras.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/letras.js"></script>
+  <script src="js/cifras.js"></script>
+</body>
+</html>
