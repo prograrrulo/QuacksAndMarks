@@ -1,11 +1,11 @@
-"""Genera data/palabras.js a partir del diccionario Hunspell es_ES (proyecto RLA-ES / LibreOffice).
+"""Genera data/es/palabras.js a partir del diccionario Hunspell es_ES (proyecto RLA-ES / LibreOffice).
 
 Uso:
-    python tools/generar_diccionario.py es_ES.aff es_ES.dic data/palabras.js [es_50k.txt data/comunes.js]
+    python tools/generar_diccionario.py es_ES.aff es_ES.dic data/es/palabras.js [es_50k.txt data/es/comunes.js]
 
 Opcionalmente, con una lista de frecuencias (FrequencyWords, CC-BY-SA 4.0:
 https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt)
-genera también data/comunes.js: las palabras más usadas que están en el diccionario,
+genera también data/es/comunes.js: las palabras más usadas que están en el diccionario,
 ordenadas de más a menos frecuente. Se usan para los duelos y, más adelante, para los rivales.
 
 Descarga de los ficheros fuente:

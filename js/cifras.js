@@ -7,7 +7,7 @@
  */
 (function () {
   "use strict";
-  const { $, aleatorioEntero, barajar, temporizador, marcador } = window.QM;
+  const { t, $, aleatorioEntero, barajar, temporizador, marcador } = window.QM;
 
   const BOLSA = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 25, 50, 75, 100];
   const SIMBOLO = { "+": "+", "-": "−", "*": "×", "/": "÷" };
@@ -154,13 +154,13 @@
     });
     el.operadores.forEach((b) => b.classList.toggle("seleccionada", b.dataset.op === estado.op));
     const a = estado.selA !== null ? estado.fichas[estado.selA].valor : "";
-    el.linea.textContent = a === "" ? "Elige un número" : `${a} ${estado.op ? SIMBOLO[estado.op] : ""} …`;
+    el.linea.textContent = a === "" ? t("eligeNumero") : `${a} ${estado.op ? SIMBOLO[estado.op] : ""} …`;
     el.pasos.innerHTML = estado.pasos.map((p) => `<li>${textoPaso(p)}</li>`).join("");
     el.deshacer.disabled = estado.pasos.length === 0;
     const v = valorJugador();
     const d = Math.abs(v - estado.objetivo);
-    el.actual.innerHTML = `Ahora cuenta: <b>${v}</b> <span class="${d === 0 ? "exacto" : ""}">` +
-      `${d === 0 ? "¡exacto!" : "a " + d}</span>`;
+    el.actual.innerHTML = `${t("ahoraCuenta")} <b>${v}</b> <span class="${d === 0 ? "exacto" : ""}">` +
+      `${d === 0 ? t("exactoMin") : t("aDistancia", d)}</span>`;
   }
 
   function pulsarFicha(id) {
@@ -175,8 +175,7 @@
     const fa = estado.fichas[estado.selA], fb = estado.fichas[id];
     const r = operar(fa.valor, estado.op, fb.valor);
     if (r === null) {
-      el.aviso.textContent = estado.op === "/" ? "La división tiene que ser exacta." :
-        "El resultado tiene que ser un número positivo.";
+      el.aviso.textContent = estado.op === "/" ? t("divisionExacta") : t("resultadoPositivo");
       return;
     }
     fa.usada = fb.usada = true;
@@ -192,7 +191,7 @@
   function elegirOperador(op) {
     if (!jugando) return;
     if (estado.selA === null) {
-      el.aviso.textContent = "Primero elige un número.";
+      el.aviso.textContent = t("primeroNumero");
       return;
     }
     estado.op = estado.op === op ? null : op;
@@ -241,7 +240,7 @@
     if (!jugando) return;
     jugando = false;
     reloj && reloj.parar();
-    el.num.textContent = porTiempo ? "¡Tiempo!" : "Fin";
+    el.num.textContent = porTiempo ? t("tiempoAgotado") : t("fin");
     el.terminarBtn.disabled = true;
 
     const sol = resolver(estado.numeros, estado.objetivo);
@@ -251,38 +250,38 @@
     let puntos = 0, titulo, clase = "mal";
     if (tuDif === 0) {
       puntos = 10; clase = "ok";
-      titulo = "¡Exacto! " + estado.objetivo;
+      titulo = t("exacto", estado.objetivo);
     } else if (tuDif === sol.diferencia) {
       puntos = 7; clase = "ok";
-      titulo = `${tuyo}: a ${tuDif}. ¡Es lo más cerca que se puede llegar!`;
+      titulo = t("loMasCerca", tuyo, tuDif);
     } else {
-      titulo = (porTiempo ? "¡Tiempo! " : "") + `Te has quedado en ${tuyo}, a ${tuDif} del objetivo.`;
+      titulo = (porTiempo ? t("tiempoAgotado") + " " : "") + t("teHasQuedado", tuyo, tuDif);
     }
     puntuacion.sumar(puntos, tuDif === sol.diferencia);
 
     const tusPasos = estado.pasos.length
-      ? `<h3>Tus operaciones</h3><div class="solucion">${estado.pasos.map(textoPaso).join("<br>")}</div>` : "";
+      ? `<h3>${t("tusOperaciones")}</h3><div class="solucion">${estado.pasos.map(textoPaso).join("<br>")}</div>` : "";
     const cabeceraSol = sol.diferencia === 0
-      ? `Solución exacta (${sol.pasos.length} operaciones)`
-      : `No se puede llegar exacto. Lo más cerca: ${sol.valor} (a ${sol.diferencia})`;
-    const pasosSol = sol.pasos.length ? sol.pasos.map(textoPaso).join("<br>") : `${sol.valor} (ya estaba entre los números)`;
+      ? t("solucionExacta", sol.pasos.length)
+      : t("noExacto", sol.valor, sol.diferencia);
+    const pasosSol = sol.pasos.length ? sol.pasos.map(textoPaso).join("<br>") : t("yaEstaba", sol.valor);
 
     el.resultado.innerHTML = `
       <div class="res-cabecera">
-        <div class="res-nota ${clase}"><b>${puntos}</b><span>puntos</span></div>
+        <div class="res-nota ${clase}"><b>${puntos}</b><span>${t("puntosMin")}</span></div>
         <div>
           <h2 class="res-titulo ${clase}">${titulo}</h2>
-          <p class="res-puntos">Objetivo: <b>${estado.objetivo}</b></p>
+          <p class="res-puntos">${t("objetivo")} <b>${estado.objetivo}</b></p>
         </div>
       </div>
       <div class="columnas">
-        <div class="mejores">${tusPasos || "<h3>Tus operaciones</h3><p>No has hecho ninguna operación.</p>"}</div>
+        <div class="mejores">${tusPasos || `<h3>${t("tusOperaciones")}</h3><p>${t("ningunaOperacion")}</p>`}</div>
         <div class="mejores">
           <h3>${cabeceraSol}</h3>
           <div class="solucion">${pasosSol}</div>
         </div>
       </div>
-      <div class="fila-botones"><button data-accion="otra">Otra tirada <kbd>Enter</kbd></button></div>`;
+      <div class="fila-botones"><button data-accion="otra">${t("otraTirada")} <kbd>Enter</kbd></button></div>`;
     el.resultado.classList.remove("oculto");
     const otra = el.resultado.querySelector('[data-accion="otra"]');
     otra.addEventListener("click", empezar);

@@ -2,6 +2,9 @@
 (function () {
   "use strict";
 
+  const { t, traducirPagina } = window.QM_IDIOMA;
+  traducirPagina();
+
   const $ = (sel) => document.querySelector(sel);
 
   function aleatorioEntero(min, max) {
@@ -36,7 +39,7 @@
     barra.classList.remove("urgente");
     if (!segundos) {
       barra.style.transform = "scaleX(1)";
-      numero.textContent = "Sin límite";
+      numero.textContent = t("sinLimite");
       return { parar() {} };
     }
     const fin = performance.now() + segundos * 1000;
@@ -45,7 +48,7 @@
       if (!activo) return;
       const resta = Math.max(0, fin - ahora);
       barra.style.transform = `scaleX(${resta / (segundos * 1000)})`;
-      numero.textContent = Math.ceil(resta / 1000) + " s";
+      numero.textContent = t("seg", Math.ceil(resta / 1000));
       barra.classList.toggle("urgente", resta < 5000);
       if (resta <= 0) {
         activo = false;
@@ -59,15 +62,15 @@
   }
 
   /** Marcador de sesión guardado en localStorage. */
-  function marcador(clave, elemento, etiquetaOptimas = "Óptimas") {
+  function marcador(clave, elemento, etiquetaOptimas = "optimas") {
     const k = "qm-marcador-" + clave;
     let datos;
     try { datos = JSON.parse(localStorage.getItem(k)) || null; } catch (e) { datos = null; }
     datos = datos || { jugadas: 0, puntos: 0, maximos: 0 };
     function pintar() {
       elemento.innerHTML =
-        `Jugadas: <b>${datos.jugadas}</b> · Puntos: <b>${datos.puntos}</b> · ` +
-        `${etiquetaOptimas}: <b>${datos.maximos}</b>`;
+        `${t("jugadas")}: <b>${datos.jugadas}</b> · ${t("puntos")}: <b>${datos.puntos}</b> · ` +
+        `${t(etiquetaOptimas)}: <b>${datos.maximos}</b>`;
     }
     pintar();
     return {
@@ -90,5 +93,5 @@
     });
   });
 
-  window.QM = { $, aleatorioEntero, elegirPonderado, barajar, temporizador, marcador };
+  window.QM = { t, idioma: window.QM_IDIOMA, $, aleatorioEntero, elegirPonderado, barajar, temporizador, marcador };
 })();

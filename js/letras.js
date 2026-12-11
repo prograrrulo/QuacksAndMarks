@@ -6,19 +6,15 @@
  */
 (function () {
   "use strict";
-  const { $, barajar, temporizador, marcador } = window.QM;
+  const { t, idioma, $, barajar, temporizador, marcador } = window.QM;
 
   const NUM_LETRAS = 10;
-  // Frecuencia de cada letra en textos en castellano (%).
-  const FRECUENCIA = {
-    a: 12.53, e: 13.68, i: 6.25, o: 8.68, u: 3.93,
-    s: 7.98, r: 6.87, n: 6.71, d: 5.86, l: 4.97, c: 4.68, t: 4.63, m: 3.15, p: 2.51, b: 1.42,
-    g: 1.01, v: 0.90, y: 0.90, q: 0.88, h: 0.70, f: 0.69, z: 0.52, j: 0.44, "ñ": 0.31, x: 0.22,
-    k: 0.02, w: 0.01,
-  };
+  // Frecuencia de cada letra (%) en el idioma elegido (ver js/idioma.js).
+  const FRECUENCIA = idioma.config.frecuencia;
+  const PROPIA = idioma.config.letraPropia; // ñ o ç: no se le quita la tilde/cedilla al normalizar
   const VOCALES = { a: 1, e: 1, i: 1, o: 1, u: 1 };
   // Fichas por bolsa: con 400 fichas cada letra aparece en proporción a su frecuencia
-  // (K y W quedan con 0 fichas, igual que su presencia real en el diccionario: casi nula).
+  // (las letras casi inexistentes, como K y W, quedan con 0 fichas).
   const FICHAS_POR_BOLSA = 400;
 
   function crearBolsa(esVocal) {
@@ -37,10 +33,10 @@
   let listaPalabras = null; // array de normalizadas
 
   function cargarDiccionario() {
-    if (diccionario) return;
+    if (diccionario || !window.PALABRAS_RAW) return; // aún no ha llegado el fichero del diccionario
     diccionario = new Map();
     listaPalabras = [];
-    const lineas = (window.PALABRAS_RAW || "").split("\n");
+    const lineas = window.PALABRAS_RAW.split("\n");
     for (const linea of lineas) {
       if (!linea) continue;
       const barra = linea.indexOf("|");
@@ -55,11 +51,11 @@
   function normalizar(texto) {
     return texto
       .toLowerCase()
-      .replace(/ñ/g, "\u0000")
+      .split(PROPIA).join("\u0000")
       .normalize("NFD")
       .replace(/[̀-ͯ]/g, "")
-      .replace(/\u0000/g, "ñ")
-      .replace(/[^a-zñ]/g, "");
+      .replace(/\u0000/g, PROPIA)
+      .replace(new RegExp("[^a-z" + PROPIA + "]", "g"), "");
   }
 
   function contar(letras) {
@@ -85,7 +81,7 @@
     for (const p of listaPalabras) {
       if (p.length >= 5 && p.length <= letras.length && cabe(p, cuenta)) res.push(p);
     }
-    res.sort((a, b) => b.length - a.length || a.localeCompare(b, "es"));
+    res.sort((a, b) => b.length - a.length || a.localeCompare(b, idioma.config.locale));
     return res;
   }
 
@@ -119,7 +115,8 @@
     barra: $("#letras-reloj-barra"),
     num: $("#letras-reloj-num"),
   };
-  const puntuacion = marcador("letras", $("#letras-marcador"));
+  // Cada idioma tiene su marcador (el castellano conserva la clave de siempre).
+  const puntuacion = marcador(idioma.lang === "es" ? "letras" : "letras-" + idioma.lang, $("#letras-marcador"));
 
   let letrasActuales = [];
   let reloj = null;
@@ -160,7 +157,7 @@
       if (f) f.classList.add("usada");
       else completo = false;
     }
-    el.aviso.textContent = completo ? "" : "Estás usando letras que no tienes (o repitiendo alguna).";
+    el.aviso.textContent = completo ? "" : t("letrasQueNoTienes");
     el.contador.textContent = escrito.length;
     el.contador.classList.toggle("valida", escrito.length >= 5 && completo);
     return completo;
@@ -183,7 +180,7 @@
     el.enviar.disabled = true;
     el.barra.style.transform = "scaleX(1)";
     el.barra.classList.remove("urgente");
-    el.num.textContent = "Sacando letras…";
+    el.num.textContent = t("sacandoLetras");
     // El reloj arranca cuando están todas las letras destapadas.
     arranque = setTimeout(() => {
       jugando = true;
@@ -198,7 +195,7 @@
     if (!jugando) return;
     jugando = false;
     reloj && reloj.parar();
-    el.num.textContent = porTiempo ? "¡Tiempo!" : "Fin";
+    el.num.textContent = porTiempo ? t("tiempoAgotado") : t("fin");
     el.input.disabled = true;
     el.enviar.disabled = true;
 
@@ -208,18 +205,18 @@
 
     let titulo, clase = "mal", puntos = 0;
     if (!escrito) {
-      titulo = porTiempo ? "¡Tiempo! No has dado ninguna palabra." : "No has dado ninguna palabra.";
+      titulo = porTiempo ? t("sinPalabraTiempo") : t("sinPalabra");
     } else if (!cabe(escrito, contar(letrasActuales))) {
-      titulo = `«${escrito.toUpperCase()}» no se puede formar con estas letras.`;
+      titulo = t("noSeForma", escrito.toUpperCase());
     } else if (escrito.length < 5) {
-      titulo = `«${escrito.toUpperCase()}» tiene menos de 5 letras.`;
+      titulo = t("menosDe5", escrito.toUpperCase());
     } else if (!diccionario.has(escrito)) {
-      titulo = `«${escrito.toUpperCase()}» no está en el diccionario.`;
+      titulo = t("noEnDiccionario", escrito.toUpperCase());
     } else {
       puntos = escrito.length;
       clase = "ok";
       const forma = diccionario.get(escrito).join(" / ").toUpperCase();
-      titulo = puntos === maximo ? `¡${forma}! Es la palabra más larga posible.` : `${forma}: válida.`;
+      titulo = puntos === maximo ? t("laMasLarga", forma) : t("valida", forma);
     }
     puntuacion.sumar(puntos, puntos > 0 && puntos === maximo);
 
@@ -236,27 +233,27 @@
     for (const [lon, lista] of grupos) {
       const mostrarLista = lista.slice(0, 30);
       const resto = lista.length - mostrarLista.length;
-      htmlGrupos += `<h3>${lon} letras (${lista.length})</h3><ul>` +
+      htmlGrupos += `<h3>${t("nLetras", lon, lista.length)}</h3><ul>` +
         mostrarLista.map((p) => {
           const forma = diccionario.get(p)[0];
-          return `<li><a href="https://dle.rae.es/${encodeURIComponent(forma)}" target="_blank" rel="noopener"` +
+          return `<li><a href="${idioma.config.diccionario(forma)}" target="_blank" rel="noopener"` +
             `${p === escrito ? ' class="tuya"' : ""}>${forma}</a></li>`;
         }).join("") +
-        (resto > 0 ? `<li><span class="mas">y ${resto} más…</span></li>` : "") + "</ul>";
+        (resto > 0 ? `<li><span class="mas">${t("yMas", resto)}</span></li>` : "") + "</ul>";
     }
-    if (!htmlGrupos) htmlGrupos = "<p>No hay ninguna palabra de 5 o más letras con esta tirada.</p>";
+    if (!htmlGrupos) htmlGrupos = `<p>${t("ningunaPalabra")}</p>`;
 
     el.resultado.innerHTML = `
       <div class="res-cabecera">
-        <div class="res-nota ${clase}"><b>${puntos}</b><span>puntos</span></div>
+        <div class="res-nota ${clase}"><b>${puntos}</b><span>${t("puntosMin")}</span></div>
         <div>
           <h2 class="res-titulo ${clase}">${titulo}</h2>
-          <p class="res-puntos">Máximo posible con estas letras: <b>${maximo}</b></p>
+          <p class="res-puntos">${t("maximoPosible")} <b>${maximo}</b></p>
         </div>
       </div>
       <div class="mejores">${htmlGrupos}</div>
       <div class="fila-botones">
-        <button data-accion="otra">Otra tirada <kbd>Enter</kbd></button>
+        <button data-accion="otra">${t("otraTirada")} <kbd>Enter</kbd></button>
       </div>`;
     el.resultado.classList.remove("oculto");
     const otra = el.resultado.querySelector('[data-accion="otra"]');

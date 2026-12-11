@@ -5,7 +5,7 @@
  */
 (function () {
   "use strict";
-  const { $, aleatorioEntero, barajar, temporizador, marcador } = window.QM;
+  const { t, idioma, $, aleatorioEntero, barajar, temporizador, marcador } = window.QM;
   const L = window.QM.letras;
   const C = window.QM.cifras;
 
@@ -17,8 +17,9 @@
   let indiceAnagramas = null; // Map letrasOrdenadas -> [normalizadas] (palabras de 4 a 6 letras)
 
   function cargarComunes() {
-    if (comunes) return;
-    comunes = (window.COMUNES_RAW || "").split("\n").filter((w) => /^[a-zñ]{4,10}$/.test(w));
+    if (comunes || !window.COMUNES_RAW) return;
+    const valida = new RegExp("^[a-z" + idioma.config.letraPropia + "]{4,10}$");
+    comunes = window.COMUNES_RAW.split("\n").filter((w) => valida.test(w));
   }
 
   const clave = (w) => [...w].sort().join("");
@@ -76,9 +77,9 @@
 
   const doblePalabra = {
     id: "doble",
-    nombre: "Doble palabra",
-    descripcion: "Con estas 10 letras se pueden formar dos palabras usando todas. Encuéntralas.",
-    placeholder: "palabra1 palabra2",
+    get nombre() { return t("doble"); },
+    get descripcion() { return t("dobleDesc"); },
+    get placeholder() { return t("doblePlaceholder"); },
     generar(dif) {
       cargarComunes();
       cargarIndice();
@@ -93,23 +94,23 @@
         const letras = barajar([...a, ...b]);
         return { letras, pista: [a.length, b.length], prevista: [a, b] };
       }
-      throw new Error("No se pudo generar el duelo");
+      throw new Error(t("noSePudoGenerar"));
     },
     pintar(reto, cont) {
       cont.innerHTML =
         `<div class="fichas">${reto.letras.map((l) =>
           `<div class="ficha${"aeiou".includes(l) ? " vocal" : ""}">${l}</div>`).join("")}</div>` +
-        `<p class="pista-duelo">Pista: una palabra de <b>${reto.pista[0]}</b> letras y otra de <b>${reto.pista[1]}</b>.</p>`;
+        `<p class="pista-duelo">${t("pistaDoble", reto.pista[0], reto.pista[1])}</p>`;
     },
     comprobar(reto, texto) {
       const palabras = texto.split(/[\s,;+]+/).map(L.normalizar).filter(Boolean);
-      if (palabras.length !== 2) return { ok: false, mensaje: "Escribe dos palabras separadas por un espacio." };
+      if (palabras.length !== 2) return { ok: false, formato: true, mensaje: t("dosPalabras") };
       const usadas = [...palabras[0], ...palabras[1]].sort().join("");
       if (usadas !== [...reto.letras].sort().join("")) {
-        return { ok: false, mensaje: "Las dos palabras tienen que usar exactamente las 10 letras." };
+        return { ok: false, formato: true, mensaje: t("todasLasLetras") };
       }
       const malas = palabras.filter((p) => !L.diccionario.has(p));
-      if (malas.length) return { ok: false, mensaje: `«${malas.join("», «").toUpperCase()}» no está en el diccionario.` };
+      if (malas.length) return { ok: false, mensaje: t("noEstanEnDiccionario", malas.join("», «").toUpperCase()) };
       return { ok: true, mensaje: palabras.map(formaEscrita).join(" + ").toUpperCase() };
     },
     solucion(reto) {
@@ -120,8 +121,8 @@
       const peso = ([a, b]) => Math.max(rango.get(a) ?? 1e6, rango.get(b) ?? 1e6);
       todas.sort((x, y) => peso(x) - peso(y));
       const lista = todas.slice(0, 12).map(([a, b]) =>
-        `<li>${[a, b].map((w) => `<a href="https://dle.rae.es/${encodeURIComponent(formaEscrita(w))}" target="_blank" rel="noopener">${formaEscrita(w)}</a>`).join(" + ")}</li>`);
-      return `<h3>Soluciones (${todas.length})</h3><ul class="parejas">${lista.join("")}</ul>`;
+        `<li>${[a, b].map((w) => `<a href="${idioma.config.diccionario(formaEscrita(w))}" target="_blank" rel="noopener">${formaEscrita(w)}</a>`).join(" + ")}</li>`);
+      return `<h3>${t("soluciones", todas.length)}</h3><ul class="parejas">${lista.join("")}</ul>`;
     },
   };
 
@@ -134,9 +135,9 @@
 
   const calculo = {
     id: "calculo",
-    nombre: "Cálculo",
-    descripcion: "Resuelve la cadena de cabeza, paso a paso: cada operación se aplica al resultado anterior.",
-    placeholder: "Resultado",
+    get nombre() { return t("calculo"); },
+    get descripcion() { return t("calculoDesc"); },
+    get placeholder() { return t("resultadoPlaceholder"); },
     generar(dif) {
       const cfg = CONFIG_CALCULO[dif];
       let valor = aleatorioEntero(...cfg.inicio);
@@ -173,10 +174,10 @@
     },
     comprobar(reto, texto) {
       const n = parseInt(texto.replace(/[^\d-]/g, ""), 10);
-      if (Number.isNaN(n)) return { ok: false, mensaje: "Escribe un número." };
+      if (Number.isNaN(n)) return { ok: false, formato: true, mensaje: t("escribeNumero") };
       return n === reto.resultado
-        ? { ok: true, mensaje: `${n}. ¡Correcto!` }
-        : { ok: false, mensaje: `${n} no es correcto.` };
+        ? { ok: true, mensaje: t("correcto", n) }
+        : { ok: false, mensaje: t("incorrecto", n) };
     },
     solucion(reto) {
       let v = reto.inicio;
@@ -185,7 +186,7 @@
         v = p.r;
         return t;
       });
-      return `<h3>Resultado: ${reto.resultado}</h3><div class="solucion">${filas.join("<br>")}</div>`;
+      return `<h3>${t("resultado", reto.resultado)}</h3><div class="solucion">${filas.join("<br>")}</div>`;
     },
   };
 
@@ -196,21 +197,28 @@
     dificil: { numeros: 5, grandes: 0.5, objetivo: [101, 999] },
   };
 
+  /** Error de escritura: no gasta el intento. */
+  function errorFormato(mensaje) {
+    const e = new Error(mensaje);
+    e.formato = true;
+    return e;
+  }
+
   /** Evalúa una expresión con + − × ÷ y paréntesis. Devuelve { valor, numeros } o lanza un error. */
   function evaluar(texto) {
-    const t = texto.replace(/[x×]/gi, "*").replace(/[÷:]/g, "/").replace(/[−–]/g, "-").replace(/\s+/g, "");
+    const e = texto.replace(/[x×]/gi, "*").replace(/[÷:]/g, "/").replace(/[−–]/g, "-").replace(/\s+/g, "");
     let i = 0;
     const numeros = [];
     function primario() {
-      if (t[i] === "(") {
+      if (e[i] === "(") {
         i++;
         const v = suma();
-        if (t[i] !== ")") throw new Error("Falta cerrar un paréntesis.");
+        if (e[i] !== ")") throw errorFormato(t("faltaParentesis"));
         i++;
         return v;
       }
-      const m = /^\d+/.exec(t.slice(i));
-      if (!m) throw new Error("La expresión no está bien escrita.");
+      const m = /^\d+/.exec(e.slice(i));
+      if (!m) throw errorFormato(t("malEscrita"));
       i += m[0].length;
       const n = Number(m[0]);
       numeros.push(n);
@@ -218,33 +226,33 @@
     }
     function producto() {
       let v = primario();
-      while (t[i] === "*" || t[i] === "/") {
-        const op = t[i++];
+      while (e[i] === "*" || e[i] === "/") {
+        const op = e[i++];
         const d = primario();
-        if (op === "/" && (d === 0 || v % d !== 0)) throw new Error("Las divisiones tienen que ser exactas.");
+        if (op === "/" && (d === 0 || v % d !== 0)) throw new Error(t("divisionesExactas"));
         v = op === "*" ? v * d : v / d;
       }
       return v;
     }
     function suma() {
       let v = producto();
-      while (t[i] === "+" || t[i] === "-") {
-        const op = t[i++];
+      while (e[i] === "+" || e[i] === "-") {
+        const op = e[i++];
         const d = producto();
         v = op === "+" ? v + d : v - d;
       }
       return v;
     }
     const valor = suma();
-    if (i !== t.length) throw new Error("La expresión no está bien escrita.");
+    if (i !== e.length) throw errorFormato(t("malEscrita"));
     return { valor, numeros };
   }
 
   const sprint = {
     id: "sprint",
-    nombre: "Sprint numérico",
-    descripcion: "Llega al número exacto con estos números (cada uno una vez como mucho). Escribe la operación.",
-    placeholder: "Ej.: (7 + 3) × 25 − 4",
+    get nombre() { return t("sprint"); },
+    get descripcion() { return t("sprintDesc"); },
+    get placeholder() { return t("sprintPlaceholder"); },
     generar(dif) {
       const cfg = CONFIG_SPRINT[dif];
       for (let intento = 0; intento < 1000; intento++) {
@@ -272,7 +280,7 @@
         if (!ok || objetivo < cfg.objetivo[0] || objetivo > cfg.objetivo[1] || numeros.includes(objetivo)) continue;
         return { numeros: numeros.sort((x, y) => x - y), objetivo };
       }
-      throw new Error("No se pudo generar el duelo");
+      throw new Error(t("noSePudoGenerar"));
     },
     pintar(reto, cont) {
       cont.innerHTML = `<div class="objetivo">${reto.objetivo}</div>` +
@@ -280,21 +288,21 @@
     },
     comprobar(reto, texto) {
       let res;
-      try { res = evaluar(texto); } catch (e) { return { ok: false, mensaje: e.message }; }
+      try { res = evaluar(texto); } catch (e) { return { ok: false, formato: !!e.formato, mensaje: e.message }; }
       const disponibles = reto.numeros.slice();
       for (const n of res.numeros) {
         const k = disponibles.indexOf(n);
-        if (k < 0) return { ok: false, mensaje: `Has usado ${n}, que no está entre los números (o lo has repetido).` };
+        if (k < 0) return { ok: false, mensaje: t("numeroNoDisponible", n) };
         disponibles.splice(k, 1);
       }
       return res.valor === reto.objetivo
-        ? { ok: true, mensaje: `${texto.trim()} = ${reto.objetivo}. ¡Exacto!` }
-        : { ok: false, mensaje: `${texto.trim()} = ${res.valor}, no ${reto.objetivo}.` };
+        ? { ok: true, mensaje: t("exactoSprint", texto.trim(), reto.objetivo) }
+        : { ok: false, mensaje: t("noEs", texto.trim(), res.valor, reto.objetivo) };
     },
     solucion(reto) {
       const sol = C.resolver(reto.numeros, reto.objetivo);
       const pasos = sol.pasos.map((p) => `${p.a} ${SIMBOLO[p.op]} ${p.b} = ${p.r}`).join("<br>");
-      return `<h3>Una solución (${sol.pasos.length} operaciones)</h3><div class="solucion">${pasos}</div>`;
+      return `<h3>${t("unaSolucion", sol.pasos.length)}</h3><div class="solucion">${pasos}</div>`;
     },
   };
 
@@ -317,7 +325,7 @@
     barra: $("#duelos-reloj-barra"),
     num: $("#duelos-reloj-num"),
   };
-  const puntuacion = marcador("duelos", $("#duelos-marcador"), "Aciertos");
+  const puntuacion = marcador(idioma.lang === "es" ? "duelos" : "duelos-" + idioma.lang, $("#duelos-marcador"), "aciertos");
 
   let actual = null; // { duelo, reto, inicio }
   let reloj = null;
@@ -351,8 +359,7 @@
     if (!jugando) return;
     const r = actual.duelo.comprobar(actual.reto, texto);
     // Los errores de formato no gastan el intento; una respuesta completa y mala, sí.
-    const formatoMalo = !r.ok && /^(Escribe|La expresión|Falta|Las dos palabras)/.test(r.mensaje);
-    if (formatoMalo) {
+    if (!r.ok && r.formato) {
       el.aviso.textContent = r.mensaje;
       return;
     }
@@ -363,22 +370,22 @@
     if (!jugando) return;
     jugando = false;
     reloj && reloj.parar();
-    el.num.textContent = r ? "Fin" : "¡Tiempo!";
+    el.num.textContent = r ? t("fin") : t("tiempoAgotado");
     el.input.disabled = true;
     el.enviar.disabled = true;
     const segundos = ((performance.now() - actual.inicio) / 1000).toFixed(1);
     const ok = !!(r && r.ok);
     puntuacion.sumar(ok ? 10 : 0, ok);
-    const titulo = r ? r.mensaje : "¡Tiempo! No has respondido.";
+    const titulo = r ? r.mensaje : t("noRespondido");
     el.resultado.innerHTML = `
       <div class="res-cabecera">
-        <div class="res-nota ${ok ? "ok" : "mal"}"><b>${ok ? "✓" : "✗"}</b><span>${ok ? segundos + " s" : "fallo"}</span></div>
+        <div class="res-nota ${ok ? "ok" : "mal"}"><b>${ok ? "✓" : "✗"}</b><span>${ok ? t("seg", segundos) : t("fallo")}</span></div>
         <div><h2 class="res-titulo ${ok ? "ok" : "mal"}">${titulo}</h2></div>
       </div>
       <div class="mejores">${actual.duelo.solucion(actual.reto)}</div>
       <div class="fila-botones">
-        <button data-accion="otro">Otro igual <kbd>Enter</kbd></button>
-        <button data-accion="cambiar" class="secundario">Cambiar de duelo</button>
+        <button data-accion="otro">${t("otroIgual")} <kbd>Enter</kbd></button>
+        <button data-accion="cambiar" class="secundario">${t("cambiarDuelo")}</button>
       </div>`;
     el.resultado.classList.remove("oculto");
     const otro = el.resultado.querySelector('[data-accion="otro"]');

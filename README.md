@@ -3,11 +3,28 @@
 Web para entrenar las pruebas del concurso *Cifras y Letras* con las reglas de la versión de RTVE (La 2, desde 2024).
 Es una web estática: abre `index.html` en el navegador (también funciona con doble clic) o publícala con GitHub Pages.
 
+## Idiomas
+La web está en **castellano**, **valenciano** y **gallego**. Se cambia con el selector de arriba a la derecha;
+la elección se guarda en el navegador y también se puede enlazar directamente con `?lang=es`, `?lang=va` o `?lang=gl`.
+Si no hay nada elegido, se usa el idioma del navegador.
+
+Cada idioma tiene su propio diccionario, su lista de palabras comunes (para los duelos), su bolsa de letras
+y su marcador. La prueba de cifras es igual en los tres.
+
+| | Castellano | Valenciano | Gallego |
+|---|---|---|---|
+| Letras de la bolsa | a–z + ñ (sin K ni W) | a–z + ç (sin K, W ni Z, casi inexistentes) | a–z + ñ (sin J, K, W ni Y) |
+| Diccionario | es_ES de RLA-ES (≈ DLE) | ca-valencia de Softcatalà (≈ DNV de l'AVL) | gl_ES de LibreOffice (≈ dicionario da RAG) |
+| Enlace de las soluciones | dle.rae.es | avl.gva.es/lexicval | academia.gal |
+
+Al comprobar las palabras se ignoran las tildes, las diéresis y el punto volado de la ela geminada
+(*col·legi* se escribe `collegi`). La ñ y la ç son letras propias.
+
 ## Pruebas disponibles
 
 ### La palabra más larga
 - Eliges cuántas vocales quieres (3 a 6) y salen 10 letras, una a una y en orden aleatorio.
-- Cada letra sale de una bolsa con fichas proporcionales a su frecuencia en castellano (la E y la A son las más comunes; K y W no salen).
+- Cada letra sale de una bolsa con fichas proporcionales a su frecuencia en el idioma elegido (la E y la A son las más comunes; en castellano K y W no salen).
 - 30 segundos (configurable) para escribir la palabra más larga.
 - Valen palabras de 5 letras o más: plurales, femeninos y formas verbales conjugadas. No valen nombres propios.
 - 1 punto por letra. Al terminar se muestran las mejores palabras posibles, con enlace al DLE.
@@ -34,23 +51,32 @@ Es una web estática: abre `index.html` en el navegador (también funciona con d
 ```
 index.html            página
 css/styles.css        estilos
+js/idioma.js          idioma elegido, textos traducidos y carga del diccionario que toca
 js/comun.js           pestañas, temporizador, marcador
 js/letras.js          prueba de letras (tirada, validación y solucionador)
 js/cifras.js          prueba de cifras (calculadora y solucionador exhaustivo)
 js/duelos.js          duelos automáticos (doble palabra, cálculo, sprint numérico)
-data/palabras.js      lista de ~343.000 formas de 4 a 10 letras (generada)
-data/comunes.js       20.000 palabras más frecuentes que están en el diccionario (generada)
-tools/generar_diccionario.py   script que genera data/palabras.js
+data/es/palabras.js   castellano: lista de ~343.000 formas de 4 a 10 letras (generada)
+data/es/comunes.js    castellano: 20.000 palabras más frecuentes que están en el diccionario (generada)
+data/va/…, data/gl/…  lo mismo en valenciano (~440.000 formas) y gallego (~247.000 formas)
+tools/generar_diccionario.py        script que genera data/es
+tools/generar_diccionario_gl_va.py  script que genera data/va y data/gl
 ```
 
 ## Diccionario
 
-`data/palabras.js` se genera a partir del diccionario Hunspell `es_ES` del proyecto
+`data/es/palabras.js` se genera a partir del diccionario Hunspell `es_ES` del proyecto
 [RLA-ES](https://github.com/sbosio/rla-es) (el que usa LibreOffice), con licencia GPLv3 / LGPLv3 / MPL 1.1.
 Es una aproximación al DLE de la RAE: puede aceptar o rechazar alguna palabra que el programa no.
-`data/comunes.js` ordena las palabras por frecuencia de uso según
+`data/es/comunes.js` ordena las palabras por frecuencia de uso según
 [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC-BY-SA 4.0).
 Las instrucciones para regenerarlo están en la cabecera de `tools/generar_diccionario.py`.
+
+El valenciano sale del diccionario `ca-valencia` de [Softcatalà](https://github.com/Softcatala/catalan-dict-tools)
+que distribuye LibreOffice (GPLv2 / LGPLv2.1) y el gallego del diccionario `gl_ES` de LibreOffice (GPLv3).
+Igual que en castellano, se incluyen plurales, femeninos y conjugaciones, pero no los pronombres pegados al verbo
+(*cantalo*, *cantar-lo*) ni los adverbios en *-mente*. Las palabras comunes y la frecuencia de las letras salen de
+FrequencyWords (listas `ca` y `gl`). Las instrucciones están en la cabecera de `tools/generar_diccionario_gl_va.py`.
 
 ## Próximamente
 - Mostrar los duelos y añadir los de definiciones (3 en 1, Doble sentido, 2 para 2).

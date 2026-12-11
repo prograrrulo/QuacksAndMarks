@@ -9,12 +9,15 @@
 <body>
   <header class="cabecera">
     <h1>Quacks<span>&amp;</span>Marks</h1>
-    <p class="sub">Entrena las pruebas de cifras y letras (reglas RTVE 2024)</p>
+    <p class="sub" data-i18n="sub">Entrena las pruebas de cifras y letras (reglas RTVE 2024)</p>
+    <label class="selector-idioma"><span data-i18n="idioma">Idioma</span>
+      <select id="idioma"></select>
+    </label>
     <nav class="pestanas" role="tablist">
-      <button class="pestana activa" data-vista="letras" role="tab">La palabra más larga</button>
-      <button class="pestana" data-vista="cifras" role="tab">La cifra exacta</button>
+      <button class="pestana activa" data-vista="letras" role="tab" data-i18n="pestanaLetras">La palabra más larga</button>
+      <button class="pestana" data-vista="cifras" role="tab" data-i18n="pestanaCifras">La cifra exacta</button>
       <!-- Duelos ocultos de momento (ver README). Para activarlos, descomenta esta línea:
-      <button class="pestana" data-vista="duelos" role="tab">Duelos</button> -->
+      <button class="pestana" data-vista="duelos" role="tab" data-i18n="pestanaDuelos">Duelos</button> -->
     </nav>
   </header>
 
@@ -22,28 +25,28 @@
     <!-- ============ LETRAS ============ -->
     <section id="vista-letras" class="vista activa">
       <div class="barra-config">
-        <label>Tiempo
+        <label><span data-i18n="tiempo">Tiempo</span>
           <select id="letras-tiempo">
             <option value="30" selected>30 s (TV)</option>
             <option value="45">45 s</option>
             <option value="60">60 s</option>
             <option value="90">90 s</option>
-            <option value="0">Sin límite</option>
+            <option value="0" data-i18n="sinLimite">Sin límite</option>
           </select>
         </label>
         <div class="marcador" id="letras-marcador"></div>
       </div>
 
       <div class="panel centrado" id="letras-eleccion">
-        <p class="pregunta">¿Cuántas vocales quieres en la tirada de 10 letras?</p>
+        <p class="pregunta" data-i18n="preguntaVocales">¿Cuántas vocales quieres en la tirada de 10 letras?</p>
         <div class="botones-vocales">
-          <button data-vocales="3"><b>3</b><small>vocales</small></button>
-          <button data-vocales="4"><b>4</b><small>vocales</small></button>
-          <button data-vocales="5"><b>5</b><small>vocales</small></button>
-          <button data-vocales="6"><b>6</b><small>vocales</small></button>
-          <button data-vocales="azar" class="secundario"><b>?</b><small>al azar</small></button>
+          <button data-vocales="3"><b>3</b><small data-i18n="vocales">vocales</small></button>
+          <button data-vocales="4"><b>4</b><small data-i18n="vocales">vocales</small></button>
+          <button data-vocales="5"><b>5</b><small data-i18n="vocales">vocales</small></button>
+          <button data-vocales="6"><b>6</b><small data-i18n="vocales">vocales</small></button>
+          <button data-vocales="azar" class="secundario"><b>?</b><small data-i18n="alAzar">al azar</small></button>
         </div>
-        <p class="pista">Atajo: pulsa <kbd>3</kbd>–<kbd>6</kbd> en el teclado.</p>
+        <p class="pista" data-i18n-html="atajoVocales">Atajo: pulsa <kbd>3</kbd>–<kbd>6</kbd> en el teclado.</p>
       </div>
 
       <div class="panel oculto" id="letras-juego">
@@ -51,11 +54,11 @@
         <div class="fichas" id="letras-fichas"></div>
         <form id="letras-form" class="entrada" autocomplete="off">
           <div class="caja-input">
-            <input id="letras-input" type="text" placeholder="Escribe tu palabra…" spellcheck="false" autocapitalize="off">
+            <input id="letras-input" type="text" placeholder="Escribe tu palabra…" data-i18n-placeholder="escribePalabra" spellcheck="false" autocapitalize="off">
             <span class="contador" id="letras-contador">0</span>
           </div>
-          <button type="button" id="letras-borrar" class="secundario" title="Borrar la última letra">⌫</button>
-          <button type="submit">Dar palabra</button>
+          <button type="button" id="letras-borrar" class="secundario" title="Borrar la última letra" data-i18n-title="borrarLetra">⌫</button>
+          <button type="submit" data-i18n="darPalabra">Dar palabra</button>
         </form>
         <p class="aviso" id="letras-aviso"></p>
       </div>
@@ -66,23 +69,23 @@
     <!-- ============ CIFRAS ============ -->
     <section id="vista-cifras" class="vista">
       <div class="barra-config">
-        <label>Tiempo
+        <label><span data-i18n="tiempo">Tiempo</span>
           <select id="cifras-tiempo">
             <option value="30">30 s</option>
             <option value="40" selected>40 s (TV)</option>
             <option value="45">45 s</option>
             <option value="60">60 s</option>
             <option value="90">90 s</option>
-            <option value="0">Sin límite</option>
+            <option value="0" data-i18n="sinLimite">Sin límite</option>
           </select>
         </label>
         <div class="marcador" id="cifras-marcador"></div>
       </div>
 
       <div class="panel" id="cifras-inicio">
-        <p class="pregunta">Seis números y un objetivo de tres cifras. Suma, resta, multiplica y divide para llegar lo más cerca posible.</p>
-        <button id="cifras-empezar" class="grande">Nueva tirada</button>
-        <p class="pista">Cuenta tu número final o, si no usas todos, el más cercano de los que te queden sin usar.<br>
+        <p class="pregunta" data-i18n="cifrasIntro">Seis números y un objetivo de tres cifras. Suma, resta, multiplica y divide para llegar lo más cerca posible.</p>
+        <button id="cifras-empezar" class="grande" data-i18n="nuevaTirada">Nueva tirada</button>
+        <p class="pista" data-i18n-html="cifrasPista">Cuenta tu número final o, si no usas todos, el más cercano de los que te queden sin usar.<br>
           Atajos: <kbd>+</kbd> <kbd>-</kbd> <kbd>*</kbd> <kbd>/</kbd> operar · <kbd>Retroceso</kbd> deshacer · <kbd>Esc</kbd> cancelar · <kbd>Enter</kbd> nueva tirada</p>
       </div>
 
@@ -100,9 +103,9 @@
         <div class="estado-actual" id="cifras-actual"></div>
         <ol class="pasos" id="cifras-pasos"></ol>
         <div class="acciones">
-          <button id="cifras-deshacer" class="secundario">Deshacer</button>
-          <button id="cifras-reiniciar" class="secundario">Reiniciar</button>
-          <button id="cifras-terminar">Terminar</button>
+          <button id="cifras-deshacer" class="secundario" data-i18n="deshacer">Deshacer</button>
+          <button id="cifras-reiniciar" class="secundario" data-i18n="reiniciar">Reiniciar</button>
+          <button id="cifras-terminar" data-i18n="terminar">Terminar</button>
         </div>
         <p class="aviso" id="cifras-aviso"></p>
       </div>
@@ -114,20 +117,20 @@
     <section id="vista-duelos" class="vista">
       <div class="barra-config">
         <div class="ajustes">
-          <label>Tiempo
+          <label><span data-i18n="tiempo">Tiempo</span>
             <select id="duelos-tiempo">
               <option value="20">20 s</option>
               <option value="30" selected>30 s (TV)</option>
               <option value="45">45 s</option>
               <option value="60">60 s</option>
-              <option value="0">Sin límite</option>
+              <option value="0" data-i18n="sinLimite">Sin límite</option>
             </select>
           </label>
-          <label>Dificultad
+          <label><span data-i18n="dificultad">Dificultad</span>
             <select id="duelos-dificultad">
-              <option value="facil">Fácil</option>
-              <option value="normal" selected>Normal</option>
-              <option value="dificil">Difícil</option>
+              <option value="facil" data-i18n="facil">Fácil</option>
+              <option value="normal" selected data-i18n="normal">Normal</option>
+              <option value="dificil" data-i18n="dificil">Difícil</option>
             </select>
           </label>
         </div>
@@ -135,22 +138,22 @@
       </div>
 
       <div class="panel" id="duelos-seleccion">
-        <p class="pregunta">Elige un duelo</p>
+        <p class="pregunta" data-i18n="eligeDuelo">Elige un duelo</p>
         <div class="tarjetas-duelo">
           <button class="tarjeta" data-duelo="doble">
-            <b>Doble palabra</b>
-            <span>10 letras, dos palabras que las usan todas.</span>
+            <b data-i18n="doble">Doble palabra</b>
+            <span data-i18n="descDoble">10 letras, dos palabras que las usan todas.</span>
           </button>
           <button class="tarjeta" data-duelo="calculo">
-            <b>Cálculo</b>
-            <span>Una cadena de operaciones para resolver de cabeza.</span>
+            <b data-i18n="calculo">Cálculo</b>
+            <span data-i18n="descCalculo">Una cadena de operaciones para resolver de cabeza.</span>
           </button>
           <button class="tarjeta" data-duelo="sprint">
-            <b>Sprint numérico</b>
-            <span>Llega al número exacto con pocos números, sin calculadora.</span>
+            <b data-i18n="sprint">Sprint numérico</b>
+            <span data-i18n="descSprint">Llega al número exacto con pocos números, sin calculadora.</span>
           </button>
         </div>
-        <p class="pista">Próximamente: duelos con definiciones (3 en 1, Doble sentido, 2 para 2).</p>
+        <p class="pista" data-i18n="proximamenteDuelos">Próximamente: duelos con definiciones (3 en 1, Doble sentido, 2 para 2).</p>
       </div>
 
       <div class="panel oculto" id="duelos-juego">
@@ -160,7 +163,7 @@
         <div id="duelos-enunciado"></div>
         <form id="duelos-form" class="entrada" autocomplete="off">
           <div class="caja-input"><input id="duelos-input" type="text" spellcheck="false" autocapitalize="off"></div>
-          <button type="submit">Responder</button>
+          <button type="submit" data-i18n="responder">Responder</button>
         </form>
         <p class="aviso" id="duelos-aviso"></p>
       </div>
@@ -169,17 +172,17 @@
     </section>
   </main>
 
-  <footer>
+  <footer data-i18n-html="pie">
     Proyecto de práctica sin relación con RTVE. Diccionario: es_ES de
     <a href="https://github.com/sbosio/rla-es" target="_blank" rel="noopener">RLA-ES</a>
     (aproximación al DLE: puede aceptar o rechazar alguna palabra que el programa no).
   </footer>
 
-  <script src="data/palabras.js"></script>
+  <!-- idioma.js elige el idioma y carga data/<idioma>/palabras.js y comunes.js -->
+  <script src="js/idioma.js"></script>
   <script src="js/comun.js"></script>
   <script src="js/letras.js"></script>
   <script src="js/cifras.js"></script>
-  <script src="data/comunes.js"></script>
   <script src="js/duelos.js"></script>
 </body>
 </html>
