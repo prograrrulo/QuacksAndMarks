@@ -12,9 +12,9 @@
   const BOLSA = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 25, 50, 75, 100];
   const SIMBOLO = { "+": "+", "-": "−", "*": "×", "/": "÷" };
 
-  function tirada() {
-    const numeros = barajar(BOLSA.slice()).slice(0, 6);
-    return { numeros, objetivo: aleatorioEntero(101, 999) };
+  function tirada(rnd = Math.random) {
+    const numeros = barajar(BOLSA.slice(), rnd).slice(0, 6);
+    return { numeros, objetivo: aleatorioEntero(101, 999, rnd) };
   }
 
   function operar(a, op, b) {
@@ -211,15 +211,19 @@
     pintar();
   }
 
-  function empezar() {
-    estado = tirada();
+  let reto = null; // en el reto diario: { tirada, segundos, alTerminar(resultado), volver() }
+
+  /** Empieza una tirada. Con opciones.tirada se juega esa tirada fija (reto diario). */
+  function empezar(opciones = null) {
+    reto = opciones && opciones.tirada ? opciones : null;
+    estado = reto ? { numeros: reto.tirada.numeros.slice(), objetivo: reto.tirada.objetivo } : tirada();
     mostrar(el.juego);
     el.objetivo.textContent = estado.objetivo;
     reiniciarCalculadora();
     pintar(true);
     jugando = true;
     el.terminarBtn.disabled = false;
-    reloj = temporizador(Number(el.tiempo.value), el.barra, el.num, () => terminar(true));
+    reloj = temporizador(reto ? reto.segundos : Number(el.tiempo.value), el.barra, el.num, () => terminar(true));
   }
 
   /**
@@ -281,15 +285,22 @@
           <div class="solucion">${pasosSol}</div>
         </div>
       </div>
-      <div class="fila-botones"><button data-accion="otra">${t("otraTirada")} <kbd>Enter</kbd></button></div>`;
+      <div class="fila-botones"><button data-accion="otra">${reto ? t("volverReto") : t("otraTirada")} <kbd>Enter</kbd></button></div>`;
     el.resultado.classList.remove("oculto");
     const otra = el.resultado.querySelector('[data-accion="otra"]');
-    otra.addEventListener("click", empezar);
+    if (reto) {
+      const r = reto;
+      reto = null;
+      r.alTerminar({ puntos, valor: tuyo, objetivo: estado.objetivo, pasos: estado.pasos.length });
+      otra.addEventListener("click", () => { mostrar(el.inicio); r.volver(); });
+    } else {
+      otra.addEventListener("click", () => empezar());
+    }
     otra.focus({ preventScroll: true });
   }
 
   // Eventos
-  el.empezar.addEventListener("click", empezar);
+  el.empezar.addEventListener("click", () => empezar());
   el.operadores.forEach((b) => b.addEventListener("click", () => elegirOperador(b.dataset.op)));
   el.deshacer.addEventListener("click", deshacer);
   el.reiniciar.addEventListener("click", () => jugando && reiniciarCalculadora());
@@ -306,5 +317,5 @@
     else if (e.key === "Escape") { estado.selA = null; estado.op = null; pintar(); }
   });
 
-  window.QM.cifras = { tirada, resolver, operar };
+  window.QM.cifras = { tirada, resolver, operar, empezar };
 })();

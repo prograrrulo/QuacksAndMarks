@@ -215,3 +215,47 @@ footer a { color: var(--acento2); }
   .numeros .ficha { min-width: 52px; font-size: 1.3rem; }
   .objetivo { font-size: 2.3rem; }
 }
+
+/* ============ Reto diario, cuentas y amigos ============ */
+#reto-contenido h2 { margin-top: 0; }
+#reto-contenido h3 { margin: 0 0 10px; }
+#reto-contenido h4 { margin: 14px 0 6px; color: var(--txt2); font-size: .95rem; }
+.reto-ok:empty, .reto-error:empty { display: none; }
+.reto-ok { color: var(--ok); font-weight: 700; }
+.reto-error { color: var(--mal); font-weight: 700; }
+.reto-entrada { max-width: 380px; margin: 0 auto; }
+.reto-form { display: grid; gap: 12px; max-width: 380px; }
+.reto-entrada .reto-form { margin: 0 auto; }
+.reto-form label { display: grid; gap: 4px; color: var(--txt2); font-size: .95rem; }
+.reto-form input, .entrada #r-amigo-usuario {
+  background: var(--fondo); color: var(--txt); border: 1px solid #2c4a92; border-radius: 10px; padding: 10px 12px; font-size: 1rem; width: 100%;
+}
+.boton-google { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; background: #fff; color: #1f1f1f; }
+.separador { display: flex; align-items: center; gap: 10px; color: var(--txt2); font-size: .9rem; margin: 16px 0; }
+.separador::before, .separador::after { content: ""; flex: 1; border-top: 1px solid #2c4a92; }
+button.enlace { background: none; color: var(--acento2); padding: 0; font-weight: 600; justify-self: start; text-decoration: underline; }
+.reto-cabecera { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; color: var(--txt2); }
+.reto-cabecera span { color: var(--txt); font-weight: 700; }
+small { color: var(--txt2); font-weight: 400; }
+.reto-pruebas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 22px; }
+.reto-prueba { background: rgba(0,0,0,.2); border: 1px solid #284a99; border-radius: var(--radio); padding: 16px; text-align: center; }
+.reto-prueba .pista { margin: 8px 0 0; font-size: .85rem; }
+.reto-puntos { font-size: 1.6rem; margin: 0; color: var(--acento); }
+.reto-bloque { border-top: 1px solid #284a99; padding-top: 16px; margin-top: 16px; }
+.reto-titulo-fila { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.reto-titulo-fila h3 { margin: 0 !important; }
+.interruptor { display: flex; gap: 6px; }
+.interruptor button { padding: 6px 14px; font-size: .9rem; }
+.ranking { width: 100%; border-collapse: collapse; }
+.ranking th { text-align: left; color: var(--txt2); font-weight: 600; font-size: .85rem; padding: 4px 8px; }
+.ranking td { padding: 8px; border-top: 1px solid #284a99; vertical-align: middle; }
+.ranking tr.yo td { background: rgba(255,182,39,.12); }
+.ranking td:first-child { color: var(--txt2); width: 2em; }
+.lista-amigos { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
+.lista-amigos li { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: rgba(0,0,0,.2); border-radius: 10px; padding: 8px 12px; }
+.acciones-amigo { display: flex; gap: 6px; }
+.acciones-amigo button { padding: 6px 12px; font-size: .9rem; }
+@media (max-width: 600px) {
+  .reto-pruebas { grid-template-columns: 1fr; }
+  .ranking td, .ranking th { padding: 6px 4px; font-size: .9rem; }
+}

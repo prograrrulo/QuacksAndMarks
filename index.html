@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuacksAndMarks · Entrena Cifras y Letras</title>
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
 </head>
 <body>
   <header class="cabecera">
@@ -16,6 +16,7 @@
     <nav class="pestanas" role="tablist">
       <button class="pestana activa" data-vista="letras" role="tab" data-i18n="pestanaLetras">La palabra más larga</button>
       <button class="pestana" data-vista="cifras" role="tab" data-i18n="pestanaCifras">La cifra exacta</button>
+      <button class="pestana" data-vista="reto" role="tab" data-i18n="pestanaReto">Reto diario</button>
       <!-- Duelos ocultos de momento (ver README). Para activarlos, descomenta esta línea:
       <button class="pestana" data-vista="duelos" role="tab" data-i18n="pestanaDuelos">Duelos</button> -->
     </nav>
@@ -114,6 +115,11 @@
       <div class="panel oculto" id="cifras-resultado"></div>
     </section>
 
+    <!-- ============ RETO DIARIO (cuentas y amigos: js/cuenta.js) ============ -->
+    <section id="vista-reto" class="vista">
+      <div class="panel" id="reto-contenido"></div>
+    </section>
+
     <!-- ============ DUELOS ============ -->
     <section id="vista-duelos" class="vista">
       <div class="barra-config">
@@ -180,10 +186,12 @@
   </footer>
 
   <!-- idioma.js elige el idioma y carga data/<idioma>/palabras.js y comunes.js -->
-  <script src="js/idioma.js?v=3"></script>
-  <script src="js/comun.js?v=3"></script>
-  <script src="js/letras.js?v=3"></script>
-  <script src="js/cifras.js?v=3"></script>
-  <script src="js/duelos.js?v=3"></script>
+  <script src="js/idioma.js?v=4"></script>
+  <script src="js/comun.js?v=4"></script>
+  <script src="js/letras.js?v=4"></script>
+  <script src="js/cifras.js?v=4"></script>
+  <script src="js/duelos.js?v=4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
+  <script src="js/cuenta.js?v=4"></script>
 </body>
 </html>

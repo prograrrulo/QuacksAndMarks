@@ -60,6 +60,8 @@
       pestanaLetras: "La palabra más larga",
       pestanaCifras: "La cifra exacta",
       pestanaDuelos: "Duelos",
+      pestanaReto: "Reto diario",
+      volverReto: "Volver al reto",
       tiempo: "Tiempo",
       sinLimite: "Sin límite",
       preguntaVocales: "¿Cuántas vocales quieres en la tirada de 10 letras?",
@@ -177,6 +179,8 @@
       pestanaLetras: "La paraula més llarga",
       pestanaCifras: "La xifra exacta",
       pestanaDuelos: "Duels",
+      pestanaReto: "Repte diari",
+      volverReto: "Torna al repte",
       tiempo: "Temps",
       sinLimite: "Sense límit",
       preguntaVocales: "Quantes vocals vols en la tirada de 10 lletres?",
@@ -290,6 +294,8 @@
       pestanaLetras: "A palabra máis longa",
       pestanaCifras: "A cifra exacta",
       pestanaDuelos: "Duelos",
+      pestanaReto: "Reto diario",
+      volverReto: "Volver ao reto",
       tiempo: "Tempo",
       sinLimite: "Sen límite",
       preguntaVocales: "Cantas vogais queres na tirada de 10 letras?",
@@ -441,7 +447,12 @@
     }
   }
 
-  window.QM_IDIOMA = { lang, config: IDIOMAS[lang], t, traducirPagina };
+  /** Añade textos de otro módulo: { es: {...}, va: {...}, gl: {...} }. */
+  function anadirTextos(nuevos) {
+    for (const l in nuevos) Object.assign(TEXTOS[l], nuevos[l]);
+  }
+
+  window.QM_IDIOMA = { lang, config: IDIOMAS[lang], t, traducirPagina, anadirTextos };
 
   // Diccionario del idioma elegido (se carga de forma síncrona, como antes).
   document.write(`<script src="data/${lang}/palabras.js"><\/script>`);

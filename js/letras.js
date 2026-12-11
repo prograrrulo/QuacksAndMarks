@@ -97,12 +97,12 @@
    * Tirada de 10 letras con numVocales vocales. Primero se decide al azar en qué posiciones
    * van las vocales; después cada posición saca una ficha (sin reemplazo) de su bolsa.
    */
-  function tirada(numVocales) {
+  function tirada(numVocales, rnd = Math.random) {
     const bolsaV = crearBolsa(true), bolsaC = crearBolsa(false);
-    const tipos = barajar(Array.from({ length: NUM_LETRAS }, (_, i) => i < numVocales));
+    const tipos = barajar(Array.from({ length: NUM_LETRAS }, (_, i) => i < numVocales), rnd);
     return tipos.map((esVocal) => {
       const bolsa = esVocal ? bolsaV : bolsaC;
-      return bolsa.splice(Math.floor(Math.random() * bolsa.length), 1)[0];
+      return bolsa.splice(Math.floor(rnd() * bolsa.length), 1)[0];
     });
   }
 
@@ -192,11 +192,15 @@
 
   let arranque = null;
 
-  function empezar(numVocales) {
+  let reto = null; // en el reto diario: { letras, segundos, alTerminar(resultado), volver() }
+
+  /** Empieza una tirada. Con opciones.letras se juega esa tirada fija (reto diario). */
+  function empezar(numVocales, opciones = null) {
+    reto = opciones;
     cargarDiccionario();
     clearTimeout(arranque);
     reloj && reloj.parar();
-    letrasActuales = tirada(numVocales);
+    letrasActuales = reto ? reto.letras.slice() : tirada(numVocales);
     el.input.value = "";
     el.aviso.textContent = "";
     el.contador.textContent = "0";
@@ -214,7 +218,7 @@
       el.input.disabled = false;
       el.enviar.disabled = false;
       el.input.focus();
-      reloj = temporizador(Number(el.tiempo.value), el.barra, el.num, () => terminar(true));
+      reloj = temporizador(reto ? reto.segundos : Number(el.tiempo.value), el.barra, el.num, () => terminar(true));
     }, (NUM_LETRAS - 1) * RETARDO_FICHA + 350);
   }
 
@@ -288,11 +292,18 @@
       </div>
       <div class="mejores">${htmlGrupos}</div>
       <div class="fila-botones">
-        <button data-accion="otra">${t("otraTirada")} <kbd>Enter</kbd></button>
+        <button data-accion="otra">${reto ? t("volverReto") : t("otraTirada")} <kbd>Enter</kbd></button>
       </div>`;
     el.resultado.classList.remove("oculto");
     const otra = el.resultado.querySelector('[data-accion="otra"]');
-    otra.addEventListener("click", () => mostrar(el.eleccion));
+    if (reto) {
+      const r = reto;
+      reto = null;
+      r.alTerminar({ puntos, palabra: puntos ? exacto : (exacto || null), letras: letrasActuales.join(""), maximo });
+      otra.addEventListener("click", () => { mostrar(el.eleccion); r.volver(); });
+    } else {
+      otra.addEventListener("click", () => mostrar(el.eleccion));
+    }
     otra.focus({ preventScroll: true });
   }
 

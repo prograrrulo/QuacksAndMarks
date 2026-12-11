@@ -59,6 +59,33 @@ siguen ignorando las tildes. La ñ y la ç son letras propias.
 - **Sprint numérico**: llegar a un número exacto con 3-5 números escribiendo la operación, p. ej. `(7 + 3) × 25 − 4`.
 - 30 segundos y tres dificultades. Una respuesta mal escrita no cuenta como intento; una respuesta incorrecta, sí.
 
+### Reto diario (con cuenta)
+- Se entra con Google o con correo y contraseña, y se elige un nombre de usuario.
+- Los amigos se añaden por su nombre de usuario; la otra persona acepta la solicitud.
+- Cada día (hora de Madrid) todo el mundo juega la **misma tirada** de letras (según el idioma) y la misma de
+  cifras, con el tiempo de la tele (30 s y 40 s). Cada prueba se juega **una sola vez**: si se empieza y no se
+  termina, cuenta 0.
+- Clasificación del día y de la semana (de lunes a domingo) entre tú y tus amigos: letras del idioma elegido + cifras.
+  Las palabras y números de los demás se ven cuando ya has jugado esa prueba.
+- Los puntos los calcula el navegador; el servidor solo comprueba que estén en el rango posible, que se juegue
+  una vez y que se termine en menos de 5 minutos. Es para jugar entre amigos, no a prueba de trampas.
+
+## Supabase (cuentas y reto diario)
+Usa el proyecto de Supabase de Patagenda. Las tablas y funciones llevan el prefijo `qm_` y no tocan nada de Patagenda.
+La dirección y la clave publicable están al principio de `js/cuenta.js`.
+
+1. **SQL:** pega `supabase/quacksandmarks.sql` en *SQL Editor* y ejecútalo (se puede repetir sin perder datos).
+2. **Direcciones:** en *Authentication → URL Configuration* añade `https://prograrrulo.github.io/QuacksAndMarks/`
+   a *Redirect URLs*. Sin esto, los enlaces de los correos y la vuelta de Google no llevan a la web.
+3. **Confirmación por correo:** el correo que manda Supabase sin configurar nada solo llega a los miembros del
+   proyecto y a pocos correos por hora. Lo más sencillo es desactivar *Authentication → Sign In / Providers →
+   Email → Confirm email*: así la cuenta funciona al momento. Para que lleguen los correos de recuperar la
+   contraseña a cualquiera hay que configurar un SMTP propio (*Authentication → Emails → SMTP Settings*).
+4. **Google:** en [Google Cloud Console](https://console.cloud.google.com/) crea un *ID de cliente de OAuth*
+   (tipo *Aplicación web*) con el URI de redirección `https://zhycdwcmvgfgxpyctlxj.supabase.co/auth/v1/callback`,
+   y pega el ID y el secreto en *Authentication → Sign In / Providers → Google*. El botón de Google aparece
+   solo en la web cuando está activado.
+
 ## Estructura
 
 ```
@@ -69,6 +96,8 @@ js/comun.js           pestañas, temporizador, marcador
 js/letras.js          prueba de letras (tirada, validación y solucionador)
 js/cifras.js          prueba de cifras (calculadora y solucionador exhaustivo)
 js/duelos.js          duelos automáticos (doble palabra, cálculo, sprint numérico)
+js/cuenta.js          cuentas, amigos y reto diario (Supabase)
+supabase/quacksandmarks.sql   tablas y funciones de Supabase para las cuentas y el reto
 data/es/palabras.js   castellano: lista de ~343.000 formas de 4 a 10 letras (generada)
 data/es/comunes.js    castellano: 20.000 palabras más frecuentes que están en el diccionario (generada)
 data/va/…, data/gl/…  lo mismo en valenciano (~440.000 formas) y gallego (~247.000 formas)

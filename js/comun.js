@@ -7,8 +7,24 @@
 
   const $ = (sel) => document.querySelector(sel);
 
-  function aleatorioEntero(min, max) {
-    return min + Math.floor(Math.random() * (max - min + 1));
+  function aleatorioEntero(min, max, rnd = Math.random) {
+    return min + Math.floor(rnd() * (max - min + 1));
+  }
+
+  /** Generador aleatorio con semilla (mulberry32): la misma semilla da siempre la misma tirada. */
+  function semilla(texto) {
+    let h = 1779033703 ^ texto.length;
+    for (let i = 0; i < texto.length; i++) {
+      h = Math.imul(h ^ texto.charCodeAt(i), 3432918353);
+      h = (h << 13) | (h >>> 19);
+    }
+    let a = h >>> 0;
+    return function () {
+      a = (a + 0x6d2b79f5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
   }
 
   /** Elige una clave de un objeto {clave: peso} respetando los pesos. */
@@ -23,9 +39,9 @@
     return Object.keys(pesos)[0];
   }
 
-  function barajar(arr) {
+  function barajar(arr, rnd = Math.random) {
     for (let i = arr.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
+      const j = Math.floor(rnd() * (i + 1));
       [arr[i], arr[j]] = [arr[j], arr[i]];
     }
     return arr;
@@ -85,13 +101,13 @@
   }
 
   // Pestañas
+  function irA(vista) {
+    document.querySelectorAll(".pestana").forEach((b) => b.classList.toggle("activa", b.dataset.vista === vista));
+    document.querySelectorAll(".vista").forEach((v) => v.classList.toggle("activa", v.id === "vista-" + vista));
+  }
   document.querySelectorAll(".pestana").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".pestana").forEach((b) => b.classList.toggle("activa", b === btn));
-      document.querySelectorAll(".vista").forEach((v) =>
-        v.classList.toggle("activa", v.id === "vista-" + btn.dataset.vista));
-    });
+    btn.addEventListener("click", () => irA(btn.dataset.vista));
   });
 
-  window.QM = { t, idioma: window.QM_IDIOMA, $, aleatorioEntero, elegirPonderado, barajar, temporizador, marcador };
+  window.QM = { t, idioma: window.QM_IDIOMA, $, irA, semilla, aleatorioEntero, elegirPonderado, barajar, temporizador, marcador };
 })();
