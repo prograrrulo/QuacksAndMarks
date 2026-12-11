@@ -98,15 +98,17 @@ button.grande { font-size: 1.2rem; padding: 14px 30px; }
 .ficha.aparece { animation: aparece .3s ease-out backwards; }
 /* Letras: cada ficha con sus variantes acentuadas debajo */
 .con-acentos { align-items: flex-start; }
-.columna { display: flex; flex-direction: column; align-items: center; gap: 6px; }
-.variantes { display: flex; gap: 4px; }
+.columna { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.variantes { display: flex; flex-direction: column; gap: 8px; }
+/* Mismo tamaño y aspecto que las fichas de vocal; apiladas debajo de su letra */
 .variante {
-  min-width: 28px; height: 32px; padding: 0 4px; border-radius: 7px; border: 0;
-  background: #fff3d4; color: var(--ficha-txt); font-size: 1.1rem; font-weight: 800; text-transform: uppercase;
-  box-shadow: 0 2px 0 #b9b2a0; cursor: pointer; transition: opacity .15s;
+  width: 60px; height: 70px; padding: 0; border-radius: 10px; border: 0;
+  background: linear-gradient(180deg, #fff3d4, #ffe2a0); color: var(--ficha-txt);
+  display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800;
+  text-transform: uppercase; box-shadow: 0 4px 0 #b9b2a0; cursor: pointer; transition: opacity .15s, transform .15s;
 }
 .variante:hover { filter: brightness(1.05); }
-.columna.usada .variante { opacity: .28; pointer-events: none; box-shadow: none; }
+.columna.usada .variante { opacity: .28; pointer-events: none; transform: translateY(3px); box-shadow: none; }
 .pista.centrada { text-align: center; margin-top: -8px; }
 @keyframes aparece { from { transform: rotateX(90deg); opacity: 0; } to { transform: none; opacity: 1; } }
 
@@ -209,8 +211,7 @@ footer a { color: var(--acento2); }
   .columnas { grid-template-columns: 1fr; }
   .res-cabecera { flex-direction: column; text-align: center; }
   .ficha { width: 44px; height: 52px; font-size: 1.5rem; }
-  .variante { min-width: 21px; height: 28px; padding: 0 2px; font-size: .95rem; }
-  .variantes { gap: 2px; }
+  .variante { width: 44px; height: 52px; font-size: 1.5rem; }
   .numeros .ficha { min-width: 52px; font-size: 1.3rem; }
   .objetivo { font-size: 2.3rem; }
 }
