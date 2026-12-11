@@ -104,6 +104,7 @@
   function irA(vista) {
     document.querySelectorAll(".pestana").forEach((b) => b.classList.toggle("activa", b.dataset.vista === vista));
     document.querySelectorAll(".vista").forEach((v) => v.classList.toggle("activa", v.id === "vista-" + vista));
+    document.dispatchEvent(new CustomEvent("qm-vista", { detail: vista }));
   }
   document.querySelectorAll(".pestana").forEach((btn) => {
     btn.addEventListener("click", () => irA(btn.dataset.vista));

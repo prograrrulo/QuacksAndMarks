@@ -292,16 +292,19 @@
       </div>
       <div class="mejores">${htmlGrupos}</div>
       <div class="fila-botones">
-        <button data-accion="otra">${reto ? t("volverReto") : t("otraTirada")} <kbd>Enter</kbd></button>
+        <button data-accion="otra">${reto ? (reto.textoVolver || t("volverReto")) : t("otraTirada")} <kbd>Enter</kbd></button>
       </div>`;
     el.resultado.classList.remove("oculto");
     const otra = el.resultado.querySelector('[data-accion="otra"]');
+    // Datos de la jugada para el historial (estadísticas).
+    const detalle = { palabra: exacto || null, largo: puntos, maximo, letras: letrasActuales.join("") };
     if (reto) {
       const r = reto;
       reto = null;
-      r.alTerminar({ puntos, palabra: puntos ? exacto : (exacto || null), letras: letrasActuales.join(""), maximo });
+      r.alTerminar({ puntos, detalle });
       otra.addEventListener("click", () => { mostrar(el.eleccion); r.volver(); });
     } else {
+      if (window.QM.alJugar) window.QM.alJugar({ juego: "letras", puntos, detalle });
       otra.addEventListener("click", () => mostrar(el.eleccion));
     }
     otra.focus({ preventScroll: true });

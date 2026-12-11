@@ -17,6 +17,12 @@
 
   idioma.anadirTextos({
     es: {
+      entrarTitulo: "Entra para jugar",
+      entrarIntro: "Con tu cuenta se guardan todas tus jugadas para ver tus estadísticas, juegas el reto diario y puedes echar partidas contra tus amigos.",
+      err_no_es_amigo: "Solo puedes retar a tus amigos.",
+      err_ya_en_partida: "Ya estás en una partida. Termínala o abandónala primero.",
+      err_invitacion_caducada: "Esa invitación ya no está disponible.",
+      err_partida_no_existe: "Esa partida no existe.",
       retoTitulo: "Reto diario",
       retoIntro: "Cada día, las mismas letras y los mismos números para todo el mundo. Juega una vez y compárate con tus amigos.",
       entrarGoogle: "Entrar con Google",
@@ -85,6 +91,12 @@
       cargando: "Cargando…",
     },
     va: {
+      entrarTitulo: "Entra per a jugar",
+      entrarIntro: "Amb el teu compte es guarden totes les teues jugades per a veure les teues estadístiques, jugues el repte diari i pots fer partides contra els teus amics.",
+      err_no_es_amigo: "Només pots reptar els teus amics.",
+      err_ya_en_partida: "Ja estàs en una partida. Acaba-la o abandona-la primer.",
+      err_invitacion_caducada: "Eixa invitació ja no està disponible.",
+      err_partida_no_existe: "Eixa partida no existix.",
       retoTitulo: "Repte diari",
       retoIntro: "Cada dia, les mateixes lletres i els mateixos números per a tothom. Juga una vegada i compara't amb els teus amics.",
       entrarGoogle: "Entra amb Google",
@@ -153,6 +165,12 @@
       cargando: "Carregant…",
     },
     gl: {
+      entrarTitulo: "Entra para xogar",
+      entrarIntro: "Coa túa conta gárdanse todas as túas xogadas para ver as túas estatísticas, xogas o reto diario e podes botar partidas contra os teus amigos.",
+      err_no_es_amigo: "Só podes retar aos teus amigos.",
+      err_ya_en_partida: "Xa estás nunha partida. Remátaa ou abandónaa primeiro.",
+      err_invitacion_caducada: "Esa invitación xa non está dispoñible.",
+      err_partida_no_existe: "Esa partida non existe.",
       retoTitulo: "Reto diario",
       retoIntro: "Cada día, as mesmas letras e os mesmos números para todo o mundo. Xoga unha vez e compárate cos teus amigos.",
       entrarGoogle: "Entrar con Google",
@@ -224,22 +242,25 @@
 
   const lang = idioma.lang;
   const JUEGO_LETRAS = "letras-" + lang;
+  const acceso = document.getElementById("acceso-contenido");
   const caja = document.getElementById("reto-contenido");
+  const cabecera = document.getElementById("usuario-cabecera");
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const urlVuelta = () => location.origin + location.pathname;
 
   let sb = null;
   let sesion = null;
-  let estado = null; // respuesta de qm_state()
+  let estado = null; // respuesta de qm_state(): perfil, amigos, solicitudes y reto de hoy
   let modo = null; // null | "nuevaClave"
   let vistaRanking = "hoy";
   let mensaje = { ok: "", error: "" };
   let googleActivo = null; // se consulta una vez
+  let dentro = false; // sesión iniciada y con nombre de usuario
 
   const avisar = (ok, error = "") => { mensaje = { ok, error }; };
   function textoError(e) {
     const m = String((e && (e.message || e.msg)) || e || "");
-    const codigo = (m.match(/(usuario_ocupado|usuario_invalido|usuario_no_existe|eres_tu)/) || [])[1];
+    const codigo = (m.match(/(usuario_ocupado|usuario_invalido|usuario_no_existe|eres_tu|no_es_amigo|ya_en_partida|invitacion_caducada|partida_no_existe)/) || [])[1];
     if (codigo) return t("err_" + codigo);
     if (/Invalid login credentials/i.test(m)) return t("credenciales");
     if (/Email not confirmed/i.test(m)) return t("sinConfirmar");
@@ -256,23 +277,43 @@
   }
   const mensajes = () =>
     `<p class="reto-ok" role="status">${esc(mensaje.ok)}</p><p class="reto-error" role="alert">${esc(mensaje.error)}</p>`;
-
-  // ---------- Pantallas ----------
-  function pintar(html) {
-    caja.innerHTML = html;
+  function pintarEn(destino, html) {
+    destino.innerHTML = html;
     mensaje = { ok: "", error: "" };
   }
 
+  // ---------- Puerta de entrada: sin sesión solo se ve la pantalla de acceso ----------
+  function bloquear() {
+    dentro = false;
+    document.body.classList.add("bloqueado");
+    cabecera.innerHTML = "";
+    irA("acceso");
+    document.dispatchEvent(new CustomEvent("qm-cuenta", { detail: null }));
+  }
+  function desbloquear() {
+    const primeraVez = !dentro;
+    dentro = true;
+    document.body.classList.remove("bloqueado");
+    const p = estado.profile;
+    cabecera.innerHTML = `<span>@${esc(p.username)}</span><button class="secundario" id="r-salir">${t("salir")}</button>`;
+    document.getElementById("r-salir").onclick = () => sb.auth.signOut();
+    if (primeraVez) {
+      if (document.getElementById("vista-acceso").classList.contains("activa")) irA("letras");
+      document.dispatchEvent(new CustomEvent("qm-cuenta", { detail: estado }));
+    }
+  }
+
   async function pintarEntrada() {
+    bloquear();
     if (googleActivo === null) {
       try {
         const r = await fetch(SUPABASE_URL + "/auth/v1/settings", { headers: { apikey: SUPABASE_KEY } });
         googleActivo = !!(r.ok && (await r.json()).external.google);
       } catch (e) { googleActivo = false; }
     }
-    pintar(`
-      <h2>${t("retoTitulo")}</h2>
-      <p class="pista">${t("retoIntro")}</p>
+    pintarEn(acceso, `
+      <h2>${t("entrarTitulo")}</h2>
+      <p class="pista">${t("entrarIntro")}</p>
       ${mensajes()}
       <div class="reto-entrada">
         ${googleActivo ? `<button type="button" class="boton-google" id="r-google">${LOGO_GOOGLE}${t("entrarGoogle")}</button>
@@ -307,6 +348,7 @@
       if (error) avisar("", textoError(error));
       else if (data.user && data.user.identities && data.user.identities.length === 0) avisar("", t("yaExiste"));
       else if (!data.session) avisar(t("revisaCorreo"));
+      else return; // la cuenta ya está dentro: onAuthStateChange se encarga
       pintarEntrada();
     };
     document.getElementById("r-olvide").onclick = async () => {
@@ -318,7 +360,8 @@
   }
 
   function pintarNuevaClave() {
-    pintar(`
+    bloquear();
+    pintarEn(acceso, `
       <h2>${t("nuevaClave")}</h2>
       ${mensajes()}
       <form id="r-nueva" class="reto-form">
@@ -340,21 +383,22 @@
   }
 
   function pintarPerfil() {
+    bloquear();
     const sugerido = ((sesion.user.email || "").split("@")[0] || "").toLowerCase().replace(/[^a-z0-9_]/g, "").slice(0, 20);
     const nombre = (sesion.user.user_metadata && (sesion.user.user_metadata.full_name || sesion.user.user_metadata.name)) || "";
-    pintar(`
+    pintarEn(acceso, `
       <h2>${t("eligeUsuario")}</h2>
       <p class="pista">${t("eligeUsuarioIntro")}</p>
       ${mensajes()}
       <form id="r-perfil" class="reto-form">
         <label>${t("usuario")}<input id="r-usuario" maxlength="20" autocapitalize="off" spellcheck="false" value="${esc(sugerido)}" required></label>
         <label>${t("nombreVisible")}<input id="r-nombre" maxlength="30" value="${esc(nombre)}"></label>
-        <div class="fila-botones"><button type="submit">${t("guardar")}</button><button type="button" class="secundario" id="r-salir">${t("salir")}</button></div>
+        <div class="fila-botones"><button type="submit">${t("guardar")}</button><button type="button" class="secundario" id="r-salir-perfil">${t("salir")}</button></div>
       </form>`);
     document.getElementById("r-usuario").addEventListener("input", (e) => {
       e.target.value = e.target.value.toLowerCase().replace(/[^a-z0-9_]/g, "");
     });
-    document.getElementById("r-salir").onclick = () => sb.auth.signOut();
+    document.getElementById("r-salir-perfil").onclick = () => sb.auth.signOut();
     document.getElementById("r-perfil").onsubmit = async (e) => {
       e.preventDefault();
       try {
@@ -364,6 +408,7 @@
     };
   }
 
+  // ---------- Reto diario ----------
   function fechaLarga(dia) {
     return new Date(dia + "T12:00:00").toLocaleDateString(idioma.config.locale, { weekday: "long", day: "numeric", month: "long" });
   }
@@ -390,22 +435,15 @@
     return `<div class="reto-prueba"><h3>${titulo}</h3>${cuerpo}</div>`;
   }
 
-  async function pintarPrincipal() {
-    const p = estado.profile;
-    const lista = (arr, botones) => arr.map((a) =>
-      `<li><span>${esc(a.name)} <small>@${esc(a.username)}</small></span><span class="acciones-amigo">${botones(a)}</span></li>`).join("");
-    pintar(`
-      <div class="reto-cabecera">
-        <span>${t("hola", esc(p.name))} <small>@${esc(p.username)}</small></span>
-        <button class="secundario" id="r-salir">${t("salir")}</button>
-      </div>
+  function pintarReto() {
+    pintarEn(caja, `
       ${mensajes()}
       <h2>${t("retoDe", fechaLarga(estado.today))}</h2>
+      <p class="pista">${t("retoIntro")}</p>
       <div class="reto-pruebas">
         ${tarjetaPrueba(JUEGO_LETRAS, t("pestanaLetras"))}
         ${tarjetaPrueba("cifras", t("pestanaCifras"))}
       </div>
-
       <div class="reto-bloque">
         <div class="reto-titulo-fila">
           <h3>${t("clasificacion")}</h3>
@@ -415,45 +453,9 @@
           </div>
         </div>
         <div id="r-ranking"><p class="pista">${t("cargando")}</p></div>
-      </div>
-
-      <div class="reto-bloque">
-        <h3>${t("amigos")}</h3>
-        <form id="r-amigo" class="entrada" autocomplete="off">
-          <div class="caja-input"><input id="r-amigo-usuario" placeholder="${t("usuarioAmigo")}" autocapitalize="off" spellcheck="false"></div>
-          <button type="submit">${t("anadirAmigo")}</button>
-        </form>
-        ${estado.incoming.length ? `<h4>${t("solicitudesRecibidas")}</h4><ul class="lista-amigos">${lista(estado.incoming, (a) =>
-          `<button data-aceptar="${a.id}">${t("aceptar")}</button><button class="secundario" data-rechazar="${a.id}">${t("rechazar")}</button>`)}</ul>` : ""}
-        ${estado.friends.length ? `<ul class="lista-amigos">${lista(estado.friends, (a) =>
-          `<button class="secundario" data-quitar="${a.id}" data-nombre="${esc(a.name)}">${t("quitar")}</button>`)}</ul>`
-          : `<p class="pista">${t("sinAmigos")} <b>@${esc(p.username)}</b></p>`}
-        ${estado.outgoing.length ? `<h4>${t("solicitudesEnviadas")}</h4><ul class="lista-amigos">${lista(estado.outgoing, (a) =>
-          `<button class="secundario" data-cancelar="${a.id}">${t("cancelar")}</button>`)}</ul>` : ""}
       </div>`);
-
-    document.getElementById("r-salir").onclick = () => sb.auth.signOut();
     caja.querySelectorAll("[data-jugar]").forEach((b) => (b.onclick = () => jugar(b.dataset.jugar)));
-    caja.querySelectorAll("[data-rango]").forEach((b) => (b.onclick = () => { vistaRanking = b.dataset.rango; pintarPrincipal(); }));
-    const accion = (sel, fn) => caja.querySelectorAll(sel).forEach((b) => (b.onclick = async () => {
-      try { await fn(b); } catch (e) { avisar("", textoError(e)); }
-      cargar();
-    }));
-    accion("[data-aceptar]", (b) => rpc("qm_respond", { p_from: b.dataset.aceptar, p_accept: true }));
-    accion("[data-rechazar]", (b) => rpc("qm_respond", { p_from: b.dataset.rechazar, p_accept: false }));
-    accion("[data-cancelar]", (b) => rpc("qm_remove_friend", { p_other: b.dataset.cancelar }));
-    caja.querySelectorAll("[data-quitar]").forEach((b) => (b.onclick = async () => {
-      if (!confirm(t("quitarConfirm", b.dataset.nombre))) return;
-      try { await rpc("qm_remove_friend", { p_other: b.dataset.quitar }); } catch (e) { avisar("", textoError(e)); }
-      cargar();
-    }));
-    document.getElementById("r-amigo").onsubmit = async (e) => {
-      e.preventDefault();
-      const u = document.getElementById("r-amigo-usuario").value.trim().replace(/^@/, "").toLowerCase();
-      if (!u) return;
-      try { avisar(t(await rpc("qm_send_request", { p_username: u }), u)); } catch (err) { avisar("", textoError(err)); }
-      cargar();
-    };
+    caja.querySelectorAll("[data-rango]").forEach((b) => (b.onclick = () => { vistaRanking = b.dataset.rango; pintarReto(); }));
     pintarRanking();
   }
 
@@ -484,13 +486,12 @@
       (filas.length === 1 ? `<p class="pista">${t("soloTu")}</p>` : "");
   }
 
-  // ---------- Jugar el reto ----------
   async function jugar(clave) {
     const juego = clave === "letras" ? JUEGO_LETRAS : "cifras";
     let nuevo;
-    try { nuevo = await rpc("qm_start", { p_game: juego }); } catch (e) { avisar("", textoError(e)); return cargar(); }
-    if (!nuevo) { avisar("", t("yaJugado")); return cargar(); }
-    const volver = () => { irA("reto"); cargar(); };
+    try { nuevo = await rpc("qm_start", { p_game: juego }); } catch (e) { avisar("", textoError(e)); return cargarReto(); }
+    if (!nuevo) { avisar("", t("yaJugado")); return cargarReto(); }
+    const volver = () => { irA("reto"); };
     const guardar = async (puntos, detalle) => {
       try { await rpc("qm_finish", { p_game: juego, p_points: puntos, p_detail: detalle }); }
       catch (e) { avisar("", t("noGuardado") + " " + textoError(e)); }
@@ -503,39 +504,53 @@
       irA("letras");
       window.QM.letras.empezar(vocales, {
         letras, segundos: SEGUNDOS.letras, volver,
-        alTerminar: (r) => guardar(r.puntos, { palabra: r.palabra, letras: r.letras, maximo: r.maximo }),
+        alTerminar: (r) => guardar(r.puntos, r.detalle),
       });
     } else {
       const tirada = window.QM.cifras.tirada(semilla(estado.today + "|cifras"));
       irA("cifras");
       window.QM.cifras.empezar({
         tirada, segundos: SEGUNDOS.cifras, volver,
-        alTerminar: (r) => guardar(r.puntos, { valor: r.valor, objetivo: r.objetivo }),
+        alTerminar: (r) => guardar(r.puntos, r.detalle),
       });
     }
   }
 
-  // ---------- Carga ----------
+  async function cargarReto() {
+    try { estado = await rpc("qm_state"); } catch (e) { caja.innerHTML = `<p class="reto-error">${esc(textoError(e))}</p>`; return; }
+    if (estado.profile) pintarReto();
+  }
+
+  // ---------- Carga general ----------
   async function cargar() {
     if (modo === "nuevaClave") return pintarNuevaClave();
     if (!sesion) return pintarEntrada();
     try { estado = await rpc("qm_state"); }
     catch (e) {
-      caja.innerHTML = `<h2>${t("retoTitulo")}</h2><p class="reto-error">${esc(textoError(e))}</p>`;
+      bloquear();
+      acceso.innerHTML = `<h2>${t("retoTitulo")}</h2><p class="reto-error">${esc(textoError(e))}</p>`;
       return;
     }
     if (!estado.profile) return pintarPerfil();
-    pintarPrincipal();
+    desbloquear();
+    if (document.getElementById("vista-reto").classList.contains("activa")) pintarReto();
   }
+
+  // Cada tirada libre de letras o cifras se guarda en el historial (para las estadísticas).
+  window.QM.alJugar = ({ juego, puntos, detalle }) => {
+    if (!dentro) return;
+    rpc("qm_record", { p_game: juego, p_lang: lang, p_points: puntos, p_detail: detalle }).catch(() => {});
+  };
+
+  document.addEventListener("qm-vista", (e) => { if (e.detail === "reto" && dentro) cargarReto(); });
 
   const LOGO_GOOGLE = '<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6C43.9 38 46.5 31.8 46.5 24.5z"/><path fill="#FBBC05" d="M10.6 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.7-6c-2.1 1.4-4.9 2.3-8.2 2.3-6.2 0-11.5-4.1-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg>';
 
   function iniciar() {
     if (!window.supabase || !window.supabase.createClient) {
-      caja.innerHTML = `<h2>${t("retoTitulo")}</h2><p class="reto-error">${t("sinConexion")}</p>`;
+      acceso.innerHTML = `<p class="reto-error">${t("sinConexion")}</p>`;
       return;
     }
-    // Si volvemos de Google o de un enlace del correo, abrimos directamente el reto.
     const params = new URLSearchParams(location.search);
     const hash = new URLSearchParams(location.hash.slice(1));
     const vieneDeAuth = params.has("code") || hash.has("access_token") || params.has("error_description") || hash.has("error_description");
@@ -543,14 +558,11 @@
     sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
       auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: "pkce", storageKey: "qm-sesion" },
     });
-    if (vieneDeAuth) {
-      irA("reto");
-      if (errorUrl) avisar("", errorUrl);
-    }
+    if (errorUrl) avisar("", errorUrl);
     let limpiar = vieneDeAuth;
     sb.auth.onAuthStateChange((evento, nueva) => {
       sesion = nueva;
-      if (evento === "PASSWORD_RECOVERY") { modo = "nuevaClave"; irA("reto"); }
+      if (evento === "PASSWORD_RECOVERY") modo = "nuevaClave";
       if (evento === "SIGNED_OUT") { estado = null; modo = null; }
       if (limpiar) {
         // Supabase ya ha leído la dirección: quitamos ?code=… (sin perder ?lang=).
@@ -559,10 +571,18 @@
         ["code", "error", "error_code", "error_description"].forEach((k) => url.searchParams.delete(k));
         history.replaceState(null, "", url.pathname + url.search);
       }
+      // Los refrescos de token no cambian nada en pantalla.
+      if (evento === "TOKEN_REFRESHED" || (evento === "SIGNED_IN" && dentro)) return;
       setTimeout(cargar, 0); // fuera del callback, como recomienda Supabase
     });
   }
 
   iniciar();
-  window.QM.cuenta = { cargar, get cliente() { return sb; } };
+  window.QM.cuenta = {
+    rpc, textoError, esc, cargar,
+    get estado() { return estado; },
+    get dentro() { return dentro; },
+    async recargarEstado() { estado = await rpc("qm_state"); return estado; },
+    get cliente() { return sb; },
+  };
 })();

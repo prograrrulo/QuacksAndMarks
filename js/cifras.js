@@ -285,15 +285,18 @@
           <div class="solucion">${pasosSol}</div>
         </div>
       </div>
-      <div class="fila-botones"><button data-accion="otra">${reto ? t("volverReto") : t("otraTirada")} <kbd>Enter</kbd></button></div>`;
+      <div class="fila-botones"><button data-accion="otra">${reto ? (reto.textoVolver || t("volverReto")) : t("otraTirada")} <kbd>Enter</kbd></button></div>`;
     el.resultado.classList.remove("oculto");
     const otra = el.resultado.querySelector('[data-accion="otra"]');
+    // Datos de la jugada para el historial (estadísticas).
+    const detalle = { valor: tuyo, objetivo: estado.objetivo, distancia: tuDif };
     if (reto) {
       const r = reto;
       reto = null;
-      r.alTerminar({ puntos, valor: tuyo, objetivo: estado.objetivo, pasos: estado.pasos.length });
+      r.alTerminar({ puntos, detalle });
       otra.addEventListener("click", () => { mostrar(el.inicio); r.volver(); });
     } else {
+      if (window.QM.alJugar) window.QM.alJugar({ juego: "cifras", puntos, detalle });
       otra.addEventListener("click", () => empezar());
     }
     otra.focus({ preventScroll: true });

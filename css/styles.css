@@ -26,10 +26,14 @@ body {
 }
 
 .cabecera { position: relative; text-align: center; padding: 24px 16px 8px; }
-.selector-idioma { position: absolute; top: 14px; right: 16px; display: flex; align-items: center; gap: 6px; color: var(--txt2); font-size: .9rem; }
+.cabecera-derecha { position: absolute; top: 14px; right: 16px; display: flex; align-items: center; gap: 14px; }
+.selector-idioma { display: flex; align-items: center; gap: 6px; color: var(--txt2); font-size: .9rem; }
+.usuario-cabecera { display: flex; align-items: center; gap: 8px; color: var(--txt); font-weight: 700; font-size: .9rem; }
+.usuario-cabecera:empty { display: none; }
+.usuario-cabecera button { padding: 5px 10px; font-size: .85rem; }
 .selector-idioma select { background: var(--panel); color: var(--txt); border: 1px solid #2c4a92; border-radius: 8px; padding: 5px 8px; font-size: .9rem; }
 @media (max-width: 600px) {
-  .selector-idioma { position: static; justify-content: center; margin: -8px 0 14px; }
+  .cabecera-derecha { position: static; justify-content: center; flex-wrap: wrap; margin: -8px 0 14px; }
 }
 .cabecera h1 { margin: 0; font-size: 2.2rem; letter-spacing: .02em; }
 .cabecera h1 span { color: var(--acento); }
@@ -259,3 +263,58 @@ small { color: var(--txt2); font-weight: 400; }
   .reto-pruebas { grid-template-columns: 1fr; }
   .ranking td, .ranking th { padding: 6px 4px; font-size: .9rem; }
 }
+
+/* ============ Acceso obligatorio ============ */
+body.bloqueado .pestanas { display: none; }
+body.bloqueado .vista:not(#vista-acceso) { display: none !important; }
+body:not(.bloqueado) #vista-acceso { display: none !important; }
+
+/* ============ Aviso de invitación ============ */
+.aviso-partida { display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap;
+  background: var(--acento); color: #1a1300; font-weight: 700; padding: 8px 16px; }
+.aviso-partida button { background: #1a1300; color: var(--acento); padding: 6px 14px; }
+
+/* ============ Partida ============ */
+.invitacion { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  background: rgba(255,182,39,.12); border: 1px solid var(--acento); border-radius: 10px; padding: 10px 14px; margin-bottom: 10px; }
+.marcador-partida { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; margin-bottom: 18px; }
+.marcador-partida .jugador { display: flex; flex-direction: column; align-items: center; background: rgba(0,0,0,.2);
+  border: 1px solid #284a99; border-radius: var(--radio); padding: 10px; }
+.marcador-partida .jugador.yo { border-color: var(--acento); }
+.marcador-partida .jugador b { font-size: 2.4rem; line-height: 1.1; color: var(--acento); font-variant-numeric: tabular-nums; }
+.marcador-partida .centro { display: flex; flex-direction: column; align-items: center; color: var(--txt2); min-width: 110px; text-align: center; }
+.marcador-partida .centro b { font-size: 1.6rem; color: var(--txt); font-variant-numeric: tabular-nums; }
+.partida-cuerpo { min-height: 120px; text-align: center; }
+.partida-pie { display: flex; justify-content: flex-end; margin-top: 18px; }
+.revelar { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+.revelar > div { background: rgba(0,0,0,.2); border: 1px solid #284a99; border-radius: var(--radio); padding: 14px; display: grid; gap: 6px; }
+.revelar > div.gana { border-color: var(--ok); }
+.revelar > div > b { font-size: 1.6rem; color: var(--acento); }
+.revelar > div.gana > b { color: var(--ok); }
+.resumen td, .resumen th { text-align: center; }
+.res-ok { color: var(--ok); }
+.res-mal { color: var(--mal); }
+
+/* ============ Estadísticas ============ */
+.stats-bloque { border-top: 1px solid #284a99; padding-top: 14px; margin-top: 14px; }
+.stats-bloque:first-of-type { border-top: 0; margin-top: 0; }
+.stats-fila { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+.stat { background: rgba(0,0,0,.2); border: 1px solid #284a99; border-radius: var(--radio); padding: 12px; display: flex; flex-direction: column; gap: 2px; }
+.stat b { font-size: 1.8rem; line-height: 1.1; color: var(--txt); font-variant-numeric: tabular-nums; }
+.stat span { color: var(--txt2); font-size: .85rem; }
+.grafico { display: flex; gap: 10px; height: 190px; padding-top: 6px; }
+.barra-col { flex: 1; display: grid; grid-template-rows: auto 1fr auto; justify-items: center; gap: 4px; cursor: default; }
+.barra-col .area { width: 100%; display: flex; align-items: flex-end; justify-content: center; border-bottom: 1px solid #2c4a92; }
+.barra-col .barra { width: 100%; max-width: 44px; background: var(--acento); border-radius: 4px 4px 0 0; }
+.barra-col .barra.ninguna { background: #5a6fa8; }
+.barra-col:hover .barra { filter: brightness(1.15); }
+.barra-col .valor { font-size: .85rem; color: var(--txt); font-variant-numeric: tabular-nums; }
+.barra-col .eje { font-size: .8rem; color: var(--txt2); white-space: nowrap; }
+.mejores-palabras { columns: 2; padding-left: 22px; margin: 6px 0 0; }
+.mejores-palabras li { margin-bottom: 4px; }
+@media (max-width: 600px) {
+  .revelar { grid-template-columns: 1fr; }
+  .marcador-partida .jugador b { font-size: 1.8rem; }
+  .mejores-palabras { columns: 1; }
+}
+.partida-cuerpo a { color: var(--acento2); }

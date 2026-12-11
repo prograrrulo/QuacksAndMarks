@@ -4,19 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuacksAndMarks · Entrena Cifras y Letras</title>
-  <link rel="stylesheet" href="css/styles.css?v=4">
+  <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
-<body>
+<body class="bloqueado">
   <header class="cabecera">
     <h1>Quacks<span>&amp;</span>Marks</h1>
     <p class="sub" data-i18n="sub">Entrena las pruebas de cifras y letras (reglas RTVE 2024)</p>
-    <label class="selector-idioma"><span data-i18n="idioma">Idioma</span>
-      <select id="idioma"></select>
-    </label>
+    <div class="cabecera-derecha">
+      <div class="usuario-cabecera" id="usuario-cabecera"></div>
+      <label class="selector-idioma"><span data-i18n="idioma">Idioma</span>
+        <select id="idioma"></select>
+      </label>
+    </div>
     <nav class="pestanas" role="tablist">
       <button class="pestana activa" data-vista="letras" role="tab" data-i18n="pestanaLetras">La palabra más larga</button>
       <button class="pestana" data-vista="cifras" role="tab" data-i18n="pestanaCifras">La cifra exacta</button>
       <button class="pestana" data-vista="reto" role="tab" data-i18n="pestanaReto">Reto diario</button>
+      <button class="pestana" data-vista="partida" role="tab" data-i18n="pestanaPartida">Partida</button>
+      <button class="pestana" data-vista="stats" role="tab" data-i18n="pestanaStats">Estadísticas</button>
       <!-- Duelos ocultos de momento (ver README). Para activarlos, descomenta esta línea:
       <button class="pestana" data-vista="duelos" role="tab" data-i18n="pestanaDuelos">Duelos</button> -->
     </nav>
@@ -24,7 +29,12 @@
 
   <main>
     <!-- ============ LETRAS ============ -->
-    <section id="vista-letras" class="vista activa">
+    <!-- ============ ACCESO (hay que iniciar sesión para usar la web: js/cuenta.js) ============ -->
+    <section id="vista-acceso" class="vista activa">
+      <div class="panel" id="acceso-contenido"><p class="pista centrada">…</p></div>
+    </section>
+
+    <section id="vista-letras" class="vista">
       <div class="barra-config">
         <label><span data-i18n="tiempo">Tiempo</span>
           <select id="letras-tiempo">
@@ -120,6 +130,16 @@
       <div class="panel" id="reto-contenido"></div>
     </section>
 
+    <!-- ============ PARTIDA EN DIRECTO CONTRA UN AMIGO (js/partida.js) ============ -->
+    <section id="vista-partida" class="vista">
+      <div class="panel" id="partida-contenido"></div>
+    </section>
+
+    <!-- ============ ESTADÍSTICAS (js/stats.js) ============ -->
+    <section id="vista-stats" class="vista">
+      <div class="panel" id="stats-contenido"></div>
+    </section>
+
     <!-- ============ DUELOS ============ -->
     <section id="vista-duelos" class="vista">
       <div class="barra-config">
@@ -186,12 +206,14 @@
   </footer>
 
   <!-- idioma.js elige el idioma y carga data/<idioma>/palabras.js y comunes.js -->
-  <script src="js/idioma.js?v=4"></script>
-  <script src="js/comun.js?v=4"></script>
-  <script src="js/letras.js?v=4"></script>
-  <script src="js/cifras.js?v=4"></script>
-  <script src="js/duelos.js?v=4"></script>
+  <script src="js/idioma.js?v=5"></script>
+  <script src="js/comun.js?v=5"></script>
+  <script src="js/letras.js?v=5"></script>
+  <script src="js/cifras.js?v=5"></script>
+  <script src="js/duelos.js?v=5"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
-  <script src="js/cuenta.js?v=4"></script>
+  <script src="js/cuenta.js?v=5"></script>
+  <script src="js/partida.js?v=5"></script>
+  <script src="js/stats.js?v=5"></script>
 </body>
 </html>

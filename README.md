@@ -59,6 +59,25 @@ siguen ignorando las tildes. La ñ y la ç son letras propias.
 - **Sprint numérico**: llegar a un número exacto con 3-5 números escribiendo la operación, p. ej. `(7 + 3) × 25 − 4`.
 - 30 segundos y tres dificultades. Una respuesta mal escrita no cuenta como intento; una respuesta incorrecta, sí.
 
+### Cuenta obligatoria
+Para usar la web hay que iniciar sesión (Google o correo y contraseña) y elegir un nombre de usuario.
+Todas las tiradas de letras y cifras (libres, del reto diario y de las partidas) se guardan en tu cuenta.
+
+### Estadísticas
+Pestaña con tus números: tiradas, media de letras, % de veces que encuentras la palabra más larga posible,
+gráfico de palabras por número de letras, tus palabras más largas, % de cifras exactas y distancia media,
+partidas ganadas/perdidas/empatadas (y las últimas) y días de reto diario.
+
+### Partida contra un amigo (en directo)
+- En la pestaña **Partida** está la lista de amigos (añadir por @usuario, aceptar, quitar) y un botón **Retar**.
+- Al aceptar el reto empiezan **10 rondas alternas, como en el programa: letras, cifras, letras…** (5 y 5).
+- En las de letras **eligen las vocales por turnos** (empieza quien reta; si no elige en 20 s, salen 4 o 5 al azar).
+- Los dos juegan **a la vez la misma tirada** (30 s letras, 40 s cifras) y después se ven las dos respuestas.
+- Puntos como en el programa: en letras, la palabra más larga se lleva tantos puntos como letras (si empatan, los
+  dos); en cifras, el exacto 10 y, si nadie lo es, el más cercano 7.
+- La partida se juega en el idioma de quien reta; quien acepta cambia de idioma automáticamente.
+- Si alguien abandona, gana el otro. La invitación caduca a los 3 minutos.
+
 ### Reto diario (con cuenta)
 - Se entra con Google o con correo y contraseña, y se elige un nombre de usuario.
 - Los amigos se añaden por su nombre de usuario; la otra persona acepta la solicitud.
@@ -74,7 +93,8 @@ siguen ignorando las tildes. La ñ y la ç son letras propias.
 Usa el proyecto de Supabase de Patagenda. Las tablas y funciones llevan el prefijo `qm_` y no tocan nada de Patagenda.
 La dirección y la clave publicable están al principio de `js/cuenta.js`.
 
-1. **SQL:** pega `supabase/quacksandmarks.sql` en *SQL Editor* y ejecútalo (se puede repetir sin perder datos).
+1. **SQL:** pega `supabase/quacksandmarks.sql` en *SQL Editor* y ejecútalo; después haz lo mismo con
+   `supabase/quacksandmarks-2-partidas.sql` (historial, estadísticas y partidas). Se pueden repetir sin perder datos.
 2. **Direcciones:** en *Authentication → URL Configuration* añade `https://prograrrulo.github.io/QuacksAndMarks/`
    a *Redirect URLs*. Sin esto, los enlaces de los correos y la vuelta de Google no llevan a la web.
 3. **Confirmación por correo:** el correo que manda Supabase sin configurar nada solo llega a los miembros del
@@ -96,8 +116,11 @@ js/comun.js           pestañas, temporizador, marcador
 js/letras.js          prueba de letras (tirada, validación y solucionador)
 js/cifras.js          prueba de cifras (calculadora y solucionador exhaustivo)
 js/duelos.js          duelos automáticos (doble palabra, cálculo, sprint numérico)
-js/cuenta.js          cuentas, amigos y reto diario (Supabase)
-supabase/quacksandmarks.sql   tablas y funciones de Supabase para las cuentas y el reto
+js/cuenta.js          acceso obligatorio, cuenta y reto diario (Supabase)
+js/partida.js         amigos y partida en directo contra un amigo
+js/stats.js           estadísticas
+supabase/quacksandmarks.sql             tablas y funciones de Supabase: cuentas, amigos y reto diario
+supabase/quacksandmarks-2-partidas.sql  historial de jugadas, estadísticas y partidas en directo
 data/es/palabras.js   castellano: lista de ~343.000 formas de 4 a 10 letras (generada)
 data/es/comunes.js    castellano: 20.000 palabras más frecuentes que están en el diccionario (generada)
 data/va/…, data/gl/…  lo mismo en valenciano (~440.000 formas) y gallego (~247.000 formas)
