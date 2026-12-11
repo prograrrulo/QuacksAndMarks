@@ -18,6 +18,8 @@
         k: 0.02, w: 0.01,
       },
       letraPropia: "ñ", // letra que no se confunde con otra al quitar tildes
+      // Variantes con tilde o diéresis que salen debajo de cada vocal en la prueba de letras.
+      acentos: { a: "á", e: "é", i: "í", o: "ó", u: "úü" },
       diccionario: (w) => "https://dle.rae.es/" + encodeURIComponent(w),
     },
     va: {
@@ -31,6 +33,7 @@
         k: 0.01,
       },
       letraPropia: "ç",
+      acentos: { a: "à", e: "èé", i: "íï", o: "òó", u: "úü" }, // obertes i tancades
       diccionario: (w) => "https://www.avl.gva.es/lexicval/?paraula=" + encodeURIComponent(w),
     },
     gl: {
@@ -43,6 +46,7 @@
         g: 1.35, v: 1.34, f: 1.08, h: 0.96, x: 0.92, q: 0.72, "ñ": 0.63, z: 0.41,
       },
       letraPropia: "ñ",
+      acentos: { a: "á", e: "é", i: "íï", o: "ó", u: "úü" },
       diccionario: (w) => "https://academia.gal/dicionario/-/termo/busca/" + encodeURIComponent(w),
     },
   };
@@ -63,6 +67,8 @@
       alAzar: "al azar",
       atajoVocales: "Atajo: pulsa <kbd>3</kbd>–<kbd>6</kbd> en el teclado.",
       escribePalabra: "Escribe tu palabra…",
+      pistaTildes: "Debajo de cada vocal tienes sus tildes: las palabras tienen que ir bien acentuadas.",
+      tildes: (p, f) => `«${p}» no está bien escrita: se escribe ${f}.`,
       borrarLetra: "Borrar la última letra",
       darPalabra: "Dar palabra",
       cifrasIntro: "Seis números y un objetivo de tres cifras. Suma, resta, multiplica y divide para llegar lo más cerca posible.",
@@ -178,6 +184,8 @@
       alAzar: "a l'atzar",
       atajoVocales: "Drecera: prem <kbd>3</kbd>–<kbd>6</kbd> en el teclat.",
       escribePalabra: "Escriu la teua paraula…",
+      pistaTildes: "Davall de cada vocal tens els seus accents (oberts i tancats): les paraules han d'anar ben accentuades.",
+      tildes: (p, f) => `«${p}» no està ben escrita: s'escriu ${f}.`,
       borrarLetra: "Esborra l'última lletra",
       darPalabra: "Dona la paraula",
       cifrasIntro: "Sis números i un objectiu de tres xifres. Suma, resta, multiplica i dividix per a arribar tan a prop com siga possible.",
@@ -289,6 +297,8 @@
       alAzar: "ao chou",
       atajoVocales: "Atallo: preme <kbd>3</kbd>–<kbd>6</kbd> no teclado.",
       escribePalabra: "Escribe a túa palabra…",
+      pistaTildes: "Debaixo de cada vogal tes os seus acentos: as palabras teñen que ir ben acentuadas.",
+      tildes: (p, f) => `«${p}» non está ben escrita: escríbese ${f}.`,
       borrarLetra: "Borrar a última letra",
       darPalabra: "Dar palabra",
       cifrasIntro: "Seis números e un obxectivo de tres cifras. Suma, resta, multiplica e divide para chegar o máis preto posible.",

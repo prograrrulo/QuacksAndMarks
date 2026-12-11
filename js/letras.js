@@ -12,6 +12,8 @@
   // Frecuencia de cada letra (%) en el idioma elegido (ver js/idioma.js).
   const FRECUENCIA = idioma.config.frecuencia;
   const PROPIA = idioma.config.letraPropia; // ñ o ç: no se le quita la tilde/cedilla al normalizar
+  const ACENTOS = idioma.config.acentos; // { a: "á", u: "úü", ... } variantes de cada vocal
+  const LETRAS_VALIDAS = new RegExp("[^a-z" + PROPIA + Object.values(ACENTOS).join("") + "]", "g");
   const VOCALES = { a: 1, e: 1, i: 1, o: 1, u: 1 };
   // Fichas por bolsa: con 400 fichas cada letra aparece en proporción a su frecuencia
   // (las letras casi inexistentes, como K y W, quedan con 0 fichas).
@@ -56,6 +58,11 @@
       .replace(/[̀-ͯ]/g, "")
       .replace(/\u0000/g, PROPIA)
       .replace(new RegExp("[^a-z" + PROPIA + "]", "g"), "");
+  }
+
+  /** Palabra tal como la ha escrito el jugador, con sus tildes (sin espacios ni punto volado). */
+  function limpiar(texto) {
+    return texto.toLowerCase().normalize("NFC").replace(LETRAS_VALIDAS, "");
   }
 
   function contar(letras) {
@@ -128,33 +135,53 @@
 
   const RETARDO_FICHA = 180; // ms entre letra y letra al destaparlas
 
+  function escribir(texto) {
+    if (!jugando) return;
+    el.input.value += texto;
+    actualizarUsadas();
+    el.input.focus();
+  }
+
+  /** Cada letra va en una columna: la ficha y, debajo de las vocales, sus variantes con tilde o diéresis. */
   function pintarFichas() {
     el.fichas.innerHTML = "";
     letrasActuales.forEach((l, i) => {
+      const col = document.createElement("div");
+      col.className = "columna";
       const f = document.createElement("div");
       f.className = "ficha aparece" + (l in VOCALES ? " vocal" : "");
       f.style.animationDelay = i * RETARDO_FICHA + "ms";
       f.textContent = l;
       f.dataset.indice = i;
-      f.addEventListener("click", () => {
-        if (!jugando || f.classList.contains("usada")) return;
-        el.input.value += l;
-        actualizarUsadas();
-        el.input.focus();
-      });
-      el.fichas.appendChild(f);
+      f.addEventListener("click", () => { if (!f.classList.contains("usada")) escribir(l); });
+      col.appendChild(f);
+      if (ACENTOS[l]) {
+        const v = document.createElement("div");
+        v.className = "variantes aparece";
+        v.style.animationDelay = i * RETARDO_FICHA + "ms";
+        for (const a of ACENTOS[l]) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "variante";
+          b.textContent = a;
+          b.addEventListener("click", () => escribir(a));
+          v.appendChild(b);
+        }
+        col.appendChild(v);
+      }
+      el.fichas.appendChild(col);
     });
   }
 
   /** Marca como usadas las fichas que corresponden a lo escrito. Devuelve false si falta alguna letra. */
   function actualizarUsadas() {
     const escrito = normalizar(el.input.value);
-    const fichas = [...el.fichas.children];
-    fichas.forEach((f) => f.classList.remove("usada"));
+    const fichas = [...el.fichas.querySelectorAll(".ficha")];
+    fichas.forEach((f) => { f.classList.remove("usada"); f.parentElement.classList.remove("usada"); });
     let completo = true;
     for (const l of escrito) {
       const f = fichas.find((x) => !x.classList.contains("usada") && x.textContent === l);
-      if (f) f.classList.add("usada");
+      if (f) { f.classList.add("usada"); f.parentElement.classList.add("usada"); }
       else completo = false;
     }
     el.aviso.textContent = completo ? "" : t("letrasQueNoTienes");
@@ -199,7 +226,8 @@
     el.input.disabled = true;
     el.enviar.disabled = true;
 
-    const escrito = normalizar(el.input.value);
+    const exacto = limpiar(el.input.value); // con tildes, tal como lo ha escrito
+    const escrito = normalizar(exacto);
     const todas = soluciones(letrasActuales);
     const maximo = todas.length ? todas[0].length : 0;
 
@@ -211,12 +239,19 @@
     } else if (escrito.length < 5) {
       titulo = t("menosDe5", escrito.toUpperCase());
     } else if (!diccionario.has(escrito)) {
-      titulo = t("noEnDiccionario", escrito.toUpperCase());
+      titulo = t("noEnDiccionario", exacto.toUpperCase());
     } else {
-      puntos = escrito.length;
-      clase = "ok";
-      const forma = diccionario.get(escrito).join(" / ").toUpperCase();
-      titulo = puntos === maximo ? t("laMasLarga", forma) : t("valida", forma);
+      // Tiene que coincidir con alguna forma escrita del diccionario, tildes incluidas
+      // (el punto volado de la ela geminada no hace falta: collegi vale por col·legi).
+      const formas = diccionario.get(escrito);
+      const forma = formas.find((f) => f.replace(/·/g, "") === exacto);
+      if (!forma) {
+        titulo = t("tildes", exacto.toUpperCase(), formas.join(" / ").toUpperCase());
+      } else {
+        puntos = escrito.length;
+        clase = "ok";
+        titulo = puntos === maximo ? t("laMasLarga", forma.toUpperCase()) : t("valida", forma.toUpperCase());
+      }
     }
     puntuacion.sumar(puntos, puntos > 0 && puntos === maximo);
 
@@ -288,6 +323,6 @@
   // Carga el diccionario en segundo plano para que la primera tirada sea instantánea.
   setTimeout(cargarDiccionario, 50);
 
-  window.QM.letras = { tirada, soluciones, normalizar, cargarDiccionario, empezar, terminar,
+  window.QM.letras = { tirada, soluciones, normalizar, limpiar, cargarDiccionario, empezar, terminar,
     get diccionario() { return diccionario; } };
 })();

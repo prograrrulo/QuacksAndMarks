@@ -17,8 +17,19 @@ y su marcador. La prueba de cifras es igual en los tres.
 | Diccionario | es_ES de RLA-ES (≈ DLE) | ca-valencia de Softcatalà (≈ DNV de l'AVL) | gl_ES de LibreOffice (≈ dicionario da RAG) |
 | Enlace de las soluciones | dle.rae.es | avl.gva.es/lexicval | academia.gal |
 
-Al comprobar las palabras se ignoran las tildes, las diéresis y el punto volado de la ela geminada
-(*col·legi* se escribe `collegi`). La ñ y la ç son letras propias.
+Variantes de cada vocal en la prueba de letras:
+
+| | Castellano | Valenciano | Gallego |
+|---|---|---|---|
+| A | á | à | á |
+| E | é | è é | é |
+| I | í | í ï | í ï |
+| O | ó | ò ó | ó |
+| U | ú ü | ú ü | ú ü |
+
+Una ficha acentuada gasta la misma letra que la vocal sin acento. En la prueba de letras las tildes cuentan;
+el punto volado de la ela geminada no hace falta (*col·legi* se puede escribir `collegi`). En los duelos se
+siguen ignorando las tildes. La ñ y la ç son letras propias.
 
 ## Pruebas disponibles
 
@@ -27,6 +38,8 @@ Al comprobar las palabras se ignoran las tildes, las diéresis y el punto volado
 - Cada letra sale de una bolsa con fichas proporcionales a su frecuencia en el idioma elegido (la E y la A son las más comunes; en castellano K y W no salen).
 - 30 segundos (configurable) para escribir la palabra más larga.
 - Valen palabras de 5 letras o más: plurales, femeninos y formas verbales conjugadas. No valen nombres propios.
+- **Tildes:** debajo de cada vocal salen sus variantes con tilde o diéresis (en valenciano, abiertas y cerradas).
+  La palabra tiene que ir bien acentuada: *cancion* no vale, *canción* sí (0 puntos y se muestra cómo se escribe).
 - 1 punto por letra. Al terminar se muestran las mejores palabras posibles, con enlace al DLE.
 
 ### La cifra exacta

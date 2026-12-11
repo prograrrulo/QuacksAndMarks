@@ -96,6 +96,18 @@ button.grande { font-size: 1.2rem; padding: 14px 30px; }
 .ficha.vocal { background: linear-gradient(180deg, #fff3d4, #ffe2a0); }
 .ficha.usada { opacity: .28; transform: translateY(3px); box-shadow: none; }
 .ficha.aparece { animation: aparece .3s ease-out backwards; }
+/* Letras: cada ficha con sus variantes acentuadas debajo */
+.con-acentos { align-items: flex-start; }
+.columna { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.variantes { display: flex; gap: 4px; }
+.variante {
+  min-width: 28px; height: 32px; padding: 0 4px; border-radius: 7px; border: 0;
+  background: #fff3d4; color: var(--ficha-txt); font-size: 1.1rem; font-weight: 800; text-transform: uppercase;
+  box-shadow: 0 2px 0 #b9b2a0; cursor: pointer; transition: opacity .15s;
+}
+.variante:hover { filter: brightness(1.05); }
+.columna.usada .variante { opacity: .28; pointer-events: none; box-shadow: none; }
+.pista.centrada { text-align: center; margin-top: -8px; }
 @keyframes aparece { from { transform: rotateX(90deg); opacity: 0; } to { transform: none; opacity: 1; } }
 
 .numeros .ficha { width: auto; min-width: 64px; padding: 0 12px; font-size: 1.6rem; }
@@ -197,6 +209,8 @@ footer a { color: var(--acento2); }
   .columnas { grid-template-columns: 1fr; }
   .res-cabecera { flex-direction: column; text-align: center; }
   .ficha { width: 44px; height: 52px; font-size: 1.5rem; }
+  .variante { min-width: 21px; height: 28px; padding: 0 2px; font-size: .95rem; }
+  .variantes { gap: 2px; }
   .numeros .ficha { min-width: 52px; font-size: 1.3rem; }
   .objetivo { font-size: 2.3rem; }
 }
